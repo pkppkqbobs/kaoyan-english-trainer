@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-11-26",
+  "reviewed_on": "2026-11-29",
   "policy": "Only future selection and retries use retirement. Keep original source questions and every published snapshot. Only separately listed quality exclusions change mastery evidence.",
   "questions": {
     "author-stance-recall-a": {
@@ -789,6 +789,30 @@
       "reason": "原题题干未限定试点结束后持续的收益。第三区居民无需再为每个小故障外出求助，可以合理推断对专科服务的依赖有所下降；护士未取代专科人员不能排除这一推断。该题不用于推断错因或掌握；已发布题目、原始判分和提交保留。",
       "replacement_ids": [
         "r20t1-lasting-archive-catalogue"
+      ]
+    },
+    "r19t2-crate-standards": {
+      "family": "alignment-counterbalance",
+      "retired_on": "2026-11-29",
+      "reason": "同一周转箱原题已多次用于复习；后续改用独立语境区分一致目标和执行上的分歧，保留历史作答。",
+      "replacement_ids": [
+        "transfer-aligned-night-bus"
+      ]
+    },
+    "r19t4-courtyard-screening-report": {
+      "family": "past-participle-modifier",
+      "retired_on": "2026-11-29",
+      "reason": "原题关键两项对技术人员支持报告的描述相同，仅在是否推翻决定上分叉。未来以只考分词修饰对象的版本替代，保留历史作答。",
+      "replacement_ids": [
+        "transfer-participle-wetland-method"
+      ]
+    },
+    "pb19-chart-blanks": {
+      "family": "paragraph-order-cataphora",
+      "retired_on": "2026-11-29",
+      "reason": "原题即使把句首代词换成姓名也能作答，不能单独检验前指。未来以必须识别代词指向的版本替代，保留历史作答。",
+      "replacement_ids": [
+        "transfer-cataphora-mill-records"
       ]
     }
   }

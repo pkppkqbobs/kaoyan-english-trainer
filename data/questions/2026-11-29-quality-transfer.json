@@ -1,0 +1,107 @@
+[
+  {
+    "id": "transfer-aligned-night-bus",
+    "family": "alignment-counterbalance",
+    "context_id": "night-bus-station-stop-funding-disagreement",
+    "introduced": "2026-11-29",
+    "published_on": "2026-11-29",
+    "format": "english1_reading",
+    "budget": 45,
+    "reading_budget": 105,
+    "target": "定位一致的具体目标，区分费用分歧及动机",
+    "skill": "定位一致的具体目标，区分费用分歧及动机",
+    "passage": "The night bus passes a railway station without stopping. The library wants it to stop there so staff can make the last train after closing. The local clinic backs the idea because patients with evening appointments often miss their connections. The library would cover the cost from existing fares, while the clinic argues for a subsidy from the town.\n\nEven so, the two institutions' interests are aligned on the additional stop. The transport board will consider the funding options only if it can add the stop without delaying the final connection.",
+    "q": "What does “aligned” mean as used in the second paragraph?",
+    "o": [
+      "They support the same approach to paying for the change.",
+      "They expect the same passengers to benefit from the stop.",
+      "They favour adding the same stop to the bus route.",
+      "They want the board to change the train timetable."
+    ],
+    "a": 2,
+    "answer_support": "the two institutions' interests are aligned on the additional stop",
+    "exp": {
+      "trans": "末班公交经过火车站却不停。图书馆希望增加站点，让员工下班后赶上末班火车；诊所也支持，但希望方便晚间就诊的患者。双方对谁出钱有分歧。交通委员会会先核实增站是否影响末班换乘，再考虑筹资方式。",
+      "structure": "while 引出费用分歧；Even so 承接分歧并转回一致之处；on the additional stop 限定一致的范围。",
+      "other": "existing fares 现有票款；subsidy 补贴；connection 换乘衔接。",
+      "meaning": "两方同意在火车站增设同一个公交站点，不要求理由、受益人群或筹资办法相同。",
+      "rest": "费用主张不同；服务对象分别是员工与患者；火车班次不是双方要求改变的对象。"
+    },
+    "prompt_marks": [
+      {
+        "type": "underline",
+        "text": "aligned"
+      }
+    ]
+  },
+  {
+    "id": "transfer-participle-wetland-method",
+    "family": "past-participle-modifier",
+    "context_id": "wetland-counting-method-field-guide-provenance",
+    "introduced": "2026-11-29",
+    "published_on": "2026-11-29",
+    "format": "english1_reading",
+    "budget": 45,
+    "reading_budget": 105,
+    "target": "分清过去分词修饰对象与相邻名词",
+    "skill": "分清过去分词修饰对象与相邻名词",
+    "passage": "When a wetland reopened to visitors, local rangers asked volunteers to count the birds from fixed points along a trail. The volunteers followed a method described in a field guide edited by a retired teacher. A university ecologist had devised the method years earlier, but it was the teacher who adapted the text for readers with no experience of fieldwork.\n\nThe rangers kept the method the following spring. They moved two observation points away from the car park, where the sound of engines made some calls difficult to hear.",
+    "q": "What does “edited by a retired teacher” describe?",
+    "o": [
+      "The route taken by the volunteers.",
+      "The field guide consulted by the volunteers.",
+      "The method devised by the ecologist.",
+      "The observation points chosen by the rangers."
+    ],
+    "a": 1,
+    "answer_support": "a field guide edited by a retired teacher",
+    "exp": {
+      "trans": "湿地重新开放后，护林员请志愿者在固定地点数鸟。志愿者按照实地指南里的方法操作。方法由生态学家设计，退休教师编辑指南，让缺乏实地经验的读者也能看懂。次年继续沿用该方法，只调整了两个观测点。",
+      "structure": "主干是 The volunteers followed a method。described in a field guide 修饰 method；edited by a retired teacher 嵌在前一个分词短语里，修饰 guide。",
+      "other": "field guide 实地指南；devise 设计；observation point 观测点。",
+      "meaning": "把两层还原：a method that was described in a field guide that was edited by a retired teacher。退休教师编辑的是指南。",
+      "rest": "教师没有修改路线或选择观测点。生态学家设计方法，教师是指南的编辑，两者不是同一动作。"
+    },
+    "prompt_marks": [
+      {
+        "type": "underline",
+        "text": "edited by a retired teacher"
+      }
+    ]
+  },
+  {
+    "id": "transfer-cataphora-mill-records",
+    "family": "paragraph-order-cataphora",
+    "context_id": "mill-noise-records-discarded-original-inference",
+    "introduced": "2026-11-29",
+    "published_on": "2026-11-29",
+    "format": "english1_reading",
+    "budget": 45,
+    "reading_budget": 105,
+    "target": "定位句首代词在同句后文的指代对象",
+    "skill": "定位句首代词在同句后文的指代对象",
+    "passage": "The old mill's logbooks contained no noise readings for Sundays. Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah asked the site manager, Nina Beck, for the original logbooks. On opening them, Shah discovered that a separate sheet recorded maintenance work on Sundays, when the regular measuring equipment was disconnected.\n\nThe council had intended to use the logs to decide when nearby residents could open their windows without being disturbed. Shah advised it to collect fresh readings before drawing any conclusions.",
+    "q": "Who does “her” in “her first inspection” refer to?",
+    "o": [
+      "The manager who provided access to the logbooks.",
+      "A resident affected by the noise from the mill.",
+      "A council official responsible for the decision.",
+      "The acoustician who requested the logbooks."
+    ],
+    "a": 3,
+    "answer_support": "Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah asked the site manager, Nina Beck, for the original logbooks.",
+    "exp": {
+      "trans": "旧日志里没有周日噪声读数。声学专家沙阿虽在第一次查看时发现当天很安静，仍向场地经理索要原始日志。她发现周日有维修记录，常规测量设备当时没有连接。她建议市议会先补测，再得出结论。",
+      "structure": "Although her first inspection ... 是放在前面的让步从句，her 指后面主句主语 Maya Shah；Nina Beck 是 asked 的宾语，负责提供日志而非这里的首次勘查。",
+      "other": "acoustician 声学专家；logbook 日志；disconnect 断开。",
+      "meaning": "句首先出现 her，后文才点名做检查并索要日志的 Maya Shah。定位到代词和它的先行对象，而非只回答文章事实。",
+      "rest": "Beck 是接受请求的场地经理。住户是受影响方，市议会随后才出现，都没有被描述为此次检查者。"
+    },
+    "prompt_marks": [
+      {
+        "type": "underline",
+        "text": "her first inspection"
+      }
+    ]
+  }
+]
