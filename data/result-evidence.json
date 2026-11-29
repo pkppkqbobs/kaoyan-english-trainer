@@ -5282,6 +5282,97 @@
       "round_id": "mx0144ul-nd7mgxgi",
       "source_date": "2026-11-28",
       "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-11-29",
+      "family": "attribution-stance",
+      "ok": false,
+      "ms": 86557,
+      "uncertain": false,
+      "origin": 63,
+      "qid": "e1r-housing-permission",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "source_date": "2026-11-29",
+      "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-11-29",
+      "family": "cloze-time-adverbs",
+      "ok": true,
+      "ms": 9532,
+      "uncertain": false,
+      "origin": 63,
+      "qid": "cloze-adverb-checking-a",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "source_date": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "family": "reference",
+      "ok": true,
+      "ms": 18796,
+      "uncertain": false,
+      "origin": 63,
+      "qid": "legacy-such",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "source_date": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "family": "alignment-counterbalance",
+      "ok": true,
+      "ms": 126629,
+      "uncertain": false,
+      "origin": 63,
+      "qid": "r19t2-crate-standards",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "source_date": "2026-11-29",
+      "slow_threshold_ms": 100000
+    },
+    {
+      "date": "2026-11-29",
+      "family": "nested",
+      "ok": true,
+      "ms": 36453,
+      "uncertain": false,
+      "origin": 63,
+      "qid": "nested-inset-museum-damp",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "source_date": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "family": "with",
+      "ok": true,
+      "ms": 16813,
+      "uncertain": false,
+      "origin": 63,
+      "qid": "refresh-with-unsigned-loans",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "source_date": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "family": "cloze-big-picture",
+      "ok": true,
+      "ms": 40161,
+      "uncertain": false,
+      "origin": 63,
+      "qid": "cloze-overview-plant-b",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "source_date": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "family": "scope-role-match",
+      "ok": true,
+      "ms": 80188,
+      "uncertain": false,
+      "origin": 63,
+      "qid": "r20t1-confined-air-test",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "source_date": "2026-11-29",
+      "slow_threshold_ms": 120000
     }
   ],
   "issues": [
@@ -5346,6 +5437,7 @@
     59,
     60,
     61,
-    62
+    62,
+    63
   ]
 }

@@ -62,7 +62,8 @@
     59,
     60,
     61,
-    62
+    62,
+    63
   ],
   "families": {
     "absolute-language": {
@@ -148,11 +149,11 @@
     "alignment-counterbalance": {
       "streak": 0,
       "errors": 2,
-      "last": "2026-11-26",
-      "due": "2026-11-27",
+      "last": "2026-11-29",
+      "due": "2026-11-29",
       "slow_or_uncertain": true,
       "reported_confusion": true,
-      "observed_days": 2,
+      "observed_days": 3,
       "observation_priority": 1
     },
     "amount-to-meaning": {
@@ -177,12 +178,12 @@
     },
     "attribution-stance": {
       "streak": 0,
-      "errors": 0,
-      "last": "2026-11-18",
-      "due": "2026-11-19",
+      "errors": 1,
+      "last": "2026-11-29",
+      "due": "2026-11-29",
       "slow_or_uncertain": true,
       "reported_confusion": true,
-      "observed_days": 2,
+      "observed_days": 3,
       "observation_priority": 3
     },
     "author-stance": {
@@ -356,14 +357,14 @@
       "observation_priority": 2
     },
     "cloze-big-picture": {
-      "streak": 0,
+      "streak": 2,
       "errors": 1,
-      "last": "2026-11-19",
-      "due": "2026-11-20",
+      "last": "2026-11-29",
+      "due": "2026-12-03",
       "slow_or_uncertain": true,
-      "reported_confusion": true,
-      "observed_days": 4,
-      "observation_priority": 3
+      "reported_confusion": false,
+      "observed_days": 5,
+      "observation_priority": 0
     },
     "cloze-comparison-chain": {
       "streak": 0,
@@ -406,13 +407,13 @@
       "observation_priority": 2
     },
     "cloze-time-adverbs": {
-      "streak": 3,
+      "streak": 4,
       "errors": 1,
-      "last": "2026-11-02",
-      "due": "2026-11-09",
+      "last": "2026-11-29",
+      "due": "2026-12-13",
       "slow_or_uncertain": false,
       "reported_confusion": false,
-      "observed_days": 4,
+      "observed_days": 5,
       "observation_priority": 0
     },
     "commitment-semantics": {
@@ -1038,11 +1039,11 @@
     "nested": {
       "streak": 0,
       "errors": 5,
-      "last": "2026-11-26",
-      "due": "2026-11-27",
+      "last": "2026-11-29",
+      "due": "2026-11-29",
       "slow_or_uncertain": true,
       "reported_confusion": true,
-      "observed_days": 27,
+      "observed_days": 28,
       "observation_priority": 2
     },
     "only-when-necessary": {
@@ -1286,13 +1287,13 @@
       "observation_priority": 0
     },
     "reference": {
-      "streak": 2,
+      "streak": 3,
       "errors": 3,
-      "last": "2026-11-06",
-      "due": "2026-11-10",
+      "last": "2026-11-29",
+      "due": "2026-12-06",
       "slow_or_uncertain": true,
       "reported_confusion": false,
-      "observed_days": 17,
+      "observed_days": 18,
       "observation_priority": 0
     },
     "regulatory-framework": {
@@ -1408,11 +1409,11 @@
     "scope-role-match": {
       "streak": 0,
       "errors": 0,
-      "last": "2026-11-22",
-      "due": "2026-11-23",
+      "last": "2026-11-29",
+      "due": "2026-11-29",
       "slow_or_uncertain": true,
       "reported_confusion": true,
-      "observed_days": 7,
+      "observed_days": 8,
       "observation_priority": 3
     },
     "screening-polysemy": {
@@ -1856,13 +1857,13 @@
       "observation_priority": 2
     },
     "with": {
-      "streak": 1,
+      "streak": 2,
       "errors": 1,
-      "last": "2026-11-26",
-      "due": "2026-11-28",
+      "last": "2026-11-29",
+      "due": "2026-12-03",
       "slow_or_uncertain": true,
       "reported_confusion": false,
-      "observed_days": 17,
+      "observed_days": 18,
       "observation_priority": 0
     },
     "woodcut-medium": {

@@ -15,23 +15,23 @@
   },
   "web": {
     "current_daily_date": "2026-11-29",
-    "current_daily_issue": null,
-    "current_daily_status": "unverified",
+    "current_daily_issue": 63,
+    "current_daily_status": "verified",
     "latest_daily": {
       "status": "verified",
       "module": "daily",
-      "date": "2026-11-28",
-      "issue": 62,
-      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/62",
-      "round_id": "mx0144ul-nd7mgxgi",
-      "correct": 5,
+      "date": "2026-11-29",
+      "issue": 63,
+      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/63",
+      "round_id": "mx1awzc3-a9mj4ze0",
+      "correct": 7,
       "total": 8,
       "uncertain": 0,
       "answer_dates": [
-        "2026-11-28"
+        "2026-11-29"
       ],
       "answer_date_status": "verified",
-      "source": "data/days/2026-11-28.json",
+      "source": "data/days/2026-11-29.json",
       "evidence_source": "data/result-evidence.json"
     },
     "latest_article": {
@@ -1021,13 +1021,55 @@
           "web_errors": 0,
           "web_streak": 0,
           "slow_or_uncertain": true,
-          "due": "2026-11-23",
+          "due": "2026-11-29",
           "source": {
             "path": "data/learning-notes.json",
             "date": "2026-11-26",
             "family": "scope-role-match",
             "question": 21,
             "note_fingerprint": "2ac419bbe53e4f2e"
+          }
+        }
+      ]
+    },
+    {
+      "mechanism": "stance",
+      "label": "作者态度、评价对象与转折",
+      "families": [
+        {
+          "family": "attribution-stance",
+          "label": "定位批评者观点，区分认可局部与认可方案",
+          "focus": "用户看到 more opportunities，联想到 greatly broaden career options。such 回指董事会席位机会；提案的目的不等于作者对普遍效果的…",
+          "paper_kind": "user_reported_wrong",
+          "latest_observation": "2026-11-28",
+          "web_errors": 1,
+          "web_streak": 0,
+          "slow_or_uncertain": true,
+          "due": "2026-11-29",
+          "source": {
+            "path": "data/learning-notes.json",
+            "date": "2026-11-28",
+            "family": "attribution-stance",
+            "question": 31,
+            "note_fingerprint": "7ffc7bc7760d4789"
+          }
+        },
+        {
+          "family": "author-stance",
+          "label": "区分认可一项做法与相信其所有承诺",
+          "focus": "初选A正确。看到 vague，记得是“含糊的”，于是改B。让步从句承认声明含糊，主句仍肯定它是个起点。",
+          "paper_kind": "user_reported_wrong",
+          "latest_observation": "2026-11-22",
+          "web_errors": 2,
+          "web_streak": 0,
+          "slow_or_uncertain": false,
+          "due": "2026-11-24",
+          "source": {
+            "path": "data/learning-notes.json",
+            "date": "2026-11-22",
+            "family": "author-stance",
+            "question": 34,
+            "note_fingerprint": "228fb1e3a2c613d3"
           }
         }
       ]
@@ -1070,48 +1112,6 @@
             "family": "transient-investor-roles",
             "question": null,
             "note_fingerprint": "31ae741552e94cb4"
-          }
-        }
-      ]
-    },
-    {
-      "mechanism": "stance",
-      "label": "作者态度、评价对象与转折",
-      "families": [
-        {
-          "family": "attribution-stance",
-          "label": "定位批评者观点，区分认可局部与认可方案",
-          "focus": "用户看到 more opportunities，联想到 greatly broaden career options。such 回指董事会席位机会；提案的目的不等于作者对普遍效果的…",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-28",
-          "web_errors": 0,
-          "web_streak": 0,
-          "slow_or_uncertain": true,
-          "due": "2026-11-19",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-28",
-            "family": "attribution-stance",
-            "question": 31,
-            "note_fingerprint": "7ffc7bc7760d4789"
-          }
-        },
-        {
-          "family": "author-stance",
-          "label": "区分认可一项做法与相信其所有承诺",
-          "focus": "初选A正确。看到 vague，记得是“含糊的”，于是改B。让步从句承认声明含糊，主句仍肯定它是个起点。",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-22",
-          "web_errors": 2,
-          "web_streak": 0,
-          "slow_or_uncertain": false,
-          "due": "2026-11-24",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-22",
-            "family": "author-stance",
-            "question": 34,
-            "note_fingerprint": "228fb1e3a2c613d3"
           }
         }
       ]
@@ -1351,7 +1351,7 @@
     "data/article-sessions/2026-11-26-2020-text1.json": "53ee470643a4c77b1da7ed5cb241963edb120f1dca95e6259b82ee1b9ab106be",
     "data/article-sessions/2026-11-28-2020-text3.json": "ead2fb9646efb6d07d9cd251f9dbbaab7947e785588ccd06e90ed69f2bae238b",
     "data/base-bank.json": "d1ddc3bf598fae82c14b6396c239fa9bee9024aff719440ce3976b31058e9ad4",
-    "data/daily.json": "02fc2669630a1ae436390f2750a23a92690d8f1f2118c6d49f12889eb3134b7f",
+    "data/daily.json": "bad0855adce8b20bd8928b5f91123284c89b8437b7fb3396a1447b4ae2ec897e",
     "data/days/2026-09-29.json": "65e3c9afd08c52dae4df933c4bdc131e5f324a6f2117f557e872edad02d0995c",
     "data/days/2026-09-30.json": "c9374a88895e37197a5e8b28f96c1b0e1ec98e8bd7c8ab5b1692c1ccae2d3ba5",
     "data/days/2026-10-01.json": "b62791edbdec96cb23f4c2c752677e6089fa0e2a4b123340e92ad7e5bf7f0ab8",
@@ -1413,7 +1413,7 @@
     "data/days/2026-11-26.json": "3fd5539bb086979ec583d3c8d2cd1ebba486c5ae0324305aba7bd22ab1eb7a43",
     "data/days/2026-11-27.json": "18d69d468f62fa1ca288bc4e09440ca25c3098f498689e56c220d647c58e1faa",
     "data/days/2026-11-28.json": "4c06b00586ed261385b302e3ecac2e1a51b4f1f1edca840116187e95dd46ad94",
-    "data/days/2026-11-29.json": "02fc2669630a1ae436390f2750a23a92690d8f1f2118c6d49f12889eb3134b7f",
+    "data/days/2026-11-29.json": "bad0855adce8b20bd8928b5f91123284c89b8437b7fb3396a1447b4ae2ec897e",
     "data/excluded-evidence.json": "e4729f077e8eee2b365ac44b99303176a31c4ce5375ed8167649b12d57b3df95",
     "data/learning-notes.json": "3962d604995cdd51ff0f3c8998bdc9790aad6726acbb6c47173e0e207d342e54",
     "data/quality-exclusions.json": "787903e0b1a81f40a5fbb411d4baf81ff6513ff848cc175249f8678ed318ecce",
@@ -1477,10 +1477,10 @@
     "data/questions/2026-11-25-translation-cloze-migration.json": "4e5363ddbdd8c828742df434f7af12470ebc842a6e00a90834fd926ca73ff50b",
     "data/questions/2026-11-26-2020-text1-migration.json": "b914817424bc329b5874e6687db79dfb345f7b8fd0d855cc3fcc162df2b70669",
     "data/questions/2026-11-26-text1-quality-replacement.json": "117f5a2f1396d44f9b883a16be6e20633728501cf5b732f62295b3dc5635dd45",
-    "data/questions/2026-11-29-quality-transfer.json": "5c9f0d92a7b5bc412c08632f05ba7706b0a8b048e07354b2f905d890d06e45fd",
+    "data/questions/2026-11-29-quality-transfer.json": "f6751cdc7a1b747d5a9ac88ed1e9bb50b5455afe4209431d92255eeb3e59cf69",
     "data/rejected-results.json": null,
-    "data/result-evidence.json": "e7172c1891c39ad758837b8b3a7039f6f10b3875ab20926e5754748cbf090e3e",
-    "data/review-state.json": "4376705279da287c10ffabdab4f6ef07d0a1feaf618d19a517a7bd44b48b6d08",
+    "data/result-evidence.json": "545a650e6576468e78c5859e34d16ec1e83ae2b7444be240f89a920d7416af82",
+    "data/review-state.json": "2fff912da9860669021df0bacf05c7f7e48f5062b377534bdecb47d8be82cfa8",
     "data/source-checks/2011-english1.json": "9246148328e7a5108586f92f39dbbfad1b22f39142810c7df546505a8d8e434d",
     "data/source-checks/2012-english1.json": "72448575ac72bccfb3de8969f4717fa4bf40563a0cb1a60d5c5455d46caebaf8",
     "data/source-checks/2013-english1.json": "4022e2dc58896cf0f20cc52c07475c04869ce547b24dbee5514a6adb3586fc50",
@@ -1491,7 +1491,7 @@
     "data/source-checks/2019-english1.json": "c25b7833b9882374aff929268d2ea3493c23109637c58f3df3394c02ed42c913",
     "data/source-checks/2020-english1.json": "2300bbf39149be82b3d7f581720dff1ebb61e4bdf9babd7931860f35e27565a6"
   },
-  "source_fingerprint": "11f0053b06ae53491008caff4ca23e5f007a75c0bb8efc8fb793f41ade194e84",
+  "source_fingerprint": "93226c32d355d74140a94601a2d5d2f1655a21bac1e9eaa7db6ff698b4b3ba46",
   "scope": "Only synchronized repository evidence. Paper observations are not web attempts, errors or streak.",
   "handoff_is_not_scoring_evidence": true
 }
