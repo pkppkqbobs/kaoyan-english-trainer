@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "source_dates": {
-    "review_state": "2026-11-28",
-    "daily_quiz": "2026-11-28",
+    "review_state": "2026-11-29",
+    "daily_quiz": "2026-11-29",
     "latest_observation": "2026-11-28"
   },
   "project": {
@@ -14,9 +14,9 @@
     "history_url": "https://pkppkqbobs.github.io/kaoyan-english-trainer/article-reviews.html"
   },
   "web": {
-    "current_daily_date": "2026-11-28",
-    "current_daily_issue": 62,
-    "current_daily_status": "verified",
+    "current_daily_date": "2026-11-29",
+    "current_daily_issue": null,
+    "current_daily_status": "unverified",
     "latest_daily": {
       "status": "verified",
       "module": "daily",
@@ -1140,14 +1140,14 @@
         },
         {
           "family": "past-participle-modifier",
-          "label": "区分拟写、支持与推翻决定",
+          "label": "分清过去分词修饰对象与相邻名词",
           "focus": "用户确认最终填 compelled，未提供更具体的选择过程。",
           "paper_kind": "user_reported_wrong",
           "latest_observation": "2026-11-25",
           "web_errors": 1,
           "web_streak": 0,
           "slow_or_uncertain": true,
-          "due": "2026-11-28",
+          "due": "2026-11-29",
           "source": {
             "path": "data/learning-notes.json",
             "date": "2026-11-25",
@@ -1164,14 +1164,14 @@
       "families": [
         {
           "family": "paragraph-order-cataphora",
-          "label": "句首 their 的同句前指",
+          "label": "定位句首代词在同句后文的指代对象",
           "focus": "把D排在E前，因为认为E段his必须先有人名。E同句随后给出Dale Carnegie。纸质后五段F→G→B→C→A正确。",
           "paper_kind": "user_reported_wrong",
           "latest_observation": "2026-11-24",
           "web_errors": 2,
           "web_streak": 0,
           "slow_or_uncertain": true,
-          "due": "2026-11-28",
+          "due": "2026-11-29",
           "source": {
             "path": "data/learning-notes.json",
             "date": "2026-11-24",
@@ -1351,7 +1351,7 @@
     "data/article-sessions/2026-11-26-2020-text1.json": "53ee470643a4c77b1da7ed5cb241963edb120f1dca95e6259b82ee1b9ab106be",
     "data/article-sessions/2026-11-28-2020-text3.json": "ead2fb9646efb6d07d9cd251f9dbbaab7947e785588ccd06e90ed69f2bae238b",
     "data/base-bank.json": "d1ddc3bf598fae82c14b6396c239fa9bee9024aff719440ce3976b31058e9ad4",
-    "data/daily.json": "4c06b00586ed261385b302e3ecac2e1a51b4f1f1edca840116187e95dd46ad94",
+    "data/daily.json": "02fc2669630a1ae436390f2750a23a92690d8f1f2118c6d49f12889eb3134b7f",
     "data/days/2026-09-29.json": "65e3c9afd08c52dae4df933c4bdc131e5f324a6f2117f557e872edad02d0995c",
     "data/days/2026-09-30.json": "c9374a88895e37197a5e8b28f96c1b0e1ec98e8bd7c8ab5b1692c1ccae2d3ba5",
     "data/days/2026-10-01.json": "b62791edbdec96cb23f4c2c752677e6089fa0e2a4b123340e92ad7e5bf7f0ab8",
@@ -1413,10 +1413,11 @@
     "data/days/2026-11-26.json": "3fd5539bb086979ec583d3c8d2cd1ebba486c5ae0324305aba7bd22ab1eb7a43",
     "data/days/2026-11-27.json": "18d69d468f62fa1ca288bc4e09440ca25c3098f498689e56c220d647c58e1faa",
     "data/days/2026-11-28.json": "4c06b00586ed261385b302e3ecac2e1a51b4f1f1edca840116187e95dd46ad94",
+    "data/days/2026-11-29.json": "02fc2669630a1ae436390f2750a23a92690d8f1f2118c6d49f12889eb3134b7f",
     "data/excluded-evidence.json": "e4729f077e8eee2b365ac44b99303176a31c4ce5375ed8167649b12d57b3df95",
     "data/learning-notes.json": "3962d604995cdd51ff0f3c8998bdc9790aad6726acbb6c47173e0e207d342e54",
     "data/quality-exclusions.json": "787903e0b1a81f40a5fbb411d4baf81ff6513ff848cc175249f8678ed318ecce",
-    "data/question-contexts.json": "b297d2e91d83c689c8496c158b518ab311664bc9d261866912be245012cab42a",
+    "data/question-contexts.json": "893e875b14fd3baff270e7409117f1cf856cd04b06dab0eb9ee45f128d62fb8c",
     "data/question-presentations.json": "81d1d97f627d6ae5bd2b73ba3035f69109064792cc70c2fa9f3c6714e58f9c3e",
     "data/questions/2026-09-29-reviewed.json": "fd64326c48a29d717d8738cd58368afba17f040aa803035635592e47ad9c4405",
     "data/questions/2026-09-30-fresh.json": "a9e65c85618c75a65044c26b055220274bd50537e3099b868de5ef71bb7aba64",
@@ -1476,9 +1477,10 @@
     "data/questions/2026-11-25-translation-cloze-migration.json": "4e5363ddbdd8c828742df434f7af12470ebc842a6e00a90834fd926ca73ff50b",
     "data/questions/2026-11-26-2020-text1-migration.json": "b914817424bc329b5874e6687db79dfb345f7b8fd0d855cc3fcc162df2b70669",
     "data/questions/2026-11-26-text1-quality-replacement.json": "117f5a2f1396d44f9b883a16be6e20633728501cf5b732f62295b3dc5635dd45",
+    "data/questions/2026-11-29-quality-transfer.json": "5c9f0d92a7b5bc412c08632f05ba7706b0a8b048e07354b2f905d890d06e45fd",
     "data/rejected-results.json": null,
     "data/result-evidence.json": "e7172c1891c39ad758837b8b3a7039f6f10b3875ab20926e5754748cbf090e3e",
-    "data/review-state.json": "00d35718410b56ca4820446a27dbe7dee6233c73ef2b37a79b9446de0dd7f48f",
+    "data/review-state.json": "4376705279da287c10ffabdab4f6ef07d0a1feaf618d19a517a7bd44b48b6d08",
     "data/source-checks/2011-english1.json": "9246148328e7a5108586f92f39dbbfad1b22f39142810c7df546505a8d8e434d",
     "data/source-checks/2012-english1.json": "72448575ac72bccfb3de8969f4717fa4bf40563a0cb1a60d5c5455d46caebaf8",
     "data/source-checks/2013-english1.json": "4022e2dc58896cf0f20cc52c07475c04869ce547b24dbee5514a6adb3586fc50",
@@ -1489,7 +1491,7 @@
     "data/source-checks/2019-english1.json": "c25b7833b9882374aff929268d2ea3493c23109637c58f3df3394c02ed42c913",
     "data/source-checks/2020-english1.json": "2300bbf39149be82b3d7f581720dff1ebb61e4bdf9babd7931860f35e27565a6"
   },
-  "source_fingerprint": "c63328aa8a944734a64befb640485acbcf427fe0f1ec897481c1c60a9e01402a",
+  "source_fingerprint": "11f0053b06ae53491008caff4ca23e5f007a75c0bb8efc8fb793f41ade194e84",
   "scope": "Only synchronized repository evidence. Paper observations are not web attempts, errors or streak.",
   "handoff_is_not_scoring_evidence": true
 }
