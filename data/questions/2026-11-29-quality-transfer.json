@@ -80,22 +80,22 @@
     "reading_budget": 105,
     "target": "定位句首代词在同句后文的指代对象",
     "skill": "定位句首代词在同句后文的指代对象",
-    "passage": "The old mill's logbooks contained no noise readings for Sundays. Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah asked the site manager, Nina Beck, for the original logbooks. On opening them, Shah discovered that a separate sheet recorded maintenance work on Sundays, when the regular measuring equipment was disconnected.\n\nThe council had intended to use the logs to decide when nearby residents could open their windows without being disturbed. Shah advised it to collect fresh readings before drawing any conclusions.",
+    "passage": "The old mill's logbooks contained no noise readings for Sundays. Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah decided to study the original logbooks. Site manager Nina Beck sent the books to Shah from the mill's archive. On opening them, Shah discovered that a separate sheet recorded maintenance work on Sundays, when the regular measuring equipment was disconnected.\n\nThe council had intended to use the logs to decide when nearby residents could open their windows without being disturbed. Shah advised it to collect fresh readings before drawing any conclusions.",
     "q": "Who does “her” in “her first inspection” refer to?",
     "o": [
       "The manager who provided access to the logbooks.",
       "A resident affected by the noise from the mill.",
       "A council official responsible for the decision.",
-      "The acoustician who requested the logbooks."
+      "The acoustician who studied the logbooks."
     ],
     "a": 3,
-    "answer_support": "Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah asked the site manager, Nina Beck, for the original logbooks.",
+    "answer_support": "Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah decided to study the original logbooks.",
     "exp": {
-      "trans": "旧日志里没有周日噪声读数。声学专家沙阿虽在第一次查看时发现当天很安静，仍向场地经理索要原始日志。她发现周日有维修记录，常规测量设备当时没有连接。她建议市议会先补测，再得出结论。",
-      "structure": "Although her first inspection ... 是放在前面的让步从句，her 指后面主句主语 Maya Shah；Nina Beck 是 asked 的宾语，负责提供日志而非这里的首次勘查。",
+      "trans": "旧日志里没有周日噪声读数。声学专家沙阿第一次到场恰逢周日，发现磨坊异常安静，但她还是决定研究原始日志。场地经理贝克把日志从档案室寄给她。她发现周日有维修记录，常规测量设备当时没有连接。她建议市议会先补测，再得出结论。",
+      "structure": "Although her first inspection ... 是前置让步从句。先出现 her，再出现这句唯一引入的人 Shah。下一句才出现场地经理 Beck，交代她寄出了日志。",
       "other": "acoustician 声学专家；logbook 日志；disconnect 断开。",
-      "meaning": "句首先出现 her，后文才点名做检查并索要日志的 Maya Shah。定位到代词和它的先行对象，而非只回答文章事实。",
-      "rest": "Beck 是接受请求的场地经理。住户是受影响方，市议会随后才出现，都没有被描述为此次检查者。"
+      "meaning": "her 指声学专家 Maya Shah。第一次检查时她觉得磨坊安静，但还是决定查看原始日志。",
+      "rest": "Beck 在下一句才作为寄送日志的人出现。住户是受影响方，市议会后来才出现，两者都未被描述为检查者。"
     },
     "prompt_marks": [
       {
