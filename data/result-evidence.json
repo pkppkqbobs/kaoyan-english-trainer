@@ -5373,6 +5373,96 @@
       "round_id": "mx1awzc3-a9mj4ze0",
       "source_date": "2026-11-29",
       "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-11-30",
+      "family": "cling-climb",
+      "ok": true,
+      "ms": 14696,
+      "uncertain": false,
+      "origin": 64,
+      "qid": "cling-policy-a",
+      "round_id": "mx2sqach-9ktg5le8",
+      "source_date": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "family": "process-stage-role",
+      "ok": false,
+      "ms": 62507,
+      "uncertain": false,
+      "origin": 64,
+      "qid": "process-stage-hospital-routine-authority-c",
+      "round_id": "mx2sqach-9ktg5le8",
+      "source_date": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "family": "cloze-applicant-outcome",
+      "ok": false,
+      "ms": 27682,
+      "uncertain": false,
+      "origin": 64,
+      "qid": "cloze-applicant-scholarship-a",
+      "round_id": "mx2sqach-9ktg5le8",
+      "source_date": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "family": "title-coverage",
+      "ok": true,
+      "ms": 116867,
+      "uncertain": false,
+      "origin": 64,
+      "qid": "r18t4-title-swift-reform",
+      "round_id": "mx2sqach-9ktg5le8",
+      "source_date": "2026-11-30",
+      "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-11-30",
+      "family": "astronomy-word-family",
+      "ok": false,
+      "ms": 40731,
+      "uncertain": false,
+      "origin": 64,
+      "qid": "t17t2-astronomer-roles",
+      "round_id": "mx2sqach-9ktg5le8",
+      "source_date": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "family": "conditions",
+      "ok": true,
+      "ms": 30154,
+      "uncertain": false,
+      "origin": 64,
+      "qid": "conditions-workshop-entry-training",
+      "round_id": "mx2sqach-9ktg5le8",
+      "source_date": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "family": "semantic-action-roles",
+      "ok": false,
+      "ms": 83897,
+      "uncertain": false,
+      "origin": 64,
+      "qid": "r19t1-evidence-market-orders",
+      "round_id": "mx2sqach-9ktg5le8",
+      "source_date": "2026-11-30",
+      "slow_threshold_ms": 110000
+    },
+    {
+      "date": "2026-11-30",
+      "family": "text4-executive-overreach",
+      "ok": true,
+      "ms": 71545,
+      "uncertain": false,
+      "origin": 64,
+      "qid": "text4-agency-inaction-d",
+      "round_id": "mx2sqach-9ktg5le8",
+      "source_date": "2026-11-30"
     }
   ],
   "issues": [
@@ -5438,6 +5528,7 @@
     60,
     61,
     62,
-    63
+    63,
+    64
   ]
 }

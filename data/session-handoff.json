@@ -15,23 +15,23 @@
   },
   "web": {
     "current_daily_date": "2026-11-30",
-    "current_daily_issue": null,
-    "current_daily_status": "unverified",
+    "current_daily_issue": 64,
+    "current_daily_status": "verified",
     "latest_daily": {
       "status": "verified",
       "module": "daily",
-      "date": "2026-11-29",
-      "issue": 63,
-      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/63",
-      "round_id": "mx1awzc3-a9mj4ze0",
-      "correct": 7,
+      "date": "2026-11-30",
+      "issue": 64,
+      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/64",
+      "round_id": "mx2sqach-9ktg5le8",
+      "correct": 4,
       "total": 8,
       "uncertain": 0,
       "answer_dates": [
-        "2026-11-29"
+        "2026-11-30"
       ],
       "answer_date_status": "verified",
-      "source": "data/days/2026-11-29.json",
+      "source": "data/days/2026-11-30.json",
       "evidence_source": "data/result-evidence.json"
     },
     "latest_article": {
@@ -1003,7 +1003,7 @@
           "web_errors": 2,
           "web_streak": 0,
           "slow_or_uncertain": true,
-          "due": "2026-11-26",
+          "due": "2026-11-30",
           "source": {
             "path": "data/learning-notes.json",
             "date": "2026-11-28",
@@ -1028,6 +1028,48 @@
             "family": "scope-role-match",
             "question": 21,
             "note_fingerprint": "2ac419bbe53e4f2e"
+          }
+        }
+      ]
+    },
+    {
+      "mechanism": "roles",
+      "label": "主语—动作—对象与政策条件",
+      "families": [
+        {
+          "family": "semantic-action-roles",
+          "label": "用可定位的证据核对原因和对象",
+          "focus": "用户因看到 the same elite women 选 A。后段说少数人兼任席位，不是作用被低估；题干对应挪威例证前 That 回指的董事会经验不足。C 用 unqualifie…",
+          "paper_kind": "user_reported_wrong",
+          "latest_observation": "2026-11-28",
+          "web_errors": 1,
+          "web_streak": 0,
+          "slow_or_uncertain": true,
+          "due": "2026-11-30",
+          "source": {
+            "path": "data/learning-notes.json",
+            "date": "2026-11-28",
+            "family": "semantic-action-roles",
+            "question": 34,
+            "note_fingerprint": "e1efac55817cfca4"
+          }
+        },
+        {
+          "family": "transient-investor-roles",
+          "label": "辨别投入资金与核查信息的动作",
+          "focus": "用户确认把整组 transient investors 误读成“透明的调查”。",
+          "paper_kind": "user_reported_confusion",
+          "latest_observation": "2026-11-20",
+          "web_errors": 1,
+          "web_streak": 0,
+          "slow_or_uncertain": false,
+          "due": "2026-11-22",
+          "source": {
+            "path": "data/learning-notes.json",
+            "date": "2026-11-20",
+            "family": "transient-investor-roles",
+            "question": null,
+            "note_fingerprint": "31ae741552e94cb4"
           }
         }
       ]
@@ -1070,48 +1112,6 @@
             "family": "author-stance",
             "question": 34,
             "note_fingerprint": "228fb1e3a2c613d3"
-          }
-        }
-      ]
-    },
-    {
-      "mechanism": "roles",
-      "label": "主语—动作—对象与政策条件",
-      "families": [
-        {
-          "family": "semantic-action-roles",
-          "label": "用可定位的证据核对原因和对象",
-          "focus": "用户因看到 the same elite women 选 A。后段说少数人兼任席位，不是作用被低估；题干对应挪威例证前 That 回指的董事会经验不足。C 用 unqualifie…",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-28",
-          "web_errors": 0,
-          "web_streak": 0,
-          "slow_or_uncertain": true,
-          "due": "2026-11-19",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-28",
-            "family": "semantic-action-roles",
-            "question": 34,
-            "note_fingerprint": "e1efac55817cfca4"
-          }
-        },
-        {
-          "family": "transient-investor-roles",
-          "label": "辨别投入资金与核查信息的动作",
-          "focus": "用户确认把整组 transient investors 误读成“透明的调查”。",
-          "paper_kind": "user_reported_confusion",
-          "latest_observation": "2026-11-20",
-          "web_errors": 1,
-          "web_streak": 0,
-          "slow_or_uncertain": false,
-          "due": "2026-11-22",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-20",
-            "family": "transient-investor-roles",
-            "question": null,
-            "note_fingerprint": "31ae741552e94cb4"
           }
         }
       ]
@@ -1351,7 +1351,7 @@
     "data/article-sessions/2026-11-26-2020-text1.json": "53ee470643a4c77b1da7ed5cb241963edb120f1dca95e6259b82ee1b9ab106be",
     "data/article-sessions/2026-11-28-2020-text3.json": "ead2fb9646efb6d07d9cd251f9dbbaab7947e785588ccd06e90ed69f2bae238b",
     "data/base-bank.json": "d1ddc3bf598fae82c14b6396c239fa9bee9024aff719440ce3976b31058e9ad4",
-    "data/daily.json": "e49c7dd8cb1439659a9582d9f26cefc2e1e2f92de758de3a2731dc859fb04750",
+    "data/daily.json": "1c08558c4ed1c5d250c80453570a261c38385e5416d4998720c2fc54e2d12b1e",
     "data/days/2026-09-29.json": "65e3c9afd08c52dae4df933c4bdc131e5f324a6f2117f557e872edad02d0995c",
     "data/days/2026-09-30.json": "c9374a88895e37197a5e8b28f96c1b0e1ec98e8bd7c8ab5b1692c1ccae2d3ba5",
     "data/days/2026-10-01.json": "b62791edbdec96cb23f4c2c752677e6089fa0e2a4b123340e92ad7e5bf7f0ab8",
@@ -1414,7 +1414,7 @@
     "data/days/2026-11-27.json": "18d69d468f62fa1ca288bc4e09440ca25c3098f498689e56c220d647c58e1faa",
     "data/days/2026-11-28.json": "4c06b00586ed261385b302e3ecac2e1a51b4f1f1edca840116187e95dd46ad94",
     "data/days/2026-11-29.json": "bad0855adce8b20bd8928b5f91123284c89b8437b7fb3396a1447b4ae2ec897e",
-    "data/days/2026-11-30.json": "e49c7dd8cb1439659a9582d9f26cefc2e1e2f92de758de3a2731dc859fb04750",
+    "data/days/2026-11-30.json": "1c08558c4ed1c5d250c80453570a261c38385e5416d4998720c2fc54e2d12b1e",
     "data/excluded-evidence.json": "e4729f077e8eee2b365ac44b99303176a31c4ce5375ed8167649b12d57b3df95",
     "data/learning-notes.json": "3962d604995cdd51ff0f3c8998bdc9790aad6726acbb6c47173e0e207d342e54",
     "data/quality-exclusions.json": "787903e0b1a81f40a5fbb411d4baf81ff6513ff848cc175249f8678ed318ecce",
@@ -1480,8 +1480,8 @@
     "data/questions/2026-11-26-text1-quality-replacement.json": "117f5a2f1396d44f9b883a16be6e20633728501cf5b732f62295b3dc5635dd45",
     "data/questions/2026-11-29-quality-transfer.json": "f6751cdc7a1b747d5a9ac88ed1e9bb50b5455afe4209431d92255eeb3e59cf69",
     "data/rejected-results.json": null,
-    "data/result-evidence.json": "545a650e6576468e78c5859e34d16ec1e83ae2b7444be240f89a920d7416af82",
-    "data/review-state.json": "5a6d134281874a47f81fa856c7a4cb3fdac639169f819ba9e54f5615a56c96c2",
+    "data/result-evidence.json": "854b8d76deb825e3c4de57882268b62edef19142557e57704c321ae38f4dbbf2",
+    "data/review-state.json": "68e52934fd67a12468dcf4f1b34e5f9a29494cc77bc188236440d562f29db06d",
     "data/source-checks/2011-english1.json": "9246148328e7a5108586f92f39dbbfad1b22f39142810c7df546505a8d8e434d",
     "data/source-checks/2012-english1.json": "72448575ac72bccfb3de8969f4717fa4bf40563a0cb1a60d5c5455d46caebaf8",
     "data/source-checks/2013-english1.json": "4022e2dc58896cf0f20cc52c07475c04869ce547b24dbee5514a6adb3586fc50",
@@ -1492,7 +1492,7 @@
     "data/source-checks/2019-english1.json": "c25b7833b9882374aff929268d2ea3493c23109637c58f3df3394c02ed42c913",
     "data/source-checks/2020-english1.json": "2300bbf39149be82b3d7f581720dff1ebb61e4bdf9babd7931860f35e27565a6"
   },
-  "source_fingerprint": "d27f7df6addfdcef1f724f82ad1aed1145931a774a0baae993264c8e9c9b01e6",
+  "source_fingerprint": "8014ae52d4e61ca6d0d8358f6edfcfcb73b8ee6de4b15ac8d5292d180b947114",
   "scope": "Only synchronized repository evidence. Paper observations are not web attempts, errors or streak.",
   "handoff_is_not_scoring_evidence": true
 }
