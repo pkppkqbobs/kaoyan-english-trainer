@@ -1,0 +1,37 @@
+[
+  {
+    "id": "vocab-backfire-library-return-slot",
+    "family": "backfire-context",
+    "context_id": "library-night-returns-bell-complaints",
+    "introduced": "2026-11-30",
+    "published_on": "2026-11-30",
+    "format": "english1_reading",
+    "budget": 45,
+    "reading_budget": 100,
+    "target": "backfire 在语境中表示产生与预期相反的效果",
+    "skill": "词义推断",
+    "passage": "A library moved its book return slot around the corner after neighbours complained about the noise of the metal flap at night. The new slot was in a quieter location, but it was hard to find after dark. Visitors who could not see it began ringing the bell at the main entrance.\n\nThe change backfired: the bell was louder than the old flap, and by the end of the week the library was receiving more complaints than before.",
+    "q": "What does “backfired” mean in the second paragraph?",
+    "o": [
+      "Made the problem it aimed to solve worse.",
+      "Solved the problem after an initial delay.",
+      "Worked only for regular library visitors.",
+      "Had little effect on the original problem."
+    ],
+    "a": 0,
+    "answer_support": "the bell was louder than the old flap, and by the end of the week the library was receiving more complaints than before",
+    "exp": {
+      "trans": "邻居抱怨夜间还书口的金属盖板太响，图书馆就把还书口移到拐角后。新位置比较安静，但天黑后难找，找不到的人便按正门的门铃。门铃比旧盖板更响，一周内投诉反而比以前多了。",
+      "structure": "第一段交代原目标和意外行为；第二段冒号后的对比说明行动产生了反效果。",
+      "other": "return slot 还书投递口；metal flap 金属活动盖板；ring the bell 按铃。",
+      "meaning": "backfire 意为适得其反。措施本来是为了减轻噪音，却导致更响的噪音和更多投诉。",
+      "rest": "并未延后解决噪音，也没有说老读者受益；投诉变多，不能说影响不大。"
+    },
+    "prompt_marks": [
+      {
+        "type": "underline",
+        "text": "backfired"
+      }
+    ]
+  }
+]

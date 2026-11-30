@@ -217,6 +217,16 @@
       "observed_days": 1,
       "observation_priority": 1
     },
+    "backfire-context": {
+      "streak": 0,
+      "errors": 0,
+      "last": null,
+      "due": "2026-11-30",
+      "slow_or_uncertain": false,
+      "reported_confusion": false,
+      "observed_days": 0,
+      "observation_priority": 0
+    },
     "band-aid-remedy": {
       "streak": 0,
       "errors": 0,
