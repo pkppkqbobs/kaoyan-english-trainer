@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-11-29",
+  "reviewed_on": "2026-12-01",
   "policy": "Only future selection and retries use retirement. Keep original source questions and every published snapshot. Only separately listed quality exclusions change mastery evidence.",
   "questions": {
     "author-stance-recall-a": {
@@ -813,6 +813,30 @@
       "reason": "原题即使把句首代词换成姓名也能作答，不能单独检验前指。未来以必须识别代词指向的版本替代，保留历史作答。",
       "replacement_ids": [
         "transfer-cataphora-mill-records"
+      ]
+    },
+    "e1r-volunteer-toast": {
+      "family": "boast-boost-distinction",
+      "retired_on": "2026-12-01",
+      "reason": "旧题把 propose a toast 中的 toast 解释成饮品本身，而非举杯致意。",
+      "replacement_ids": [
+        "toast-harbour-ferry-crew"
+      ]
+    },
+    "r18t4-postal-address": {
+      "family": "postal-meaning",
+      "retired_on": "2026-12-01",
+      "reason": "旧题用 delivery through the mail 作为形容词 postal 的释义，题干与选项词类和范围不够平行。",
+      "replacement_ids": [
+        "postal-address-plant-society"
+      ]
+    },
+    "e1r-workweek-trial": {
+      "family": "inference-boundary",
+      "retired_on": "2026-12-01",
+      "reason": "旧题将两个 trials 搭配成 a promising result，并把结果的推广与制度的推广混在一起。",
+      "replacement_ids": [
+        "workweek-lab-pilot-caution"
       ]
     }
   }

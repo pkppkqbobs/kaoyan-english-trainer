@@ -652,6 +652,26 @@ assert.deepEqual(underlines().map(node => node.textContent), ['crew’s fund']);
 assert.equal(markedPassage().children.map(node => node.textContent).join(''), markedPhrase.passage);
 assert.ok(!descendants(markedPassage()).some(node => node.tag === 'em'));
 
+// Every reviewed range must render exactly once and only in the original text.
+const december1 = JSON.parse(fs.readFileSync('data/days/2026-12-01.json', 'utf8'));
+const bankPassages = fs.readdirSync('data/questions').filter(name => name.endsWith('.json'))
+  .flatMap(name => JSON.parse(fs.readFileSync('data/questions/' + name, 'utf8')));
+for (const [id, entry] of Object.entries(markerMetadata.passage_questions)) {
+  const q = december1.questions.find(item => item.id === id) || bankPassages.find(item => item.id === id);
+  assert.ok(q, id);
+  markerFixture([q]); mockPayloads.set('./data/question-presentations.json', markerMetadata);
+  boot(); await settlePresentation();
+  assert.deepEqual(underlines().map(node => node.textContent), [entry.text], id);
+  assert.ok(descendants(markedPassage()).includes(underlines()[0]), id);
+  assert.equal(markedPassage().children.map(node => node.textContent).join(''), q.passage, id);
+  assert.ok(choiceNodes().every(node => !node.disabled), id);
+}
+const stalePassage = structuredClone(december1.questions.find(q => q.id === 'refresh-costs-port-rates'));
+stalePassage.passage += ' This revision does not match the reviewed source.';
+markerFixture([stalePassage]); mockPayloads.set('./data/question-presentations.json', markerMetadata);
+boot(); await settlePresentation();
+assert.equal(underlines().length, 0, 'never reuse a reviewed range on a changed passage');
+
 // A design issue must not acquire a fabricated missing-underline explanation.
 const affectedSource = JSON.parse(fs.readFileSync('data/days/2026-11-17.json', 'utf8'));
 const affectedQuestion = affectedSource.questions.find(q => q.id === 'r18t2-role-route-evidence');

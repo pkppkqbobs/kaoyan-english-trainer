@@ -1,0 +1,89 @@
+[
+  {
+    "id": "toast-harbour-ferry-crew",
+    "family": "boast-boost-distinction",
+    "context_id": "toast-harbour-ferry-crew",
+    "introduced": "2026-12-01",
+    "published_on": "2026-12-01",
+    "format": "english1_reading",
+    "budget": 50,
+    "reading_budget": 120,
+    "target": "通过raise a glass与致谢语境辨析toast、roast及boost",
+    "skill": "通过raise a glass与致谢语境辨析toast、roast及boost",
+    "passage": "The crew of a small ferry gathered at the harbour office after the vessel’s final trip of the season. There were cups of tea on the table, but no formal speeches had been planned. When the harbour manager heard that the deckhands had spent several mornings helping passengers reach the temporary pier, she raised her cup and proposed a toast to the crew.\n\nThe staff did not stay long. They still had equipment to put away before the evening tide. Even so, one deckhand said it was the first time all summer that someone had publicly thanked the whole crew.",
+    "q": "What does “toast” mean in the first paragraph?",
+    "o": [
+      "A report on work completed during the season.",
+      "A gesture of thanks made by raising a drink.",
+      "An invitation to share a meal after the trip.",
+      "A request for the crew to remain in the office."
+    ],
+    "a": 1,
+    "answer_support": "she raised her cup and proposed a toast to the crew",
+    "exp": {
+      "trans": "渡轮季末，港务经理得知船员曾帮助旅客后，举杯感谢全体船员。船员之后还要收设备，但有人说这是当季首次公开感谢大家。",
+      "structure": "raised her cup 和 proposed a toast 是相连的两个动作。to the crew 表示致意的对象。",
+      "other": "deckhand 甲板船员；pier 码头；tide 潮汐。",
+      "meaning": "toast 在这里是举杯向他人表示感谢，不是指杯中的饮品。",
+      "rest": "没有提交报告、邀请用餐或要求船员留下。"
+    }
+  },
+  {
+    "id": "postal-address-plant-society",
+    "family": "postal-meaning",
+    "context_id": "postal-address-plant-society",
+    "introduced": "2026-12-01",
+    "published_on": "2026-12-01",
+    "format": "english1_reading",
+    "budget": 45,
+    "reading_budget": 120,
+    "target": "postal在语境中表示与实体邮件有关",
+    "skill": "postal在语境中表示与实体邮件有关",
+    "passage": "A gardening society used to send all of its planting notices by email. Some members, however, shared an email account or had no reliable internet connection at their allotments. The secretary now asks anyone who wants printed notices to provide a postal address. Members must still give the society a phone number in case an event is cancelled at short notice.\n\nThe society will review the arrangement after the spring planting season. It wants to know whether members receive information in time to act on it, not simply how many messages the office sends.",
+    "q": "What is a “postal address” used for in the passage?",
+    "o": [
+      "Confirming who has paid the membership fee.",
+      "Finding where a member grows plants.",
+      "Letting staff call members about cancellations.",
+      "Receiving printed notices sent by mail."
+    ],
+    "a": 3,
+    "answer_support": "anyone who wants printed notices to provide a postal address",
+    "exp": {
+      "trans": "园艺协会开始向部分会员寄纸质通知。会员仍要提供电话，以便活动临时取消时能及时联系。",
+      "structure": "asks anyone who wants printed notices to provide a postal address 把地址的用途限定为接收纸质通知。",
+      "other": "allotment 分配给个人种植的小块土地；at short notice 临时。",
+      "meaning": "postal address 是投递信函的邮寄地址，不是电邮地址。",
+      "rest": "电话用于应急通知；原文未把邮寄地址用于收会费或定位园地。"
+    }
+  },
+  {
+    "id": "workweek-lab-pilot-caution",
+    "family": "inference-boundary",
+    "context_id": "workweek-lab-pilot-caution",
+    "introduced": "2026-12-01",
+    "published_on": "2026-12-01",
+    "format": "english1_reading",
+    "budget": 55,
+    "reading_budget": 120,
+    "target": "局部结果可以支持谨慎推进，不能替代普遍适用性的证据",
+    "skill": "局部结果可以支持谨慎推进，不能替代普遍适用性的证据",
+    "passage": "Two private laboratories tried a four-day working week for three months. In both, staff reported fewer interruptions and managers saw no fall in the number of samples processed. The trials suggest that a shorter week need not reduce output when teams can rearrange routine tasks.\n\nNeither laboratory, however, handled samples that required round-the-clock monitoring. A hospital laboratory might have to add shifts to maintain the same service. Before recommending a shorter week across the sector, the authors of the report want to test it in workplaces with different staffing needs.",
+    "q": "How do the authors view the results of the trials?",
+    "o": [
+      "As evidence that most laboratories have too many shifts.",
+      "As proof that hospitals can shorten their working week.",
+      "As encouraging findings that need testing in other settings.",
+      "As a sign that staff will resist changes to their schedules."
+    ],
+    "a": 2,
+    "answer_support": "the authors of the report want to test it in workplaces with different staffing needs",
+    "exp": {
+      "trans": "两家实验室试行四天工作制后产出没有下降，但不必全天监测样本。研究者希望在不同用工情形下再验证。",
+      "structure": "第一段肯定试验结果，however 后限定适用范围，末句提出进一步验证。",
+      "other": "round-the-clock 全天候的；shift 班次；staffing 用工安排。",
+      "meaning": "作者认为结果有希望，但不能直接推广到不同类型的实验室。",
+      "rest": "没有断定多数实验室班次过多，也没有证明医院能直接缩短工作周；员工抵制并未出现。"
+    }
+  }
+]

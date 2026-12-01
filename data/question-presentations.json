@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "reviewed_on": "2026-11-17",
+  "reviewed_on": "2026-12-01",
   "scope": "Read-only quality notices and explicit marking corrections for exact historical prompts; never rewrite options, keys, reports, localStorage or published snapshots.",
   "questions": {
     "cloze-whatever-documents-registrar-p": {
@@ -44,6 +44,272 @@
           "storageId": "2026-11-17"
         }
       ]
+    }
+  },
+  "passage_questions": {
+    "r18t4-capacity-records": {
+      "family": "interference-capacity",
+      "prompt": "The word \"incompetence\" in Paragraph 1 most nearly means",
+      "passage": "An audit of a scholarship office found the same calculation error in dozens of applications. The staff had misunderstood a simple scoring rule and had received no training before using it. There was no evidence that applicants had pressured the office to change their marks. The review described the failures as incompetence rather than favouritism.\n\nThat distinction matters for the response. A clearer rule and supervised training could address the problem identified by the audit. Investigating influence from outside groups would answer a different question. An institution can make serious mistakes because its staff cannot perform a task properly, even when nobody is trying to interfere with their decisions.",
+      "text": "incompetence"
+    },
+    "r18t4-postal-address": {
+      "family": "postal-meaning",
+      "prompt": "The word \"postal\" in Paragraph 1 refers to",
+      "passage": "An online shop has discovered that some customers never see its order confirmations. They share an email account or live where internet access is unreliable. The shop now asks customers whether they also want important notices sent to a postal address. A printed letter takes longer to arrive, but it can reach people who do not regularly open an inbox.\n\nThe change is not an attempt to abandon digital sales. It recognises that a convenient channel for one customer may be a poor one for another. Offering a choice of how to receive essential information can matter more than sending every message through the newest available system.",
+      "text": "postal"
+    },
+    "r18t4-mail-archive": {
+      "family": "first-class-mail-meaning",
+      "prompt": "In the text, \"First-Class Mail\" identifies",
+      "passage": "A historian studying business letters keeps the envelopes as well as their contents. Names and dates help identify the writers, while stamps and service labels show how the letters travelled. An envelope marked First-Class Mail records the postal service used to send it. It does not establish that the writer held an important position or that the letter travelled in a premium aircraft cabin.\n\nSuch details can help reconstruct an ordinary transaction that left few other records. They need to be read for what they actually describe. A familiar expression on an envelope may identify a mailing category rather than make a judgment about the social standing of the people who used it.",
+      "text": "First-Class Mail"
+    },
+    "r18t4-regulation-energy": {
+      "family": "regulatory-framework",
+      "prompt": "The phrase \"regulatory structure\" refers to the",
+      "passage": "A group of residents wants to sell electricity from shared rooftop panels to nearby homes. The equipment is available, but the project has become difficult to organise. One authority approves installation, another sets connection rules, and a third determines who may sell power. The residents describe this regulatory structure as hard for a small cooperative to navigate.\n\nBuying better panels would not by itself remove those difficulties. The obstacles concern the rules under which the project may operate and the bodies that apply them. Simplifying the process requires deciding how those responsibilities fit together, rather than merely drawing a clearer diagram of the wires on the roof.",
+      "text": "regulatory structure"
+    },
+    "r18t4-overseer-meals": {
+      "family": "overseer-role",
+      "prompt": "The school board acts as an \"overseer\" by",
+      "passage": "A school has contracted a local company to prepare lunches. Kitchen staff order ingredients and cook the food, while the school board acts as overseer. It checks whether the meals meet the agreed standards, reads complaints and asks the provider to explain any repeated failures.\n\nThe distinction becomes important when a problem appears. The board cannot reasonably claim that signing a contract ended its responsibility. It need not run the kitchen itself, but it must examine whether the service it has commissioned is working. Oversight loses its value if it is reduced to receiving a report that nobody bothers to question.",
+      "text": "overseer"
+    },
+    "r18t4-amount-formality": {
+      "family": "amount-to-meaning",
+      "prompt": "The phrase \"amounts to\" in Paragraph 2 is closest in meaning to",
+      "passage": "A transport authority has invited residents to comment on a station plan after the main contracts have been signed. Officials promise to listen, but they cannot change the entrance, the route of the access road or the hours of construction. Only the colour of a boundary fence remains open for discussion.\n\nUnder those conditions, the consultation amounts to a formality. An opportunity to speak is of limited value when the decisions that matter have already been made. Public participation should occur while alternatives remain possible, not merely provide a final stage in a process whose outcome is no longer in doubt.",
+      "text": "amounts to"
+    },
+    "r18t4-amount-total": {
+      "family": "amount-to-meaning",
+      "prompt": "The phrase \"amount to\" in Paragraph 1 is closest in meaning to",
+      "passage": "A local newspaper wants subscribers to understand what their payments support. Its annual accounts separate printing, delivery and reporting costs. Payments to freelance reporters amount to a substantial share of the total, although each individual assignment may appear inexpensive when considered on its own.\n\nThe distinction between a single payment and the combined cost matters to the newspaper's plans. Reducing one small fee would do little if the same work then had to be purchased elsewhere. The accounts are intended to show where spending accumulates across a year, rather than suggest that the most visible invoice must be the most important one.",
+      "text": "amount to"
+    },
+    "r18t4-bare-disclosure": {
+      "family": "bare-minimum-meaning",
+      "prompt": "Calling the report \"the bare minimum\" suggests that it",
+      "passage": "An organisation has promised greater openness about executive pay. Its first report lists a broad salary range and the date when the pay committee met. It gives no explanation of the criteria used or whether benefits beyond salary were included. The information is accurate, but readers cannot tell why one executive receives more than another.\n\nThe report meets the bare minimum of the organisation's publishing policy. That is different from giving staff enough information to understand a decision. Openness requires attention to the questions people need answered, not just confirmation that the smallest required set of figures has appeared on a website.",
+      "text": "the bare minimum"
+    },
+    "r18t4-bare-grant": {
+      "family": "bare-minimum-meaning",
+      "prompt": "The phrase \"bare minimum\" refers to support that is",
+      "passage": "A grant allows a youth orchestra to hire a rehearsal room and pay the conductor. There is no money left for instrument repairs or travel to performances. The committee describes the grant as the bare minimum needed to keep rehearsals going, rather than a complete plan for developing the orchestra.\n\nThat description recognises a real benefit without exaggerating it. Rehearsals can continue, which matters to the players. But keeping one activity alive does not meet every requirement of a group that also hopes to perform and train new members. Further support would need to be judged against those wider aims.",
+      "text": "bare minimum"
+    },
+    "r18t4-bandaid-software": {
+      "family": "band-aid-remedy",
+      "prompt": "The engineer uses \"Band-Aid\" to describe a",
+      "passage": "A booking website crashes whenever too many customers arrive at once. Staff have learned to restart the server, and the service usually returns within minutes. Customers are understandably relieved when it comes back, but the same failure reappears the next busy evening.\n\nAn engineer calls the restart a Band-Aid. It restores access without changing the weakness that causes the site to fail under heavy demand. The company still needs to examine how requests are handled and where capacity is lost. A response that ends today's interruption can be useful while remaining inadequate as an answer to the recurring problem.",
+      "text": "Band-Aid"
+    },
+    "r18t4-bandaid-fundraising": {
+      "family": "band-aid-remedy",
+      "prompt": "The trustee's description of the donation as a \"Band-Aid\" stresses its",
+      "passage": "A community arts programme is about to cancel its next season when a sponsor offers a single donation. The gift pays the venue bill and allows the advertised workshops to go ahead. The organisers are grateful, but the programme has lost several regular supporters and has no dependable income for the following year.\n\nOne trustee calls the donation a Band-Aid rather than a funding strategy. The point is not to dismiss the sponsor's generosity. It is to recognise that a payment which prevents an immediate cancellation does not establish a reliable way to finance future work. The programme needs both relief now and a plan for what follows.",
+      "text": "Band-Aid"
+    },
+    "e1r-flood-planning": {
+      "family": "costs-effort-intensity",
+      "prompt": "In this passage, \"spare no effort\" is closest in meaning to",
+      "passage": "After severe flooding, a council promised to spare no effort in protecting local homes. The promise was popular, but deciding what it meant proved harder. A concrete wall would protect the town centre while pushing water towards farms downstream. Restoring wetlands would take longer, although it could reduce the pressure on both areas.\n\nOfficials eventually proposed a mixture of smaller barriers and wetland restoration. Some residents called this a retreat from the original promise. That criticism confuses determination with a willingness to accept any consequence. A serious effort to protect one community must still take account of the people who live beyond its boundary.",
+      "text": "spare no effort"
+    },
+    "e1r-skills-grant": {
+      "family": "boast-boost-distinction",
+      "prompt": "The word \"boost\" in Paragraph 1 is closest in meaning to",
+      "passage": "A training centre used to offer evening courses in a building with unreliable heating and little space for practical work. A grant has paid for repairs and allowed tutors to run smaller groups. The centre expects these changes to boost attendance, particularly among adults who had stopped coming after the first few weeks.\n\nNew facilities alone will not guarantee that result. Courses must also fit around work and family commitments. Even so, removing problems that made attendance uncomfortable gives the centre a better chance of keeping its learners. The grant is intended to strengthen participation, rather than simply produce a more impressive building for the next brochure.",
+      "text": "boost"
+    },
+    "e1r-careers-centre": {
+      "family": "boast-boost-distinction",
+      "prompt": "The word \"boasts\" in Paragraph 1 most nearly means",
+      "passage": "A university brochure says its careers centre boasts advisers from a wide range of industries. For a student wondering where a degree might lead, that sounds reassuring. An engineer, an editor and a charity manager may offer different pictures of working life.\n\nThe important test, however, is whether students can actually meet them. Advisers who appear in a brochure but have no time for appointments contribute little to everyday guidance. Publishing the number of available sessions would tell applicants more than an impressive list of names. A university can possess an excellent resource without making it easy for the people who need it to benefit.",
+      "text": "boasts"
+    },
+    "e1r-volunteer-toast": {
+      "family": "boast-boost-distinction",
+      "prompt": "The word \"toast\" in Paragraph 2 refers to",
+      "passage": "The volunteers who run a community dining room are used to working while other people eat. For its anniversary, the organisers reversed that arrangement. Local restaurant staff prepared roast vegetables and bread, and the volunteers sat down together for a meal.\n\nBefore the food arrived, the chair raised her glass and proposed a toast to the team. It was a small gesture, but an appropriate one. Much of the work that keeps a community project alive goes unnoticed because it is done reliably and without fuss. An occasion that brings those people to the table can express thanks more clearly than another report listing how many meals they have served.",
+      "text": "toast"
+    },
+    "pb18-crowded-print-fair": {
+      "family": "overcrowded-context",
+      "prompt": "The word “overcrowded” in Paragraph 2 suggests that the gallery was",
+      "passage": "On the first afternoon of a print fair, the smallest gallery held the most popular stalls. Visitors could enter freely, but once inside they found it hard to move between the tables. Some left without seeing the prints on the far wall, even though they had waited outside for half an hour.\n\nThe organiser described the gallery as overcrowded. For the second day, she moved several stalls to a hall that had been set aside for talks. The same number of people could still visit the fair; the difference was that they had enough space to stop and look.",
+      "text": "overcrowded"
+    },
+    "pb18-crowded-seed-trays": {
+      "family": "overcrowded-context",
+      "prompt": "What made some of the trays “overcrowded”?",
+      "passage": "A class planted basil in trays and kept them on the same windowsill. Where the children had used only a few seeds, the plants grew steadily. In other trays, dozens of shoots came up together and their leaves soon covered one another. The teacher described those trays as overcrowded.\n\nMoving some of the shoots into separate pots helped, although the original trays had received just as much water and sunlight. The class had expected more seeds to produce more mature plants. It found instead that the number a tray could support depended on the space each plant needed as it grew.",
+      "text": "overcrowded"
+    },
+    "pb18-demolition-stadium": {
+      "family": "demolition-meaning",
+      "prompt": "The council approved the “demolition” of the old stadium, which involved",
+      "passage": "Construction of the town’s new sports ground continued through two winters. After the local clubs occupied its changing rooms and began playing on the new pitches, the council approved the demolition of the old stadium. A contractor took down the stands and removed the concrete terraces. Local clubs were given a chance to collect turnstiles and signs before the last structures came down.\n\nSome residents had hoped that the old ground could be adapted for school sport. The council opted to keep only a small garden at the site, using bricks from the stadium to mark its boundary. That garden will preserve part of the place's history even though the venue itself will be gone.",
+      "text": "demolition"
+    },
+    "pb18-elaborate-album": {
+      "family": "elaborate-polysemy",
+      "prompt": "The word “elaborate” in Paragraph 1 is closest in meaning to",
+      "passage": "A recording studio brought a school choir in to sing a tune the pupils already knew. The producer had prepared an elaborate arrangement for the session, with separate parts for several instruments and changes of rhythm between verses. The children could follow the melody, but many lost their place when the accompaniment changed.\n\nThe arranger made a simpler version for the next session. It kept the melody and the most distinctive rhythm while dropping many of the extra parts. The change made it possible for the choir to give a confident performance without treating the original arrangement as a failure on its own terms.",
+      "text": "elaborate"
+    },
+    "pb18-given-anchor-returns": {
+      "family": "paragraph-order-anaphora",
+      "prompt": "Which paragraph provides the basis for “This distinction” and fits the gap?",
+      "passage": "In a book donation programme, volunteers accepted two kinds of material: books that the lending library could use and copies that needed to be offered elsewhere. A return slip was designed for books that the library lent out, but its name soon caused confusion at the collection desk.\n\n[Missing paragraph]\n\nThis distinction reduced misplaced books. Volunteers no longer filed items waiting to be offered elsewhere alongside copies readers were bringing back. The slip could now play its original role without deciding the fate of unrelated donations.",
+      "text": "This distinction"
+    },
+    "cl19-spot-bulletin": {
+      "family": "spot-verb-meaning",
+      "prompt": "The word \"spot\" in the text is closest in meaning to",
+      "passage": "The editor of a weekly bulletin found that a second reading on screen rarely caught small omissions. Writers knew what they had meant to say and mentally supplied the missing words as they read. She asked them to exchange drafts and read a printed copy aloud. This took only a few extra minutes, but the readers could spot omissions that had survived earlier checks. The final decision about wording remained with the person who wrote the piece.",
+      "text": "spot"
+    },
+    "cl19-spot-photo-bands": {
+      "family": "spot-verb-meaning",
+      "prompt": "What does \"spot\" mean in the third sentence?",
+      "passage": "A testing laboratory lets new staff examine a set of photographs before they use the measuring equipment. At first, the staff are asked to say only whether anything looks unusual. They soon learn to spot the faint bands that indicate uneven lighting. Only after they have reported a band does a supervisor measure its width and label the image for the record. This order helps everyone compare what they could see with what the instruments later confirmed.",
+      "text": "spot"
+    },
+    "cl19-space-light-through-cloth": {
+      "family": "spatial-preposition",
+      "prompt": "What happens when daylight passes \"through the fabric\"?",
+      "passage": "A team was testing a window shade for a reading room. A thick blind kept pedestrians from seeing inside, but it meant that people at the tables had to use lamps even on bright days. The second shade, which was made of tightly woven cloth, hid the desks from the street while allowing daylight to pass through the fabric. The designers could therefore leave the shade lowered for most of the afternoon without having to turn the lights on.",
+      "text": "through the fabric"
+    },
+    "cl19-space-buoy-boundary": {
+      "family": "spatial-preposition",
+      "prompt": "Which area does \"beyond the line of buoys\" describe?",
+      "passage": "A field worker surveyed the eelgrass growing near the mouth of a harbour. She marked out a strip along the sea wall so that later teams could repeat the count. She found the plants within this strip, but could not tell whether they reached beyond the line of buoys that marked its seaward edge. A second team took a boat across the strip the following week and counted plants farther out. The extended survey helped show where the beds ended.",
+      "text": "beyond the line of buoys"
+    },
+    "cl19-reference-wage-chart": {
+      "family": "synonym-reference",
+      "prompt": "What do \"these breaks\" refer to?",
+      "passage": "The figures in a local wage survey were collected each summer from 1970 until 1990. Four years are missing because the survey forms were lost before the results could be recorded. Early charts drew a single line across the missing years, creating the impression of steady changes for which no evidence existed. When the figures were republished, the editors left gaps in the line at the relevant dates. These breaks warn readers against treating the line as a continuous record.",
+      "text": "These breaks"
+    },
+    "refresh-amount-journal-fee": {
+      "family": "amount-to-meaning",
+      "prompt": "What does \"amounted to a ban\" imply about the fee?",
+      "passage": "A journal invited researchers to make their data public alongside their papers. Yet it charged a fee for each file, which made the service expensive for teams with large collections of data. For groups whose grants had ended, the fee amounted to a ban on sharing their full records. They could afford to post a few examples, and some did, but readers could not examine the complete material. Formally, every author had the same opportunity. In practice, the fee limited who could make use of it.",
+      "text": "amounted to a ban"
+    },
+    "refresh-costs-port-rates": {
+      "family": "costs-effort-intensity",
+      "prompt": "By saying \"at all costs\", the manager suggests that the company",
+      "passage": "For years a port operator kept its handling rates below those of neighbouring ports. The strategy at first attracted new business. As costs rose, managers postponed repairs and cut staff rather than reconsider the prices. One manager later recalled that the company had become determined to protect its market share at all costs. By the time the board changed course, some equipment could no longer be used. In his account, the biggest mistake was refusing to reconsider the policy once its effects became clear.",
+      "text": "at all costs"
+    },
+    "r19t1-transient-site-members": {
+      "family": "transient-investor-roles",
+      "prompt": "Why does the reviewer describe these visitors as \"transient\"?",
+      "passage": "The coordinators of a language-exchange site measure its popularity by the number of people who sign in each week. A reviewer applied a different test. Some members used the site only to find someone for a class assignment. They rarely returned once their assignments had been submitted. The reviewer describes these visitors as transient and leaves them out when estimating how many lasting partnerships the site supports. The site's designers, who make their figures public, agree that a busy week may tell little about how often people meet again.",
+      "text": "transient"
+    },
+    "r19t2-crate-standards": {
+      "family": "alignment-counterbalance",
+      "prompt": "What does \"aligned\" imply about the two groups' interests?",
+      "passage": "A company that delivers groceries wants suppliers to use standard crate sizes so that workers can stack the crates more quickly. A recycling cooperative supports the proposal because uniform crates are easier to collect and reuse. The two groups disagree about who should pay to replace the old crates. The cooperative would rather wait until crates wear out before replacing them, while the delivery company wants a faster change. Even so, their interests are aligned on the proposed standard.",
+      "text": "aligned"
+    },
+    "pb19-orchard-reference": {
+      "family": "paragraph-order-cataphora",
+      "prompt": "The word “their” in the opening sentence refers to",
+      "passage": "Whatever their differences over how to divide the cost, orchard owners Rosa Méndez and Daniel Hart agreed that the village needed a way to share equipment. Méndez wanted each farm to make a fixed payment for access. Hart proposed charging by the hour, arguing that a small grower could otherwise pay as much as a neighbour with three times as much land.\n\nThe village adopted Hart's plan after a vote. That choice settled how the cost would be shared, but it left a question open. Who would get a machine when several orchards needed it on the same day? The answer required a booking rule of its own.",
+      "text": "their"
+    },
+    "pc19-incorporate-workshop-booklet": {
+      "family": "incorporate-word-family",
+      "prompt": "The word “incorporated” in Paragraph 2 most nearly means that the instructors",
+      "passage": "Independent workshops offered training in different parts of the city. A local corporation paid for a shared booking service, but the workshops still ran their own classes. One employee coordinated the timetables so learners could attend more than one workshop. Instructors also agreed to cooperate on a course booklet.\n\nWhen the booklet was tested, some readers asked for more drawings. The instructors incorporated their suggestions into the next edition by adding pictures that showed how to adjust equipment. The sponsor wanted its logo on the cover, but the instructors preferred to leave corporate advertising out of the booklet.",
+      "text": "incorporated"
+    },
+    "pc19-post-clock-restoration": {
+      "family": "research-post-meaning",
+      "prompt": "The word “post” in Paragraph 1 refers to",
+      "passage": "A notice on a museum's website was widely shared by readers who admired a newly repaired clock. Most assumed it was a report about the object itself. In fact, the notice invited people to apply for a restoration post. The person chosen would spend part of each week repairing clocks and the rest showing visitors how the mechanisms worked.\n\nUntil recently applicants had to submit two examples of earlier repairs. The museum now asks for twice that number, as it wants to see whether candidates have worked with a range of objects.",
+      "text": "post"
+    },
+    "cl20-partial-noise-filter": {
+      "family": "adverb-degree-scope",
+      "prompt": "The word “partially” in Paragraph 1 suggests that the engineer",
+      "passage": "An engineer restoring early interviews found that a filter designed to eliminate background hiss also made the speakers sound muffled. A listener could hear less noise, but could also find it harder to understand the words. The engineer adjusted the filter and partially suppressed the hiss in every recording.\n\nA little noise remained, but visitors listening to the revised files could follow the conversations more easily. The archive used the same settings for all the files in the collection.",
+      "text": "partially"
+    },
+    "cl20-served-up-concert": {
+      "family": "serve-up-make-up",
+      "prompt": "The phrase “served up” in Paragraph 1 is closest in meaning to",
+      "passage": "For years the opening night of a small music festival consisted of a single recital. The new director wanted people to hear a wider range of performances without buying several tickets. On the first evening the musicians served up a mix of local songs, short improvisations and stories about how the pieces had been written.\n\nEarlier in the day volunteers had made up packs containing a programme and a map for each visitor. The packs were useful for getting around, but it was the variety on stage that people mentioned in their letters afterwards.",
+      "text": "served up"
+    },
+    "cl20-campaign-river-walk": {
+      "family": "campaign-vs-promise",
+      "prompt": "In this passage, “campaign” refers to",
+      "passage": "A coastal town promised to reopen its footbridge by September. When the work fell behind schedule, residents criticised the delay but welcomed a separate campaign to make the river walk easier to follow. Over several weeks volunteers handed out maps, put directions outside the station and led short guided walks.\n\nThe opening date attracted most of the newspaper coverage. Visitor surveys suggest it was the quieter effort to explain how to reach the river that helped people find the route.",
+      "text": "campaign"
+    },
+    "cl20-yet-another-fee": {
+      "family": "yet-another-function",
+      "prompt": "The phrase “yet another fee” in Paragraph 2 refers to",
+      "passage": "An online marketplace told customers they would see the full price before placing an order. Yet the first week of a trial showed that delivery companies could add their own fees once they took charge of an order. Some customers accepted the delivery charge because it was small.\n\nWhen the marketplace introduced yet another fee for evening orders, even some of those same customers complained. To them, the total amount on the screen mattered more than which company was charging each part of it.",
+      "text": "yet another fee"
+    },
+    "cl20-match-accuracy": {
+      "family": "match-equal-verb",
+      "prompt": "The word “match” in Paragraph 2 most nearly means",
+      "passage": "A library tested an automated system for digitising sheet music. It could copy a hundred covers in the time a member of staff took to copy ten, so managers expected it to reduce the cost of the whole project.\n\nOn pages with handwritten changes, however, the system could not match the accuracy of the library staff. It sometimes treated a changed note as a mark on the paper. The library kept the system for covers, but asked a musician to check the files in which the original scores had been altered.",
+      "text": "match"
+    },
+    "r20t1-spell-drinking-fountains": {
+      "family": "familiar-word-polysemy",
+      "prompt": "The phrase “for a spell” in Paragraph 1 means",
+      "passage": "A fault in the plumbing left several drinking fountains out of use for a spell last summer. The notices posted beside them directed visitors to a water tap at the far end of the path. The fountains were back in service before the summer ended, and maintenance staff later replaced the damaged pipe to prevent another closure.\n\nThe park is now considering an extra tap, so visitors will have a nearby alternative if repairs are needed again.",
+      "text": "for a spell"
+    },
+    "transfer-aligned-night-bus": {
+      "family": "alignment-counterbalance",
+      "prompt": "What does “aligned” mean as used in the second paragraph?",
+      "passage": "The night bus passes a railway station without stopping. The library wants it to stop there so staff can make the last train after closing. The local clinic backs the idea because patients with evening appointments often miss their connections. The library would cover the cost from existing fares, while the clinic argues for a subsidy from the town.\n\nEven so, the two institutions' interests are aligned on the additional stop. The transport board will consider the funding options only if it can add the stop without delaying the final connection.",
+      "text": "aligned"
+    },
+    "transfer-participle-wetland-method": {
+      "family": "past-participle-modifier",
+      "prompt": "What does “edited by a retired teacher” describe?",
+      "passage": "When a wetland reopened to visitors, local rangers asked volunteers to count the birds from fixed points along a trail. The volunteers followed a method described in a field guide edited by a retired teacher. A university ecologist had devised the method years earlier, but it was the teacher who adapted the text for readers with no experience of fieldwork.\n\nThe rangers kept the method the following spring. They moved two observation points away from the car park, where the sound of engines made some calls difficult to hear.",
+      "text": "edited by a retired teacher"
+    },
+    "transfer-cataphora-mill-records": {
+      "family": "paragraph-order-cataphora",
+      "prompt": "Who does “her” in “her first inspection” refer to?",
+      "passage": "The old mill's logbooks contained no noise readings for Sundays. Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah decided to study the original logbooks. Site manager Nina Beck sent the books to Shah from the mill's archive. On opening them, Shah discovered that a separate sheet recorded maintenance work on Sundays, when the regular measuring equipment was disconnected.\n\nThe council had intended to use the logs to decide when nearby residents could open their windows without being disturbed. Shah advised it to collect fresh readings before drawing any conclusions.",
+      "text": "her"
+    },
+    "vocab-backfire-library-return-slot": {
+      "family": "backfire-context",
+      "prompt": "What does “backfired” mean in the second paragraph?",
+      "passage": "A library moved its book return slot around the corner after neighbours complained about the noise of the metal flap at night. The new slot was in a quieter location, but it was hard to find after dark. Visitors who could not see it began ringing the bell at the main entrance.\n\nThe change backfired: the bell was louder than the old flap, and by the end of the week the library was receiving more complaints than before.",
+      "text": "backfired"
+    },
+    "toast-harbour-ferry-crew": {
+      "family": "boast-boost-distinction",
+      "prompt": "What does “toast” mean in the first paragraph?",
+      "passage": "The crew of a small ferry gathered at the harbour office after the vessel’s final trip of the season. There were cups of tea on the table, but no formal speeches had been planned. When the harbour manager heard that the deckhands had spent several mornings helping passengers reach the temporary pier, she raised her cup and proposed a toast to the crew.\n\nThe staff did not stay long. They still had equipment to put away before the evening tide. Even so, one deckhand said it was the first time all summer that someone had publicly thanked the whole crew.",
+      "text": "toast"
+    },
+    "postal-address-plant-society": {
+      "family": "postal-meaning",
+      "prompt": "What is a “postal address” used for in the passage?",
+      "passage": "A gardening society used to send all of its planting notices by email. Some members, however, shared an email account or had no reliable internet connection at their allotments. The secretary now asks anyone who wants printed notices to provide a postal address. Members must still give the society a phone number in case an event is cancelled at short notice.\n\nThe society will review the arrangement after the spring planting season. It wants to know whether members receive information in time to act on it, not simply how many messages the office sends.",
+      "text": "postal address"
     }
   }
 }

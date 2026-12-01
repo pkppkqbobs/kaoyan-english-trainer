@@ -89,11 +89,25 @@ def prompt_mark_ranges(q, *, required=True):
     return ranges
 
 
-def validate_presentations(root):
+def validate_presentations(root, items=None):
     metadata = load(root / "data/question-presentations.json", {})
     if not metadata:
         return
     assert metadata.get("schema_version") == 1 and isinstance(metadata.get("questions"), dict), "Invalid presentation metadata"
+    passages = metadata.get("passage_questions", {})
+    assert isinstance(passages, dict), "Invalid passage presentation metadata"
+    by_id = {q["id"]: q for q in items} if items is not None else None
+    for qid, entry in passages.items():
+        if by_id is not None:
+            q = by_id.get(qid)
+            assert q and (q["family"], q["q"], q.get("passage")) == (
+                entry["family"], entry["prompt"], entry["passage"]), f"Stale passage target: {qid}"
+        target = entry["text"]
+        assert target.strip() == target and target, f"Empty passage target: {qid}"
+        hits = re.findall(r"(?<!\w)" + re.escape(target) + r"(?!\w)", entry["passage"], re.I)
+        occurrence = entry.get("occurrence", 0)
+        assert type(occurrence) is int and 0 <= occurrence < len(hits), f"Missing passage target: {qid}"
+        assert "occurrence" in entry or len(hits) == 1, f"Ambiguous passage target: {qid}"
     rules = load(root / "data/quality-exclusions.json", [])
     for qid, entry in metadata["questions"].items():
         assert re.fullmatch(r"[a-z0-9][a-z0-9_-]{1,100}", qid), "Invalid presentation qid"
@@ -178,7 +192,7 @@ def bank(root):
         stems.add(stem)
     if len({q["family"] for q in items}) < 8:
         raise ValueError("At least eight target families are required")
-    validate_presentations(root)
+    validate_presentations(root, items)
     # Maintenance metadata affects variant spacing only, never scoring or learning dates.
     contexts = load(root / "data/question-contexts.json", {}).get("contexts", {})
     for q in items:

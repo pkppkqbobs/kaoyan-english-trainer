@@ -414,6 +414,23 @@
     if (count) node.classList.remove('hidden');
     else node.classList.add('hidden');
   }
+  function reviewedPassageRanges(q) {
+    const entry = presentations?.passage_questions?.[q.id];
+    if (!entry || entry.prompt !== q.q || entry.family !== q.family || entry.passage !== q.passage) return null;
+    return passageTargetRanges(q.passage, entry.text, entry.occurrence);
+  }
+  function passageTargetRanges(text, target, occurrence) {
+    if (typeof target !== 'string' || !target) return [];
+    const literal = target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]");
+    const word = '\\p{L}\\p{M}\\p{N}_';
+    const matches = [...text.matchAll(new RegExp('(^|[^' + word + '])(' + literal + ')(?![' + word + '])', 'giu'))];
+    if (occurrence === undefined && matches.length !== 1) return [];
+    if (occurrence !== undefined && (!Number.isInteger(occurrence) || occurrence < 0)) return [];
+    const match = matches[occurrence ?? 0];
+    if (!match) return [];
+    const start = match.index + match[1].length;
+    return [[start, start + match[2].length]];
+  }
   function passageRanges(q) {
     const quote = /"([^"]+)"|“([^”]+)”|‘(.+?)’(?=\s|[.,!?)]|$)|'(.+?)'(?=\s|[.,!?)]|$)/u.exec(q.q);
     if (!quote) return [];
@@ -434,20 +451,16 @@
       text = selected[0]; offset = selected.index;
     }
     const sentence = /\b(opening|first|second|third|fourth|fifth|last|final) sentence\b/i.exec(location);
-    if (sentence && typeof Intl.Segmenter === 'function') {
+    if (sentence) {
+      if (typeof Intl.Segmenter !== 'function') return [];
       const positions = {opening: 0, first: 0, second: 1, third: 2, fourth: 3, fifth: 4, last: -1, final: -1};
       const sentences = [...new Intl.Segmenter('en', {granularity: 'sentence'}).segment(text)];
       const selected = sentences.at(positions[sentence[1].toLowerCase()]);
       if (!selected) return [];
       text = selected.segment; offset += selected.index;
     }
-    const literal = target.replace(/[.*+?^$(){}|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]");
-    const word = '\\p{L}\\p{M}\\p{N}_';
-    const matches = [...text.matchAll(new RegExp('(^|[^' + word + '])(' + literal + ')(?![' + word + '])', 'giu'))];
     // Multiple occurrences without a decisive locator are left as plain text.
-    if (matches.length !== 1) return [];
-    const match = matches[0], start = offset + match.index + match[1].length;
-    return [[start, start + match[2].length]];
+    return passageTargetRanges(text, target).map(([a, b]) => [a + offset, b + offset]);
   }
   function paintMarkedText(node, text, ranges) {
     if (!ranges?.length) { node.textContent = text; return; }
@@ -469,7 +482,12 @@
   function paintPrompt(view) {
     const ranges = promptRanges(view.q);
     view.valid = ranges !== null;
-    paintMarkedText(view.node, view.q.q, ranges);
+    const reviewed = view.passage && reviewedPassageRanges(view.q);
+    if (view.passage) paintMarkedText(view.passage, view.q.passage, reviewed ?? passageRanges(view.q));
+    // A verified target belongs in the source passage, not twice (and not
+    // in a longer quotation in the stem when only a pronoun is being tested).
+    const sourceHasTarget = view.passage && (reviewed?.length || !underlineReference.test(view.q.q));
+    paintMarkedText(view.node, view.q.q, sourceHasTarget ? [] : ranges);
     const invalid = invalidPresentation(view.q);
     view.status.textContent = !view.valid ? (presentations ? '题目未提供可核验的划线范围，暂不可作答；请刷新或反馈此题。' : '正在读取题干标记，标记显示后才可作答。') :
       invalid ? (invalid.kind === 'question_design' ? '' : '此划线是维护时补充的明确范围，原版未显示目标。') + invalid.invalid_reason : '';
@@ -504,11 +522,8 @@
     })();
   }
   function questionPrompt(parent, q, answered) {
-    if (q.passage) {
-      const passage = paragraph(parent, '', 'sentence reading-passage');
-      paintMarkedText(passage, q.passage, passageRanges(q));
-    }
-    const view = {q, answered, controls: [], node: paragraph(parent, '', 'sentence'),
+    const passage = q.passage ? paragraph(parent, '', 'sentence reading-passage') : null;
+    const view = {q, passage, answered, controls: [], node: paragraph(parent, '', 'sentence'),
       status: paragraph(parent, '', 'notice hidden'), valid: false};
     promptViews.add(view); paintPrompt(view);
     if (!view.valid) loadPresentations();
