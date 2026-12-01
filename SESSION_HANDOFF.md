@@ -12,8 +12,8 @@
 
 ## 已核验网页进度
 
-最近已接受的完整daily：题单日期2026-11-30，[Issue #64](https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/64)，4/8，犹豫标记0题；来自已接受成绩与唯一已发布题单。
-当前题单日期：2026-12-01；完成状态：未验证。即使本轮全对，也不能替代其他机制的后续跨日验证。
+最近已接受的完整daily：题单日期2026-12-01，[Issue #65](https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/65)，5/8，犹豫标记0题；来自已接受成绩与唯一已发布题单。
+当前题单日期：2026-12-01；完成状态：已核验。即使本轮全对，也不能替代其他机制的后续跨日验证。
 网页errors/streak只使用有效主测口径；不把纸质记录加入，也不把同日重做当成跨日掌握。
 旧汇总的已接受成绩仍保留；不能从缺失题号的旧报告补造完整8题或具体选择。
 可选文章专项发布日期为2026-11-28，对应学习日期2026-11-28。
@@ -40,7 +40,7 @@
 - 主语—动作—对象与政策条件（semantic-action-roles、transient-investor-roles）：用户因看到 the same elite women 选 A。后段说少数人兼任席位，不是作用被低估；题干对应挪威例证前 That 回指的董事会经验不足。C 用 unqualifie… 网页错误数/streak单列于JSON。
 - 作者态度、评价对象与转折（attribution-stance、author-stance）：用户看到 more opportunities，联想到 greatly broaden career options。such 回指董事会席位机会；提案的目的不等于作者对普遍效果的… 网页错误数/streak单列于JSON。
 - 修饰关系与熟词搭配（short-term-lasting-benefits、past-participle-modifier）：用户最终选 B，曾认为 D 更好，但觉得 B 更贴原文。原文说改变抱负，不是满足已有抱负；作者把短暂的知名度与持久的社区收益对照，较支持 D。天津新东方列 C，未找到研招网本题答案… 网页错误数/streak单列于JSON。
-- Part B 标题匹配与篇章衔接（paragraph-order-cataphora、summary-location）：把D排在E前，因为认为E段his必须先有人名。E同句随后给出Dale Carnegie。纸质后五段F→G→B→C→A正确。 网页错误数/streak单列于JSON。
+- Part B 标题匹配与篇章衔接（paragraph-order-cataphora、heading-global-allocation）：把D排在E前，因为认为E段his必须先有人名。E同句随后给出Dale Carnegie。纸质后五段F→G→B→C→A正确。 网页错误数/streak单列于JSON。
 
 ## 待确认
 

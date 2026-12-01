@@ -5463,6 +5463,99 @@
       "qid": "text4-agency-inaction-d",
       "round_id": "mx2sqach-9ktg5le8",
       "source_date": "2026-11-30"
+    },
+    {
+      "date": "2026-12-01",
+      "family": "belief-negation-clause",
+      "ok": true,
+      "ms": 95849,
+      "uncertain": false,
+      "origin": 65,
+      "qid": "refresh-belief-delayed-wages",
+      "round_id": "mx482rs4-ngalsiky",
+      "source_date": "2026-12-01",
+      "slow_threshold_ms": 105000
+    },
+    {
+      "date": "2026-12-01",
+      "family": "social-message-inference",
+      "ok": true,
+      "ms": 30832,
+      "uncertain": false,
+      "origin": 65,
+      "qid": "social-message-criticism-membership-c",
+      "round_id": "mx482rs4-ngalsiky",
+      "source_date": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "family": "conceivably",
+      "ok": true,
+      "ms": 94496,
+      "uncertain": false,
+      "origin": 65,
+      "qid": "refresh-conceivably-carpentry-course",
+      "round_id": "mx482rs4-ngalsiky",
+      "source_date": "2026-12-01",
+      "slow_threshold_ms": 100000
+    },
+    {
+      "date": "2026-12-01",
+      "family": "summary-location",
+      "ok": true,
+      "ms": 18787,
+      "uncertain": false,
+      "origin": 65,
+      "qid": "summary-trials-next-question",
+      "round_id": "mx482rs4-ngalsiky",
+      "source_date": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "family": "past-participle-modifier",
+      "ok": false,
+      "ms": 121620,
+      "uncertain": false,
+      "origin": 65,
+      "qid": "transfer-participle-wetland-method",
+      "round_id": "mx482rs4-ngalsiky",
+      "source_date": "2026-12-01",
+      "slow_threshold_ms": 105000
+    },
+    {
+      "date": "2026-12-01",
+      "family": "backfire-context",
+      "ok": false,
+      "ms": 7783,
+      "uncertain": false,
+      "origin": 65,
+      "qid": "vocab-backfire-library-return-slot",
+      "round_id": "mx482rs4-ngalsiky",
+      "source_date": "2026-12-01",
+      "slow_threshold_ms": 100000
+    },
+    {
+      "date": "2026-12-01",
+      "family": "costs-effort-intensity",
+      "ok": false,
+      "ms": 126016,
+      "uncertain": false,
+      "origin": 65,
+      "qid": "refresh-costs-port-rates",
+      "round_id": "mx482rs4-ngalsiky",
+      "source_date": "2026-12-01",
+      "slow_threshold_ms": 105000
+    },
+    {
+      "date": "2026-12-01",
+      "family": "text4-federal-state-boundary",
+      "ok": true,
+      "ms": 131306,
+      "uncertain": false,
+      "origin": 65,
+      "qid": "text4-airspace-exclusive-d",
+      "round_id": "mx482rs4-ngalsiky",
+      "source_date": "2026-12-01"
     }
   ],
   "issues": [
@@ -5529,6 +5622,7 @@
     61,
     62,
     63,
-    64
+    64,
+    65
   ]
 }

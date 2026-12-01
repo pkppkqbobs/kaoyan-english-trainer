@@ -64,7 +64,8 @@
     61,
     62,
     63,
-    64
+    64,
+    65
   ],
   "families": {
     "absolute-language": {
@@ -219,12 +220,12 @@
     },
     "backfire-context": {
       "streak": 0,
-      "errors": 0,
-      "last": null,
-      "due": "2026-12-01",
+      "errors": 1,
+      "last": "2026-12-01",
+      "due": "2026-12-02",
       "slow_or_uncertain": false,
       "reported_confusion": false,
-      "observed_days": 0,
+      "observed_days": 1,
       "observation_priority": 0
     },
     "band-aid-remedy": {
@@ -258,13 +259,13 @@
       "observation_priority": 1
     },
     "belief-negation-clause": {
-      "streak": 2,
+      "streak": 3,
       "errors": 3,
-      "last": "2026-11-17",
-      "due": "2026-11-21",
+      "last": "2026-12-01",
+      "due": "2026-12-08",
       "slow_or_uncertain": true,
       "reported_confusion": false,
-      "observed_days": 9,
+      "observed_days": 10,
       "observation_priority": 0
     },
     "boast-boost-distinction": {
@@ -478,13 +479,13 @@
       "observation_priority": 0
     },
     "conceivably": {
-      "streak": 0,
+      "streak": 1,
       "errors": 3,
-      "last": "2026-11-19",
-      "due": "2026-11-20",
+      "last": "2026-12-01",
+      "due": "2026-12-03",
       "slow_or_uncertain": true,
       "reported_confusion": false,
-      "observed_days": 9,
+      "observed_days": 10,
       "observation_priority": 0
     },
     "concession-claim-scope": {
@@ -539,12 +540,12 @@
     },
     "costs-effort-intensity": {
       "streak": 0,
-      "errors": 2,
-      "last": "2026-11-28",
-      "due": "2026-11-29",
+      "errors": 3,
+      "last": "2026-12-01",
+      "due": "2026-12-01",
       "slow_or_uncertain": true,
       "reported_confusion": true,
-      "observed_days": 3,
+      "observed_days": 4,
       "observation_priority": 3
     },
     "crack-polysemy": {
@@ -1169,12 +1170,12 @@
     },
     "past-participle-modifier": {
       "streak": 0,
-      "errors": 1,
-      "last": "2026-11-28",
-      "due": "2026-11-29",
+      "errors": 2,
+      "last": "2026-12-01",
+      "due": "2026-12-01",
       "slow_or_uncertain": true,
       "reported_confusion": true,
-      "observed_days": 2,
+      "observed_days": 3,
       "observation_priority": 3
     },
     "past-tense-happiness": {
@@ -1510,11 +1511,11 @@
     "social-message-inference": {
       "streak": 0,
       "errors": 2,
-      "last": "2026-11-25",
-      "due": "2026-11-26",
+      "last": "2026-12-01",
+      "due": "2026-12-01",
       "slow_or_uncertain": true,
       "reported_confusion": true,
-      "observed_days": 8,
+      "observed_days": 9,
       "observation_priority": 3
     },
     "spatial-preposition": {
@@ -1568,13 +1569,13 @@
       "observation_priority": 0
     },
     "summary-location": {
-      "streak": 0,
+      "streak": 1,
       "errors": 5,
-      "last": "2026-11-27",
-      "due": "2026-11-28",
+      "last": "2026-12-01",
+      "due": "2026-12-03",
       "slow_or_uncertain": true,
       "reported_confusion": false,
-      "observed_days": 21,
+      "observed_days": 22,
       "observation_priority": 0
     },
     "susceptibility-vocab": {
@@ -1710,11 +1711,11 @@
     "text4-federal-state-boundary": {
       "streak": 0,
       "errors": 0,
-      "last": "2026-11-04",
-      "due": "2026-11-05",
+      "last": "2026-12-01",
+      "due": "2026-12-01",
       "slow_or_uncertain": true,
       "reported_confusion": true,
-      "observed_days": 5,
+      "observed_days": 6,
       "observation_priority": 3
     },
     "text4-historical-inference": {
