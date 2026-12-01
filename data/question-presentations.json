@@ -310,6 +310,18 @@
       "prompt": "What is a “postal address” used for in the passage?",
       "passage": "A gardening society used to send all of its planting notices by email. Some members, however, shared an email account or had no reliable internet connection at their allotments. The secretary now asks anyone who wants printed notices to provide a postal address. Members must still give the society a phone number in case an event is cancelled at short notice.\n\nThe society will review the arrangement after the spring planting season. It wants to know whether members receive information in time to act on it, not simply how many messages the office sends.",
       "text": "postal address"
+    },
+    "transfer-participle-harbour-gate-photo": {
+      "family": "past-participle-modifier",
+      "prompt": "What does “taken before the storm” describe?",
+      "passage": "After a storm jammed a harbour gate, engineers had to decide whether the damage was new. A safety inspector compared a photograph of the harbour gate taken before the storm with a sketch made during the repairs. The photograph showed that one hinge was already out of line. The sketch recorded a fresh crack in the concrete beside the hinge.\n\nThe inspector concluded that the storm had made an existing weakness worse. The harbour authority therefore ordered both the hinge and the surrounding concrete to be examined before the gate reopened.",
+      "text": "taken before the storm"
+    },
+    "transfer-costs-orchestra-access": {
+      "family": "costs-effort-intensity",
+      "prompt": "By saying “at all costs”, the chair suggests that the committee was prepared to",
+      "passage": "When the lease on its rehearsal room expired, a community orchestra had to choose between renting a smaller room in town and moving to a cheaper building outside it. Several players favoured the cheaper building, arguing that the savings could pay for new instruments. The committee instead voted to keep rehearsals in town, where members without cars could still attend.\n\nThe chair later said the committee was determined to keep rehearsals accessible “at all costs”. In practice, the higher rent meant fewer guest performers and a delay in replacing some ageing instruments. The chair called those cuts a price worth paying.",
+      "text": "at all costs"
     }
   }
 }

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "transfer-participle-harbour-gate-photo",
+    "family": "past-participle-modifier",
+    "context_id": "harbour-gate-before-storm-photo",
+    "introduced": "2026-12-01",
+    "published_on": "2026-12-01",
+    "format": "english1_reading",
+    "budget": 50,
+    "reading_budget": 120,
+    "target": "区分 of 短语里的名词和真正被过去分词修饰的中心词",
+    "skill": "区分 of 短语里的名词和真正被过去分词修饰的中心词",
+    "passage": "After a storm jammed a harbour gate, engineers had to decide whether the damage was new. A safety inspector compared a photograph of the harbour gate taken before the storm with a sketch made during the repairs. The photograph showed that one hinge was already out of line. The sketch recorded a fresh crack in the concrete beside the hinge.\n\nThe inspector concluded that the storm had made an existing weakness worse. The harbour authority therefore ordered both the hinge and the surrounding concrete to be examined before the gate reopened.",
+    "q": "What does “taken before the storm” describe?",
+    "o": [
+      "The sketch made during the repairs.",
+      "The crack found beside the hinge.",
+      "The photograph examined by the inspector.",
+      "The harbour gate shown in the photograph."
+    ],
+    "a": 2,
+    "answer_support": "a photograph of the harbour gate taken before the storm",
+    "exp": {
+      "trans": "风暴过后，检查员用事前照片和修理时的草图判断损坏：铰链早已错位，旁边的混凝土上则有一道新裂缝。",
+      "structure": "compared A with B 的 A 是 a photograph [of the harbour gate] [taken before the storm]。of 短语说照片拍了什么，taken 短语说照片什么时候拍的。",
+      "other": "jam 卡住；hinge 铰链；out of line 错位。",
+      "meaning": "take a photograph 表示拍照；taken before the storm 表示照片在风暴前拍摄。闸门是照片里的对象，而不是这个分词短语的修饰对象。",
+      "rest": "草图是在修理期间画的。裂缝由草图记录，闸门是照片里的对象，都不是 taken before the storm 的修饰对象。"
+    }
+  },
+  {
+    "id": "transfer-costs-orchestra-access",
+    "family": "costs-effort-intensity",
+    "context_id": "orchestra-rehearsal-access-rent-tradeoff",
+    "introduced": "2026-12-01",
+    "published_on": "2026-12-01",
+    "format": "english1_reading",
+    "budget": 50,
+    "reading_budget": 120,
+    "target": "区分说话者希望保住的目标与为此接受的代价",
+    "skill": "区分说话者希望保住的目标与为此接受的代价",
+    "passage": "When the lease on its rehearsal room expired, a community orchestra had to choose between renting a smaller room in town and moving to a cheaper building outside it. Several players favoured the cheaper building, arguing that the savings could pay for new instruments. The committee instead voted to keep rehearsals in town, where members without cars could still attend.\n\nThe chair later said the committee was determined to keep rehearsals accessible “at all costs”. In practice, the higher rent meant fewer guest performers and a delay in replacing some ageing instruments. The chair called those cuts a price worth paying.",
+    "q": "By saying “at all costs”, the chair suggests that the committee was prepared to",
+    "o": [
+      "finance new instruments by moving rehearsals out of town.",
+      "accept cuts elsewhere to keep rehearsals accessible.",
+      "maintain its usual programme by charging players more.",
+      "limit participation to keep overall spending down."
+    ],
+    "a": 1,
+    "answer_support": "the higher rent meant fewer guest performers and a delay in replacing some ageing instruments",
+    "exp": {
+      "trans": "乐团决定继续在镇上排练，让没有车的成员也能参加。房租较高，代价是少请客座演奏者、推迟更换部分老旧乐器。",
+      "structure": "第一段 several players favoured… 与 the committee instead voted… 要分主体。第二段 higher rent meant… 说明委员会为自己的目标接受的后果。",
+      "other": "lease 租约；rehearsal 排练；ageing 日渐老旧的。",
+      "meaning": "at all costs 在这里强调为了保住排练的可达性，愿意牺牲其他项目，不是说削减项目本身就是目标。",
+      "rest": "搬到镇外省钱买乐器是部分成员的主张；未提收更高费用，限制参与更与委员会的目的相反。"
+    }
+  }
+]

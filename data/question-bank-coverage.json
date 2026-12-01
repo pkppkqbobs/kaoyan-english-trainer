@@ -3,12 +3,12 @@
   "as_of": "2026-12-01",
   "scope": "Question definitions and candidate availability on the report date.",
   "summary": {
-    "source_questions": 582,
-    "available_candidates": 484,
-    "available_contexts": 480,
+    "source_questions": 584,
+    "available_candidates": 486,
+    "available_contexts": 482,
     "available_families": 184,
     "retired_questions": 98,
-    "available_reading_passages": 104
+    "available_reading_passages": 106
   },
   "families": {
     "absolute-language": {
@@ -200,8 +200,8 @@
       "contexts": 2
     },
     "costs-effort-intensity": {
-      "candidates": 3,
-      "contexts": 3
+      "candidates": 4,
+      "contexts": 4
     },
     "crack-polysemy": {
       "candidates": 2,
@@ -452,8 +452,8 @@
       "contexts": 8
     },
     "past-participle-modifier": {
-      "candidates": 1,
-      "contexts": 1
+      "candidates": 2,
+      "contexts": 2
     },
     "past-tense-happiness": {
       "candidates": 1,
