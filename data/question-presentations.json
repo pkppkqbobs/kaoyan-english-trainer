@@ -310,6 +310,12 @@
       "prompt": "What is a “postal address” used for in the passage?",
       "passage": "A gardening society used to send all of its planting notices by email. Some members, however, shared an email account or had no reliable internet connection at their allotments. The secretary now asks anyone who wants printed notices to provide a postal address. Members must still give the society a phone number in case an event is cancelled at short notice.\n\nThe society will review the arrangement after the spring planting season. It wants to know whether members receive information in time to act on it, not simply how many messages the office sends.",
       "text": "postal address"
+    },
+    "cloze-measure-museum-coverage": {
+      "family": "familiar-word-polysemy",
+      "prompt": "What does “measure” mean in the second sentence?",
+      "passage": "The museum could count how many school groups booked visits, but those figures left out schools unable to afford the bus fare. In its next report, the museum used the share of local schools that had visited at least once as a measure of access. The new figure barely changed even though bookings rose. Staff found that several nearby schools had begun bringing two classes a year instead of one, while schools farther away continued to stay away.",
+      "text": "measure"
     }
   }
 }

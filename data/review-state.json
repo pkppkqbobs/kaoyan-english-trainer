@@ -699,6 +699,16 @@
       "observed_days": 4,
       "observation_priority": 3
     },
+    "evidence-to-remedy": {
+      "streak": 0,
+      "errors": 0,
+      "last": null,
+      "due": "2026-12-02",
+      "slow_or_uncertain": false,
+      "reported_confusion": false,
+      "observed_days": 0,
+      "observation_priority": 0
+    },
     "example-claim-scope": {
       "streak": 2,
       "errors": 4,
@@ -788,6 +798,16 @@
       "reported_confusion": true,
       "observed_days": 1,
       "observation_priority": 2
+    },
+    "go-by-time-context": {
+      "streak": 0,
+      "errors": 0,
+      "last": null,
+      "due": "2026-12-02",
+      "slow_or_uncertain": false,
+      "reported_confusion": false,
+      "observed_days": 0,
+      "observation_priority": 0
     },
     "hand-over-transfer": {
       "streak": 0,
@@ -1188,6 +1208,16 @@
       "reported_confusion": true,
       "observed_days": 0,
       "observation_priority": 1
+    },
+    "performance-score-collocation": {
+      "streak": 0,
+      "errors": 0,
+      "last": null,
+      "due": "2026-12-02",
+      "slow_or_uncertain": false,
+      "reported_confusion": false,
+      "observed_days": 0,
+      "observation_priority": 0
     },
     "phrasal-verb-illness": {
       "streak": 3,

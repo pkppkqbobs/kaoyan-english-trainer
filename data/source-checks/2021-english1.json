@@ -1,0 +1,24 @@
+{
+  "exam": "2021-english1",
+  "checked_on": "2026-12-02",
+  "scope": "Section I Q7、10、11、15及 measure 词义",
+  "sources": [
+    {
+      "title": "新东方 2021 年考研英语一完形解析",
+      "url": "https://kaoyan.xdf.cn/202101/11140174.html",
+      "covers": "答词及一种常见选项排列"
+    },
+    {
+      "title": "2021 年全国硕士研究生招生考试英语（一）试卷转载",
+      "url": "https://bj.xhd.cn/ky/zt/833908.html",
+      "covers": "核对空格上下文；选项排列与另一来源有差异"
+    }
+  ],
+  "answer_words": {
+    "7": "included",
+    "10": "scored",
+    "11": "went by",
+    "15": "treatments"
+  },
+  "option_order_note": "不同版本用答词核对，不混用字母。"
+}

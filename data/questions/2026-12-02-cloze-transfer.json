@@ -1,0 +1,106 @@
+[
+  {
+    "id": "cloze-score-safety-certification",
+    "family": "performance-score-collocation",
+    "context_id": "safety-certification-points",
+    "introduced": "2026-12-02",
+    "published_on": "2026-12-02",
+    "budget": 45,
+    "target": "score higher on a test 表示在测试中得分更高",
+    "skill": "语境与搭配辨析",
+    "q": "Apprentices could pass the safety certification only by earning at least 80 points in a written assessment. Those who had practised with the sample questions generally ___ higher on the test.",
+    "o": [
+      "played",
+      "graded",
+      "scored",
+      "judged"
+    ],
+    "a": 2,
+    "exp": {
+      "trans": "这项安全资格认证的笔试至少要拿到 80 分。做过样题的学徒通常考得更高。",
+      "meaning": "score higher on a test 表示在测试中得分更高。play 不是答卷得分，grade 和 judge 指评分或评判，不是考生取得分数的动作。",
+      "structure": "先给出最低合格分数，再描述考生取得的分数。",
+      "other": "written assessment：笔试；earn points：获得分数。",
+      "rest": "score higher on a test 表示在测试中得分更高。play 不是答卷得分，grade 和 judge 指评分或评判，不是考生取得分数的动作。"
+    }
+  },
+  {
+    "id": "cloze-measure-museum-coverage",
+    "family": "familiar-word-polysemy",
+    "context_id": "museum-access-report-coverage-indicator",
+    "introduced": "2026-12-02",
+    "published_on": "2026-12-02",
+    "budget": 45,
+    "target": "区分衡量指标、行动措施和原始计数",
+    "skill": "语境与搭配辨析",
+    "q": "What does “measure” mean in the second sentence?",
+    "o": [
+      "An indicator used to assess access.",
+      "An action taken to improve access.",
+      "A count of bookings made by schools.",
+      "A target for the number of visits."
+    ],
+    "a": 0,
+    "exp": {
+      "trans": "博物馆能统计学校团体的预约次数，却不能靠这个数字反映因车费过高而来不了的学校。于是下份报告采用至少来过一次的本地学校占比来衡量可及性。",
+      "meaning": "measure 在此指衡量用的指标。这个比例不等于预约总次数，也不是目标值或改善措施。",
+      "structure": "第二句的 use A as B 说明所用指标及其用途。",
+      "other": "share：比例；leave out：未计入。",
+      "rest": "measure 在此指衡量用的指标。这个比例不等于预约总次数，也不是目标值或改善措施。"
+    },
+    "passage": "The museum could count how many school groups booked visits, but those figures left out schools unable to afford the bus fare. In its next report, the museum used the share of local schools that had visited at least once as a measure of access. The new figure barely changed even though bookings rose. Staff found that several nearby schools had begun bringing two classes a year instead of one, while schools farther away continued to stay away.",
+    "answer_support": "used the share of local schools that had visited at least once as a measure of access",
+    "format": "english1_reading",
+    "reading_budget": 65
+  },
+  {
+    "id": "cloze-diagnostics-lift-repairs",
+    "family": "evidence-to-remedy",
+    "context_id": "lift-fault-diagnosis-to-repair",
+    "introduced": "2026-12-02",
+    "published_on": "2026-12-02",
+    "budget": 45,
+    "target": "plan different repairs 是根据已查明的原因安排解决办法",
+    "skill": "语境与搭配辨析",
+    "q": "Two lifts kept stopping between floors. Engineers traced one fault to a damaged cable and the other to a faulty sensor. With both faults confirmed, staff ordered the necessary replacement parts. The findings allowed them to plan different ___ for the two lifts.",
+    "o": [
+      "symptoms",
+      "causes",
+      "repairs",
+      "inspections"
+    ],
+    "a": 2,
+    "exp": {
+      "trans": "两部电梯反复停在楼层之间。工程师发现一部是电缆受损，另一部是传感器失灵。查明原因后，工作人员得以制定不同的维修方案。",
+      "meaning": "plan different repairs 是根据已查明的原因安排解决办法。symptoms 是已经出现的现象，causes 是已经查明的原因，原文的检查已经帮助定位故障。",
+      "structure": "故障表现、故障原因、采取的修理措施是不同阶段。",
+      "other": "trace A to B：找出 A 起因于 B。",
+      "rest": "plan different repairs 是根据已查明的原因安排解决办法。symptoms 是已经出现的现象，causes 是已经查明的原因，原文的检查已经帮助定位故障。"
+    }
+  },
+  {
+    "id": "cloze-go-by-contract-timing",
+    "family": "go-by-time-context",
+    "context_id": "market-lease-years-elapse",
+    "introduced": "2026-12-02",
+    "published_on": "2026-12-02",
+    "budget": 45,
+    "target": "Several months went by 表示过去了好几个月",
+    "skill": "语境与搭配辨析",
+    "q": "Several months ___ before the market’s traders began to open in the evenings. There was no fixed opening date; each trader made the change when demand was strong enough.",
+    "o": [
+      "came due",
+      "went by",
+      "drew in",
+      "ran out"
+    ],
+    "a": 1,
+    "exp": {
+      "trans": "过了好几个月，市场的商户才开始在晚上营业。商户可以按照需求自行决定何时调整，没有规定日期。",
+      "meaning": "Several months went by 表示过去了好几个月。came due 表示到付款等期限，drew in 常用于白昼变短，ran out 指有固定限额的时间用尽。这里既没有截止日期，也没有用完规定的时间。",
+      "structure": "before 引导后发生的动作，前半句给出经过的时间。",
+      "other": "fixed：预先设定的；demand：需求。",
+      "rest": "Several months went by 表示过去了好几个月。came due 表示到付款等期限，drew in 常用于白昼变短，ran out 指有固定限额的时间用尽。这里既没有截止日期，也没有用完规定的时间。"
+    }
+  }
+]
