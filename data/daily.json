@@ -1,794 +1,576 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "repo": "pkppkqbobs/kaoyan-english-trainer",
   "questions": [
     {
-      "id": "r18t4-amount-formality",
-      "family": "amount-to-meaning",
-      "introduced": "2026-11-17",
-      "published_on": "2026-11-17",
+      "id": "t17t2-astronomical-price",
+      "family": "astronomy-word-family",
+      "introduced": "2026-11-09",
+      "published_on": "2026-11-09",
       "budget": 45,
-      "reading_budget": 120,
-      "format": "english1_reading",
-      "passage": "A transport authority has invited residents to comment on a station plan after the main contracts have been signed. Officials promise to listen, but they cannot change the entrance, the route of the access road or the hours of construction. Only the colour of a boundary fence remains open for discussion.\n\nUnder those conditions, the consultation amounts to a formality. An opportunity to speak is of limited value when the decisions that matter have already been made. Public participation should occur while alternatives remain possible, not merely provide a final stage in a process whose outcome is no longer in doubt.",
-      "q": "The phrase \"amounts to\" in Paragraph 2 is closest in meaning to",
+      "target": "astronomical in a figurative context",
+      "skill": "astronomical in a figurative context",
+      "q": "A concert hall receives a repair quote far above its entire annual income. The chair calls the price astronomical. What does astronomical mean here?",
       "o": [
-        "is effectively.",
-        "is caused by.",
-        "depends upon.",
-        "argues against."
+        "Based on the recorded movements of distant planets.",
+        "Paid as part of a trained astronaut's mission costs.",
+        "Calculated by scientists working in an observatory.",
+        "Extremely large compared with the hall's resources."
       ],
-      "a": 0,
-      "target": "amount to在评价语境表示实际上相当于",
-      "skill": "amount to在评价语境表示实际上相当于",
-      "origin_session": "2026-11-17-2018-text4",
-      "answer_support": "the consultation amounts to a formality",
+      "a": 3,
+      "origin_session": "2026-11-09-2017-text2",
       "exp": {
-        "trans": "主要决定已定，居民仅能讨论围栏颜色，因此所谓咨询实际只剩形式。",
-        "structure": "前段提供受限范围，后段以amounts to对咨询的实质作评价。",
-        "other": "formality：形式性程序；consultation：征求意见。",
-        "meaning": "is effectively表达实际上等于、实质上是；本句不是数字总计，也不表示因果或反对。",
-        "rest": "is caused by改成因果；depends upon改成依赖条件；argues against改成持反对观点。"
+        "trans": "音乐厅收到的维修报价远超其全年收入，负责人称价格astronomical。这里是什么意思？",
+        "structure": "far above its entire annual income给出数量尺度；astronomical作表语，评价price而非学科、人物或测量方式。",
+        "other": "repair quote维修报价；annual income年收入；resources可用资源。",
+        "meaning": "astronomical可以表示极其巨大的、天文数字般的；这里由价格与年收入的比较支持比喻义。此形容词是教学延伸，不新增为用户已确认框词。",
+        "rest": "行星运动、宇航员任务开支和天文台计算都套入天文字面话题，忽略了句中唯一给出的金额比较。"
       },
-      "context_id": "r18t4-reading:amount-formality"
+      "context_id": "concert-hall-repair-quote-figurative-astronomical"
     },
     {
-      "id": "transfer-aligned-night-bus",
-      "family": "alignment-counterbalance",
-      "context_id": "night-bus-station-stop-funding-disagreement",
-      "introduced": "2026-11-29",
-      "published_on": "2026-11-29",
-      "format": "english1_reading",
-      "budget": 45,
-      "reading_budget": 105,
-      "target": "定位一致的具体目标，区分费用分歧及动机",
-      "skill": "定位一致的具体目标，区分费用分歧及动机",
-      "passage": "The night bus passes a railway station without stopping. The library wants it to stop there so staff can make the last train after closing. The local clinic backs the idea because patients with evening appointments often miss their connections. The library would cover the cost from existing fares, while the clinic argues for a subsidy from the town.\n\nEven so, the two institutions' interests are aligned on the additional stop. The transport board will consider the funding options only if it can add the stop without delaying the final connection.",
-      "q": "What does “aligned” mean as used in the second paragraph?",
+      "id": "dnt-consent-partners-a",
+      "family": "dnt-actor-boundary",
+      "target": "提出请求、提供设置、执行响应的主体",
+      "introduced": "2026-10-16",
+      "published_on": "2026-10-16",
+      "budget": 55,
+      "skill": "提出请求、提供设置、执行响应的主体",
+      "q": "A news app lets users send an opt-out notice to independent advertising partners. The app supplies the switch; the partners must decide whether to stop profiling users. Which interpretation preserves the roles?",
       "o": [
-        "They support the same approach to paying for the change.",
-        "They expect the same passengers to benefit from the stop.",
-        "They favour adding the same stop to the bus route.",
-        "They want the board to change the train timetable."
+        "The app alone decides whether all advertisers stop profiling.",
+        "The app offers the setting, while the advertising partners handle requests.",
+        "The users created the advertising partners' software.",
+        "The advertising partners are the only parties who can send opt-out notices."
+      ],
+      "a": 1,
+      "exp": {
+        "trans": "新闻应用提供开关，用户借此发出退出通知，而收到通知的广告合作方需要决定如何响应。",
+        "structure": "第一句说明app提供的渠道与用户动作，第二句分别用The app和the partners指明执行开关与处理请求的主体。",
+        "other": "opt-out notice退出通知；profiling用户画像；independent独立的；advertising partner广告合作方。",
+        "meaning": "将创建界面、发送用户偏好和执行请求分开，不能将相关业务主体一概等同为同一家公司。",
+        "rest": "只由应用负责所有广告商的行动与原文partners decide相反；用户和广告方软件开发、唯一发送者均未得到原文支持。"
+      },
+      "context_id": "context:dnt-consent-partners-a"
+    },
+    {
+      "id": "cloze-score-safety-certification",
+      "family": "performance-score-collocation",
+      "context_id": "safety-certification-points",
+      "introduced": "2026-12-02",
+      "published_on": "2026-12-02",
+      "budget": 45,
+      "target": "score higher on a test 表示在测试中得分更高",
+      "skill": "语境与搭配辨析",
+      "q": "Apprentices could pass the safety certification only by earning at least 80 points in a written assessment. Those who had practised with the sample questions generally ___ higher on the test.",
+      "o": [
+        "played",
+        "graded",
+        "scored",
+        "judged"
       ],
       "a": 2,
-      "answer_support": "the two institutions' interests are aligned on the additional stop",
       "exp": {
-        "trans": "末班公交经过火车站却不停。图书馆希望增加站点，让员工下班后赶上末班火车；诊所也支持，但希望方便晚间就诊的患者。双方对谁出钱有分歧。交通委员会会先核实增站是否影响末班换乘，再考虑筹资方式。",
-        "structure": "while 引出费用分歧；Even so 承接分歧并转回一致之处；on the additional stop 限定一致的范围。",
-        "other": "existing fares 现有票款；subsidy 补贴；connection 换乘衔接。",
-        "meaning": "两方同意在火车站增设同一个公交站点，不要求理由、受益人群或筹资办法相同。",
-        "rest": "费用主张不同；服务对象分别是员工与患者；火车班次不是双方要求改变的对象。"
-      },
-      "prompt_marks": [
-        {
-          "type": "underline",
-          "text": "aligned"
-        }
-      ]
-    },
-    {
-      "id": "r20t1-sceptics-backup",
-      "family": "attribution-stance",
-      "context_id": "warehouse-coloured-label-assurance-versus-loss",
-      "introduced": "2026-11-26",
-      "published_on": "2026-11-26",
-      "format": "english1_reading",
-      "budget": 45,
-      "reading_budget": 120,
-      "passage": "Following a series of missing orders, a warehouse introduced coloured labels so staff could spot delayed parcels. Management called the change a first step and promised to review the routing software later in the year.\n\nSome drivers were less impressed. In their view, the brighter labels would allow managers to take credit for a visible change while the software continued to send parcels to the wrong depot. They agreed that the labels were easy to read; they doubted that the new system would get parcels to customers any sooner.",
-      "q": "How do some drivers view the new labels?",
-      "o": [
-        "They create an appearance of progress.",
-        "They make it harder to spot delayed parcels.",
-        "They will help identify faulty routing software.",
-        "They are a useful first step towards faster delivery."
-      ],
-      "a": 0,
-      "answer_support": "allow managers to take credit for a visible change while the software continued to send parcels to the wrong depot",
-      "target": "定位批评者观点，区分认可局部与认可方案",
-      "skill": "定位批评者观点，区分认可局部与认可方案",
-      "origin_session": "2026-11-26-2020-text1",
-      "exp": {
-        "trans": "管理层引入彩签作为第一步。司机承认标签易读，但认为管理层可借显眼改动邀功，软件错送的问题仍在。",
-        "structure": "In their view 将后文归于司机；while 把看得见的改动与仍未处理的原因并列对照。",
-        "other": "take credit for 因某事邀功；depot 配送站；routing software 路由软件。",
-        "meaning": "司机认为它看似有进展，却未解决延误的原因。",
-        "rest": "标签难读与原文相反；能发现延误不等于能定位软件故障；第一步是管理层的说法，司机质疑能否提高配送速度。"
+        "trans": "这项安全资格认证的笔试至少要拿到 80 分。做过样题的学徒通常考得更高。",
+        "meaning": "score higher on a test 表示在测试中得分更高。play 不是答卷得分，grade 和 judge 指评分或评判，不是考生取得分数的动作。",
+        "structure": "先给出最低合格分数，再描述考生取得的分数。",
+        "other": "written assessment：笔试；earn points：获得分数。",
+        "rest": "score higher on a test 表示在测试中得分更高。play 不是答卷得分，grade 和 judge 指评分或评判，不是考生取得分数的动作。"
       }
     },
     {
-      "id": "cl17-illness-understudy",
-      "family": "phrasal-verb-illness",
-      "introduced": "2026-11-07",
-      "published_on": "2026-11-07",
-      "budget": 45,
-      "target": "come down with / come up with",
-      "skill": "come down with / come up with",
-      "q": "The lead actor came down with flu on opening night, so an understudy performed the role. What happened to the lead actor?",
+      "id": "text4-executive-overreach-b",
+      "family": "text4-executive-overreach",
+      "target": "claim about enforcement power vs legal authority",
+      "skill": "区分行政部门的主张与作者认可的结论",
+      "introduced": "2026-10-18",
+      "published_on": "2026-10-18",
+      "budget": 55,
+      "q": "An executive agency claims it can invalidate any otherwise lawful regional rule whenever that rule conflicts with the agency's enforcement priorities. What does the agency's claim amount to?",
       "o": [
-        "He became ill before the performance.",
-        "He invented a new role for the show.",
-        "He met the understudy unexpectedly.",
-        "He published a review of the play."
-      ],
-      "a": 0,
-      "origin_session": "2026-11-07-2017-cloze",
-      "source_question": 8,
-      "exp": {
-        "trans": "主演首演当晚患上流感，因此由替角出演该角色。",
-        "structure": "主句The lead actor came down with flu；so连接患病与替角出演这一后续事件。",
-        "other": "lead actor主演；opening night首演之夜；understudy替角。",
-        "meaning": "come down with后接疾病，说明患病；需要用事件后果检验短语整体意思。",
-        "rest": "invented混入come up with想出；met unexpectedly对应come across偶遇；published对应come out的部分用法，均非came down with。"
-      },
-      "context_id": "come-down-with-narrative-consequence"
-    },
-    {
-      "id": "e1r-tutoring-forecast",
-      "family": "author-stance",
-      "introduced": "2026-10-03",
-      "published_on": "2026-11-17",
-      "budget": 50,
-      "reading_budget": 120,
-      "format": "english1_reading",
-      "passage": "A company selling automated tutoring software predicts that its product will soon make private lessons unnecessary. It points to students who completed practice exercises more quickly after a week of use. The finding may interest teachers looking for ways to provide extra practice. It tells us much less about the company's larger promise.\n\nSpeed on a familiar exercise is not the same as understanding a difficult idea. Nor does a week's use show whether students will retain what they have learned. Before accepting a forecast about the disappearance of private lessons, schools need evidence that addresses those questions. The sales pitch has moved rather further than the research behind it.",
-      "q": "The author views the company's prediction with",
-      "o": [
-        "relief.",
-        "skepticism.",
-        "admiration.",
-        "indifference."
+        "Regional governments can override national laws they oppose.",
+        "Its enforcement priorities can override lawful regional rules.",
+        "The legislature prohibited regional agencies from enforcing rules.",
+        "Regional rules remain valid despite different enforcement priorities."
       ],
       "a": 1,
-      "target": "从证据不足和评价措辞判断怀疑，而非仅凭情绪强弱猜态度",
-      "skill": "从证据不足和评价措辞判断怀疑，而非仅凭情绪强弱猜态度",
-      "origin_session": "2026-11-17-reading-style",
-      "answer_support": "The sales pitch has moved rather further than the research behind it.",
       "exp": {
-        "trans": "软件提高了短期熟练练习的速度，但公司据此预言私人辅导会消失。作者认为研究不足以支持这一大幅扩展的预测。",
-        "structure": "先介绍公司预测及其有限证据，再逐项指出证据与预测之间的缺口。",
-        "other": "retain：保持、记住；sales pitch：推销说辞；skepticism：怀疑。",
-        "meaning": "作者不是单纯说不知道结果，而是指出预测超出了现有研究的支持范围，体现skepticism。",
-        "rest": "relief和admiration没有评价依据；末句已经明确批评推销承诺走得过远，因此不是indifference。"
+        "trans": "一个行政机构声称，只要某项原本合法的地区规则与该机构的执法优先事项冲突，它就可以使该规则失效。这相当于声称，该机构的执法权高于地区政府所拥有的权限。",
+        "structure": "claims后面是机构主张的内容；whenever引出触发条件；otherwise lawful表示该规则在其他方面原本合法。",
+        "other": "invalidate 使……失效；otherwise lawful 原本合法的；enforcement priorities 执法优先事项；outweigh 权重或重要性高于。",
+        "meaning": "要区分被描述的主张与文章作者认可的结论。句子是在复述行政机构想要的权力范围，并不代表作者认为这种主张正确。",
+        "rest": "地区推翻国家法律反转了主张中的权力方向；立法机关禁止地方执法没有文本依据；机构声称可使规则失效，并非承认优先事项不同时规则仍有效。"
       },
-      "context_id": "english1-reading:tutoring-forecast"
+      "context_id": "context:text4-executive-overreach-b"
     },
     {
-      "id": "refresh-nested-artists-sketches",
-      "family": "nested",
+      "id": "cloze-diagnostics-lift-repairs",
+      "family": "evidence-to-remedy",
+      "context_id": "lift-fault-diagnosis-to-repair",
+      "introduced": "2026-12-02",
+      "published_on": "2026-12-02",
+      "budget": 45,
+      "target": "plan different repairs 是根据已查明的原因安排解决办法",
+      "skill": "语境与搭配辨析",
+      "q": "Two lifts kept stopping between floors. Engineers traced one fault to a damaged cable and the other to a faulty sensor. With both faults confirmed, staff ordered the necessary replacement parts. The findings allowed them to plan different ___ for the two lifts.",
+      "o": [
+        "symptoms",
+        "causes",
+        "repairs",
+        "inspections"
+      ],
+      "a": 2,
+      "exp": {
+        "trans": "两部电梯反复停在楼层之间。工程师发现一部是电缆受损，另一部是传感器失灵。查明原因后，工作人员得以制定不同的维修方案。",
+        "meaning": "plan different repairs 是根据已查明的原因安排解决办法。symptoms 是已经出现的现象，causes 是已经查明的原因，原文的检查已经帮助定位故障。",
+        "structure": "故障表现、故障原因、采取的修理措施是不同阶段。",
+        "other": "trace A to B：找出 A 起因于 B。",
+        "rest": "plan different repairs 是根据已查明的原因安排解决办法。symptoms 是已经出现的现象，causes 是已经查明的原因，原文的检查已经帮助定位故障。"
+      }
+    },
+    {
+      "id": "refresh-with-conference-arrivals",
+      "family": "with",
       "introduced": null,
       "published_on": "2026-11-19",
       "budget": 60,
-      "target": "插入小句与 whatever 结构中的对象",
-      "skill": "找出主句实际涉及的事物",
-      "q": "The publisher, which has lost several of the original illustrations, will reproduce whatever sketches the artist's family has kept.\n\nWhich sketches will the publisher reproduce?",
+      "target": "with 结构表示与主句同时发生的情形",
+      "skill": "从插入内容判断动作发生时的状态",
+      "q": "The conference, with late arrivals still streaming through the doors, began at the announced hour.\n\nWhat was happening when the conference began?",
       "o": [
-        "Those that the publisher kept from the first edition.",
-        "Those that another artist has redrawn for the publisher.",
-        "Those that have remained in the artist's family.",
-        "Those that were lost after the first edition appeared."
+        "The organisers were announcing a new starting time.",
+        "Some people were still coming into the hall.",
+        "The main group was leaving for a different hall.",
+        "Everyone in the audience had already found a seat."
       ],
-      "a": 2,
+      "a": 1,
       "exp": {
-        "trans": "出版商丢失了几幅原插图，将把艺术家家里保留下来的草图复制出来。",
-        "structure": "先接起 The publisher → will reproduce whatever sketches the artist's family has kept。两个逗号间说明出版商的情况。whatever... 是 reproduce 的宾语，has kept 的主语是 the artist's family。",
-        "other": "illustration（插图）、reproduce（复制）、sketch（草图）、keep（保留）。",
-        "meaning": "所选范围是艺术家家里仍保存的任何草图。起作用的限定是家人保存过它们。",
-        "rest": "出版商缺失原插图属于背景。原句没有安排他人重画，也没有说它会复制丢失的插图或出版商自己收藏的画稿。"
+        "trans": "还有迟到者陆续进门时，会议已在公布的时间开始。",
+        "structure": "主句是 The conference began at the announced hour。逗号间的 with late arrivals still streaming through the doors 写的是当时仍在发生的事。",
+        "other": "late arrivals（迟到者）、stream（不断涌入）、announced（已公布的）。",
+        "meaning": "会议开始时还有人在往里走。streaming 的动作主体是 late arrivals。",
+        "rest": "公布时间已经确定，原句没有更改时间。进门的动作也与离开会场或所有人已就座不同。"
       },
-      "context_id": "refresh:family-retained-sketches"
+      "context_id": "refresh:arrivals-during-opening"
     },
     {
-      "id": "legacy-faint-praise",
-      "source": "today",
-      "skill": "faint / faint praise",
-      "target": "faint / faint praise",
-      "q": "After a two-hour presentation, Maya said, “Well, at least the slides were readable.” Her remark is best described as:",
+      "id": "process-stage-shipment-hold-decision-d",
+      "family": "process-stage-role",
+      "introduced": "2026-10-10",
+      "published_on": "2026-10-15",
+      "budget": 55,
+      "target": "异常上报、暂停与放行",
+      "skill": "按提问定位过程中的决定而非总选最后一步",
+      "q": "A technician noticed an unusual label on a food shipment and asked a supervisor whether it should be checked. The supervisor marked the shipment 'hold', stopping dispatch. A laboratory later found the contents safe, and the quality manager signed the release form. Which event directly stopped the shipment from leaving?",
       "o": [
-        "faint praise",
-        "earnest approval",
-        "open hostility",
-        "sufficient evidence"
+        "The technician's request for advice about the label.",
+        "The supervisor's decision to put the shipment on hold.",
+        "The laboratory's conclusion that the contents were safe.",
+        "The quality manager's signature on the release form."
       ],
-      "a": 0,
-      "diag": {
-        "1": "earnest approval 是真诚而明确的赞许；“at least...”只给了很弱的一点肯定。",
-        "2": "这句话并非直接敌意攻击，而是非常有限、勉强的表扬。",
-        "3": "evidence 是“证据”，不是评价语气。"
-      },
+      "a": 1,
       "exp": {
-        "trans": "听完一场两小时的演讲后，Maya 说：“嗯，至少幻灯片还看得清。”这句话最适合形容为“勉强的赞扬”。",
-        "structure": "Maya（主语）+ said（谓语）+ 引语（内容）。问句 Her remark is best described as... 中 is described是被动谓语，不是is加形容词表语。引语主干为the slides were readable；at least限制了肯定的力度。",
-        "other": "presentation 演讲/展示；readable 易读的；remark 评论；at least 至少。",
-        "meaning": "faint praise = 勉强的、力度很弱的赞扬。这里 faint 的核心是“微弱的、不强的”。",
-        "rest": "earnest approval = 真诚、明确的赞成，语气过强；open hostility = 公开敌意，不符合；sufficient evidence = 充分证据，词义类别都不对。只有 faint praise（力度很弱的赞扬）符合 at least 的保留语气。"
+        "trans": "技术员发现一批食品的标签异常，询问主管是否应检查。主管将这批货标为暂扣，停止发运。实验室后来确认货物内容安全，质量经理签署了放行单。哪个事件直接阻止了货物运出？是主管作出的暂扣决定。",
+        "structure": "The technician + noticed ... and asked ...是发现和上报；whether it should be checked是询问内容，其中should be checked为被动谓语。The supervisor + marked + the shipment + hold，后接stopping dispatch说明结果。found the contents safe为find加宾语和形容词补语；signed the release form属于后来的放行阶段。",
+        "other": "shipment 一批货物；put on hold 暂停、暂扣；dispatch 发运；release form 放行单；contents 所装物品。",
+        "meaning": "先确定题目问的是停止发运，而非最早发现异常、确认安全或最终放行。直接产生停运结果的是主管的暂扣决定。过程角色题必须按问题定位阶段，不能一概选最后的正式批准。",
+        "rest": "技术员询问是否检查，是上报起点，文中实际停运由主管决定；实验室认定安全发生在之后，支持解除疑虑；经理签放行单允许后续运出，与停止运出方向相反。"
       },
-      "family": "faint",
+      "context_id": "context:process-stage-shipment-hold-decision-d"
+    },
+    {
+      "id": "point-joke",
+      "family": "point",
       "introduced": "2026-09-29",
-      "budget": 35,
-      "context_id": "at-least-faint-praise"
-    },
-    {
-      "id": "cloze-until-whereas-archive-m",
-      "family": "logic",
-      "introduced": null,
-      "published_on": "2026-11-02",
-      "budget": 50,
-      "target": "until / whereas",
-      "skill": "时间终点与对比关系",
-      "q": "The archivist kept the fragile maps in a sealed cabinet ___ humidity fell below the safe limit, ___ the digitization team continued scanning copies in the next room. Choose the best pair.",
+      "target": "miss the point",
+      "skill": "miss the point / point",
+      "q": "Even after I explained the joke twice, my brother still missed the point.\nmissed the point 在这里表示什么？",
       "o": [
-        "until / whereas",
-        "whereas / until",
-        "although / because",
-        "because / although"
+        "仍然怀念以前的笑话",
+        "仍然没明白笑话的关键",
+        "忘记了一个标点符号",
+        "没赶上兄弟聚会"
       ],
-      "a": 0,
+      "a": 1,
       "exp": {
-        "trans": "湿度降到安全范围以下之前，档案管理员一直把易损地图放在密封柜里；与此同时，数字化团队则在隔壁继续扫描副本。",
-        "structure": "第一空连接kept...与humidity fell，表示保存状态持续到某个时间点；第二空连接两组同时发生但不同的安排，表示对比。",
-        "other": "archivist档案管理员；fragile易损的；sealed密封的；digitization数字化。",
-        "meaning": "until表示直到某个时间点为止；whereas表示而/然而，用于对照两个主体或情况。时间终点不能用对比连词替代。",
-        "rest": "whereas不能表达第一分句持续到湿度下降这一时间终点；until不适合第二空的两种安排对比；although表示让步，because表示原因，都不符合两处关系。"
+        "trans": "即使我把这个笑话解释了两遍，我弟弟仍然没有明白其中的关键。",
+        "structure": "主句：my brother（主语）+ missed（谓语）+ the point（宾语）。after从句：I + explained + the joke；twice修饰explained。even强调即便已经解释过，结果仍如此。",
+        "other": "joke 笑话；twice 两次；still 仍然；explain 解释。",
+        "meaning": "miss the point整体表示没领会关键、没明白意思，不能把miss机械地译成怀念。",
+        "rest": "miss sb可表示想念某人，但miss the point不是这一义项。标点符号一般是punctuation mark，不是这里的point。miss a meeting可表示错过聚会，但原句没有meeting；brother是主语，不是被错过的活动。"
       },
-      "context_id": "archive-temporal-endpoint-and-contrast"
+      "context_id": "context:point-joke"
     }
   ],
   "retry": {
-    "amount-to-meaning": [
+    "astronomy-word-family": [
       {
-        "id": "r18t4-amount-total",
-        "family": "amount-to-meaning",
-        "introduced": "2026-11-17",
-        "published_on": "2026-11-17",
+        "id": "t17t2-astronomy-grant",
+        "family": "astronomy-word-family",
+        "introduced": "2026-11-09",
+        "published_on": "2026-11-09",
         "budget": 45,
-        "reading_budget": 120,
-        "format": "english1_reading",
-        "passage": "A local newspaper wants subscribers to understand what their payments support. Its annual accounts separate printing, delivery and reporting costs. Payments to freelance reporters amount to a substantial share of the total, although each individual assignment may appear inexpensive when considered on its own.\n\nThe distinction between a single payment and the combined cost matters to the newspaper's plans. Reducing one small fee would do little if the same work then had to be purchased elsewhere. The accounts are intended to show where spending accumulates across a year, rather than suggest that the most visible invoice must be the most important one.",
-        "q": "The phrase \"amount to\" in Paragraph 1 is closest in meaning to",
+        "target": "astronomy / astronaut",
+        "skill": "astronomy / astronaut",
+        "q": "A grant pays a university team to measure changes in distant stars' brightness. All observations are made from Earth. A note says the grant trains astronauts. Which correction best matches the work described?",
         "o": [
-          "make room for.",
-          "fall short of.",
-          "depend upon.",
-          "add up to."
+          "It funds astronaut training rather than research about distant stars.",
+          "It funds astronomy; this research does not require a journey into space.",
+          "It funds space travel because observing stars means leaving the Earth.",
+          "It funds crew navigation rather than any study of the objects observed."
         ],
-        "a": 3,
-        "target": "amount to也可表示总计达到，不固定只记一种义",
-        "skill": "amount to也可表示总计达到，不固定只记一种义",
-        "origin_session": "2026-11-17-2018-text4",
-        "answer_support": "Payments to freelance reporters amount to a substantial share of the total",
+        "a": 1,
+        "origin_session": "2026-11-09-2017-text2",
         "exp": {
-          "trans": "报社说明零散稿费合计占全年开支的重要部分，单项小不代表合计不重要。",
-          "structure": "第一段呈现单项与总量差别，第二段解释核算全年支出的意义。",
-          "other": "freelance：自由职业的；invoice：账单；accumulate：累积。",
-          "meaning": "add up to对应总计达到。本题与“相当于形式”语境不同，要按宾语和上下文判断义项。",
-          "rest": "留出空间、低于和依赖都没有表达累计占比的关系。"
+          "trans": "一笔资助用于大学团队测量遥远恒星亮度的变化，所有观测都在地球完成。有说明称资金用来培养宇航员。如何纠正才符合所述工作？",
+          "structure": "pays...to measure说明研究任务；All observations...from Earth限制是否实际执行太空飞行；trains astronauts误把学科研究替成航天任务训练。",
+          "other": "grant研究资助；brightness亮度；observation观测；crew航天乘组。",
+          "meaning": "astronomy是天文学这一学科；astronaut是进入太空执行任务的人。研究遥远天体不要求研究者本人离开地球。",
+          "rest": "astronaut training把研究经费误成乘组训练；means leaving the Earth是无依据规则；crew navigation与测量恒星亮度这一研究任务不同。"
         },
-        "context_id": "r18t4-reading:amount-total"
+        "context_id": "ground-based-research-grant-field-not-space-crew"
       },
       {
-        "id": "refresh-amount-journal-fee",
-        "family": "amount-to-meaning",
-        "introduced": "2026-11-17",
-        "published_on": "2026-11-19",
-        "format": "english1_reading",
+        "id": "t17t2-astronomer-roles",
+        "family": "astronomy-word-family",
+        "introduced": "2026-11-09",
+        "published_on": "2026-11-09",
         "budget": 45,
-        "reading_budget": 105,
-        "target": "amount to 表示实际造成的效果",
-        "skill": "区分实际后果、正式规定与原因",
-        "passage": "A journal invited researchers to make their data public alongside their papers. Yet it charged a fee for each file, which made the service expensive for teams with large collections of data. For groups whose grants had ended, the fee amounted to a ban on sharing their full records. They could afford to post a few examples, and some did, but readers could not examine the complete material. Formally, every author had the same opportunity. In practice, the fee limited who could make use of it.",
-        "q": "What does \"amounted to a ban\" imply about the fee?",
+        "target": "astronomer / astronaut roles",
+        "skill": "astronomer / astronaut roles",
+        "q": "One person analyses galaxy data to test a scientific model. Another pilots a crewed spacecraft during an orbital mission. Which pair names the roles described, in that order?",
         "o": [
-          "It was introduced after the journal formally banned files.",
-          "It allowed full access only to readers who had already paid.",
-          "It effectively kept some teams from sharing all their data.",
-          "It was charged mainly on the files from successful studies."
+          "Astronaut; astronomer studying data for a ground-based project.",
+          "Astronomy; astronaut flying a crewed spacecraft while in orbit.",
+          "Astronomer; astronaut flying a crewed spacecraft while in orbit.",
+          "Astronomical; astronomer taking part in an orbital crew mission."
         ],
         "a": 2,
-        "answer_support": "For groups whose grants had ended, the fee amounted to a ban on sharing their full records.",
+        "origin_session": "2026-11-09-2017-text2",
         "exp": {
-          "trans": "期刊邀请研究人员随文章公开数据，却逐文件收费。经费已用完的团队只发得起少量样例。制度上所有作者都可以发，费用在实际中使部分团队无法分享完整记录。",
-          "structure": "首句交代准入规则，中间解释费用如何限制不同团队。最后两句对照书面机会与实际结果。",
-          "other": "alongside（与……一起）、grant（科研经费）、make use of（利用）。",
-          "meaning": "amounted to a ban 指收费对部分团队产生了与禁令相似的效果。这些团队仍在书面规则允许公开数据的范围内。",
-          "rest": "题中收费对象是上传者，限制发生在分享之前。读者付费、按研究成败收费和正式禁令都没有文本依据。"
+          "trans": "一个人分析星系数据以检验科学模型，另一个人在轨道任务中驾驶载人飞船。按这个顺序，应如何称呼两人的工作身份？",
+          "structure": "One...Another...划分两个动作主体；analyses...to test是研究任务；pilots...during an orbital mission是实际航天任务。",
+          "other": "galaxy星系；dock对接；crewed载人的；orbital在轨的。",
+          "meaning": "astronomer是天文学研究者，astronaut是航天任务人员；astronomy是学科名，astronomical是形容词，不能直接替代人的职业名词。",
+          "rest": "Astronaut; astronomer交换了两个工作；Astronomy把学科名用于人；Astronomical把形容词用于人，并把驾驶飞船的航天任务误称天文研究角色。"
         },
-        "context_id": "refresh:journal-file-fee"
+        "context_id": "galaxy-data-analyst-versus-crewed-docking-trainee"
       },
       {
-        "id": "refresh-amount-crew-meetings",
-        "family": "amount-to-meaning",
-        "introduced": "2026-11-17",
-        "published_on": "2026-11-19",
-        "format": "english1_reading",
+        "id": "t17t2-astronomy-overlap",
+        "family": "astronomy-word-family",
+        "introduced": "2026-11-09",
+        "published_on": "2026-11-09",
         "budget": 45,
-        "reading_budget": 100,
-        "target": "amount to 表示累计达到的量",
-        "skill": "从多个小量识别累计结果",
-        "passage": "The budget for a play counts the hours spent building the set and rehearsing on stage. It gives little attention to the short meetings in which the director and technical crew agree on changes. Individually, those meetings rarely last more than twenty minutes. Over the life of a production, however, they amount to almost a full working day. A revised budget now includes this time, so that the theatre has a more accurate estimate of how much work a new play requires.",
-        "q": "What does the passage say about the duration of the meetings?",
+        "target": "field / researcher / space traveller",
+        "skill": "field / researcher / space traveller",
+        "q": "An orbital crew member publishes scientific research on pulsating stars. A profile calls her both an astronaut and an astronomer. Is that description inconsistent?",
         "o": [
-          "Their time adds up to nearly a full working day.",
-          "Each is scheduled to last at least twenty minutes.",
-          "They are held together on one separate working day.",
-          "Their length depends on the time spent building sets."
+          "No; the two labels describe roles that one person may combine.",
+          "Yes; an astronomer can never take part in a mission in space.",
+          "Yes; astronomy names a kind of traveller rather than a science.",
+          "No; both labels always mean exactly the same kind of occupation."
         ],
         "a": 0,
-        "answer_support": "Over the life of a production, however, they amount to almost a full working day.",
+        "origin_session": "2026-11-09-2017-text2",
         "exp": {
-          "trans": "剧院原预算算了搭景和排练的时长，往往忽略商量改动的短会。单场通常不到二十分钟，但一部剧的会议时间加起来接近一整天，因此新版预算也算入这段工时。",
-          "structure": "Individually 说一场会，over the life of a production 说整个制作周期。however 转到累加后的结果。",
-          "other": "set（舞台布景）、rehearse（排练）、technical crew（技术人员）、estimate（估算）。",
-          "meaning": "amount to 后接一段工时，表示多次开会累计接近一天。",
-          "rest": "二十分钟是单场会议较少超过的时长。会议分散在制作期间，也没有被说成由搭景时间决定。"
+          "trans": "一名在轨乘组成员发表了研究脉动恒星的科学论文。人物介绍同时称她为宇航员和天文学家。这是否自相矛盾？",
+          "structure": "crew member与publishes scientific research提供两个独立角色依据；both...and...可以同时成立，不要求身份互斥。",
+          "other": "profile人物介绍；pulsating周期性脉动的；inconsistent不一致的。",
+          "meaning": "两词含义不同，但一个人可兼具两种身份。区分词义不是制定天文学家绝不能去太空的错误规则。",
+          "rest": "can never加入职业互斥；a kind of traveller误解astronomy；always mean exactly the same则把两个可能重合的身份变成完全同义。"
         },
-        "context_id": "refresh:cumulative-production-meetings"
+        "context_id": "orbital-crew-member-also-publishes-star-research"
       }
     ],
-    "alignment-counterbalance": [],
-    "attribution-stance": [
+    "dnt-actor-boundary": [
       {
-        "id": "e1r-housing-permission",
-        "family": "attribution-stance",
-        "introduced": null,
-        "published_on": "2026-11-17",
+        "id": "dnt-vendors-messages-b",
+        "family": "dnt-actor-boundary",
+        "target": "跨句识别负责执行的主体",
+        "introduced": "2026-10-16",
+        "published_on": "2026-10-16",
         "budget": 55,
-        "reading_budget": 120,
-        "format": "english1_reading",
-        "passage": "A developer has received permission to turn a disused office block into flats. The planning officer says the proposal meets the rules on floor space and access. On those grounds, she regards the assessment as complete. A local columnist is less satisfied. The small flats may be legal, he notes, yet many have windows facing a busy delivery yard.\n\nThe officer is right to apply the existing rules. But compliance is a starting point for judging a home, not a complete account of its quality. A system that records the width of a doorway but scarcely asks what living behind it would be like risks mistaking an approved building for a good place to live.",
-        "q": "The author argues that the planning assessment",
+        "skill": "跨句识别负责执行的主体",
+        "q": "A council built a website where residents could ask outside contractors to stop marketing messages. The contractors promised to comply. Who is responsible for changing the outgoing messages?",
         "o": [
-          "should focus on the developer's ability to make a profit.",
-          "has prevented residents from moving into suitable homes.",
-          "gives too little attention to the quality of daily life.",
-          "has applied stricter standards than the existing rules require."
+          "The outside contractors.",
+          "The residents who used the form.",
+          "The council members who created the site.",
+          "The unrelated firms hosting the city's internet connection."
         ],
-        "a": 2,
-        "target": "区分监管人员的合规判断与作者进一步提出的评价",
-        "skill": "区分监管人员的合规判断与作者进一步提出的评价",
-        "origin_session": "2026-11-17-reading-style",
-        "answer_support": "compliance is a starting point for judging a home, not a complete account of its quality",
+        "a": 0,
         "exp": {
-          "trans": "规划人员依据面积和出入规定批准住宅改造，作者承认依法评估的必要性，但认为居住体验没有得到充分考虑。",
-          "structure": "先呈现官员的判断及专栏作者的疑问，末段提出“合规不等于宜居”的进一步论点。",
-          "other": "compliance：遵守规定；delivery yard：装卸院；assessment：评估。",
-          "meaning": "正确项属于作者的批评：评估遗漏实际生活质量。不能把官员认为审查已完成的结论当作作者也认可。",
-          "rest": "盈利不是作者提出的评估重点；文中没有阻止居民入住的事实；官员按现行规则评估，并没有采用更严格的标准。"
+          "trans": "市议会提供请求渠道，居民提出停止消息的要求，但真正承诺停止发送营销信息的是外部承包商。",
+          "structure": "第一句council built引出平台建设者；第二句The contractors promised to comply明确承诺者和履行请求的执行方。",
+          "other": "council市议会；contractor承包商；comply遵守；marketing message营销信息。",
+          "meaning": "指代分析不能只看上文最近被提到的组织，还要核对承诺、执行和发送行为对应的真实主语。",
+          "rest": "居民是请求方，市议会是平台建设方；互联网连接服务商没有参与这项承诺，也没有文本证据表明它能停止消息。"
         },
-        "context_id": "english1-reading:housing-permission"
+        "context_id": "context:dnt-vendors-messages-b"
+      }
+    ],
+    "performance-score-collocation": [],
+    "text4-executive-overreach": [
+      {
+        "id": "text4-executive-overreach-c",
+        "family": "text4-executive-overreach",
+        "introduced": "2026-10-18",
+        "published_on": "2026-10-18",
+        "budget": 50,
+        "target": "executive claim / relative authority",
+        "skill": "区分行政部门的权力主张与作者认可的结论",
+        "q": "An executive agency says it can invalidate any otherwise lawful regional rule whenever the rule conflicts with its enforcement priorities. What does that claim imply?",
+        "o": [
+          "It claims its enforcement power outweighs regional governments' authority.",
+          "Regional governments may override national laws whenever they disagree.",
+          "The legislature expressly banned all regional enforcement activity.",
+          "The agency accepts regional rules despite differences in enforcement priorities."
+        ],
+        "a": 0,
+        "exp": {
+          "trans": "一个行政机构声称，只要原本合法的地区规则与其执法优先事项冲突，它就可以使该规则失效。这相当于声称行政机构的执法权高于地区政府的权限。",
+          "structure": "An executive agency says that...引出机构的主张；whenever引出触发条件；otherwise lawful表示该规则在其他方面原本合法。",
+          "other": "executive agency 行政机构；invalidate 使……失效；otherwise lawful 原本合法的；enforcement priorities 执法优先事项；authority 权限。",
+          "meaning": "题目问what does that claim imply，应概括机构声称自己拥有多大权限，而不是把这一主张误当成作者认可的法律结论。",
+          "rest": "地区政府可以随意推翻国家法律是把权力方向反过来；立法机关明文禁止所有地区执法并未在句中出现；最后一项与机构声称可使冲突规则失效相反。"
+        },
+        "context_id": "context:text4-executive-overreach-c"
       },
       {
-        "id": "e1r-archive-labour",
-        "family": "attribution-stance",
-        "introduced": null,
-        "published_on": "2026-11-17",
+        "id": "text4-agency-inaction-d",
+        "family": "text4-executive-overreach",
+        "target": "executive enforcement choice vs statutory local authority",
+        "skill": "行政不执行是否能取消地方依法获授的权力",
         "budget": 55,
-        "reading_budget": 120,
-        "format": "english1_reading",
-        "passage": "A country house has donated several boxes of letters to a public archive. The announcement gives most of the credit to the family that owned them. Its willingness to make the letters available certainly deserves thanks. Without access, historians could have learned little from the collection.\n\nBut access alone does not explain why the letters are now attracting scholarly interest. Archivists spent months identifying the writers, putting undated pages in order and connecting scattered references. Their work turned a collection of private papers into a source through which a wider social history can be studied. Celebrating a generous gift should not make the labour that gives it public value disappear from view.",
-        "q": "The author mentions the archivists' work to show that",
+        "q": "A national agency declined to inspect licensed buses, then claimed towns could not carry out inspections that a statute authorized them to do. The court rejected the claim. What principle does its decision illustrate?",
         "o": [
-          "professional work helped make the collection useful to others.",
-          "private ownership had made historical research unnecessary.",
-          "the family donated the letters mainly to receive public praise.",
-          "historians were mistaken about who originally owned the letters."
-        ],
-        "a": 0,
-        "target": "区分提供资源与通过整理分析创造用途，保留作者的论点",
-        "skill": "区分提供资源与通过整理分析创造用途，保留作者的论点",
-        "origin_session": "2026-11-17-reading-style",
-        "answer_support": "Their work turned a collection of private papers into a source through which a wider social history can be studied.",
-        "exp": {
-          "trans": "家族捐信值得感谢，但档案工作者识别作者、排列材料和关联信息的工作，才让这些材料产生更广泛的研究用途。",
-          "structure": "第一段认可开放材料的贡献，第二段补充加工整理的贡献，作者没有简单否定捐赠者。",
-          "other": "archivist：档案工作者；scattered references：分散的相关线索；credit：功劳。",
-          "meaning": "整理和关联资料使私人信件可用于更广泛的历史研究。这支持专业工作创造公共用途的概括，而非单纯持有材料就完成全部贡献。",
-          "rest": "私人持有不意味着研究多余；作者没有推断家族动机只是求表扬；也没有讨论历史学家认错所有者。"
-        },
-        "context_id": "english1-reading:archive-labour"
-      }
-    ],
-    "phrasal-verb-illness": [
-      {
-        "id": "cl17-illness-diary",
-        "family": "phrasal-verb-illness",
-        "introduced": "2026-11-07",
-        "published_on": "2026-11-07",
-        "budget": 45,
-        "target": "come across / come up with / come down with",
-        "skill": "come across / come up with / come down with",
-        "q": "A diary says: \"I came across an old friend in the port, came up with a new route, and came down with a fever on the way home.\" Which sequence does it report?",
-        "o": [
-          "Arranged a meeting; lost a route; recovered.",
-          "Met by chance; devised a route; became ill.",
-          "Published a story; followed a route; returned.",
-          "Missed a friend; rejected a route; got better."
+          "The agency may suspend towns' lawful inspections by choosing not to act.",
+          "The court rejected an attempt to block towns from exercising powers granted by law.",
+          "The towns were newly authorized to rewrite national transport standards.",
+          "The court found that national agencies alone may set all inspection dates."
         ],
         "a": 1,
-        "origin_session": "2026-11-07-2017-cloze",
-        "source_question": 8,
         "exp": {
-          "trans": "日记说作者在港口偶遇老朋友，想出新路线，回程中发烧患病。",
-          "structure": "三个并列谓语came across、came up with、came down with分别支配friend、route、fever；不能单看come或with。",
-          "other": "port港口；route路线；devise想出、设计。",
-          "meaning": "动词短语需要整体与其宾语、事件类型对应，而非只根据一粒介词猜测。",
-          "rest": "arranged把偶遇说成安排；lost、rejected不是想出路线；recovered、got better与患病方向相反；published也不符合这三个短语。"
+          "trans": "国家行政机构不愿检查已获许可的公交车，随后却声称法律已授权的市镇检查也不能执行。法院驳回该主张，说明行政机关自身选择不执法，不能自动取消地方依法获授的权限。",
+          "structure": "declined... then claimed...区分行政机关自身行为与扩张主张；a statute authorized them to do修饰inspections；The court rejected the claim给出司法回应。",
+          "other": "agency 行政机构；statute 成文法；authorize 授权；suspend 暂停；licensed bus 已获许可的公交车辆。",
+          "meaning": "行政机关不执行某项政策与禁止地方执行是两个命题。这里法院限制的是行政部门把其执行偏好扩展成否定地方合法权限的企图。",
+          "rest": "行政不作为并未赋予机构暂停合法地方执法的权力；法院未授权市镇重写国家标准；设定检查日期也不是法院本次驳回的争点。"
         },
-        "context_id": "come-particles-three-event-mapping"
-      }
-    ],
-    "author-stance": [
-      {
-        "id": "e1r-flood-park",
-        "family": "author-stance",
-        "introduced": "2026-10-03",
-        "published_on": "2026-11-17",
-        "budget": 50,
-        "reading_budget": 120,
-        "format": "english1_reading",
-        "passage": "A city proposes turning a disused sports ground into a park that can hold floodwater during heavy rain. Residents would gain an open space for most of the year, while nearby streets would face a lower risk of flooding. Some critics object that the park would occasionally have to close just when families wanted to use it.\n\nThat inconvenience should be acknowledged. It is not, by itself, a convincing reason to abandon a space that serves two useful purposes. The more important questions concern safe access, reliable maintenance and clear warnings before the water rises. With those arrangements in place, the proposal deserves to move beyond the drawing board.",
-        "q": "The author's attitude towards the proposed park is one of",
-        "o": [
-          "unqualified enthusiasm.",
-          "general indifference.",
-          "persistent hostility.",
-          "conditional approval."
-        ],
-        "a": 3,
-        "target": "判断作者的条件性支持，不把承认缺点读成全面反对",
-        "skill": "判断作者的条件性支持，不把承认缺点读成全面反对",
-        "origin_session": "2026-11-17-reading-style",
-        "answer_support": "With those arrangements in place, the proposal deserves to move beyond the drawing board.",
-        "exp": {
-          "trans": "公园兼具日常开放空间和蓄洪用途，作者承认临时关闭不便，但认为落实安全和维护安排后应推进。",
-          "structure": "先列出方案利弊，再明确主要条件，结尾给出有条件的支持。",
-          "other": "drawing board：设计阶段；maintenance：维护；acknowledge：承认。",
-          "meaning": "结尾明确说条件落实后值得推进，因此是conditional approval；既非对所有问题无保留赞美，也非仅仅态度不明。",
-          "rest": "unqualified抹去了条件；indifference与明确建议推进不符；hostility把承认不便扩大成敌意。"
-        },
-        "context_id": "english1-reading:flood-park"
+        "introduced": "2026-10-18",
+        "published_on": "2026-10-18",
+        "context_id": "context:text4-agency-inaction-d"
       },
       {
-        "id": "r19t3-footpath-register",
-        "family": "author-stance",
-        "introduced": "2026-10-03",
-        "published_on": "2026-11-22",
-        "origin_session": "2026-11-22-2019-text3",
-        "context_id": "r19t3-public-footpath-register-accountability",
-        "format": "english1_reading",
-        "budget": 50,
-        "reading_budget": 115,
-        "target": "让步后的有限肯定",
-        "skill": "区分认可一项做法与相信其所有承诺",
-        "passage": "For years, people who reported damaged footpath signs to the county rarely heard back. The county now keeps a public register of the reports and names the maintenance team responsible for each sign. It also promises to repair every sign within a month, a pledge that will be hard to keep on paths where workers have to carry equipment for miles.\n\nWhile the register leaves many repair dates unspecified, it already lets people see whether their reports have reached the right team. That makes it worth keeping even if the county has to give up its one-month deadline.",
-        "q": "How does the author view the public register?",
+        "id": "text4-executive-overreach-a",
+        "family": "text4-executive-overreach",
+        "target": "executive unwillingness vs local permission",
+        "skill": "作者立场 + do so 回指",
+        "introduced": "2026-10-18",
+        "published_on": "2026-10-18",
+        "budget": 55,
+        "q": "A transport ministry says that because it does not want to carry out Parliament's rail-safety plan, local councils should not be allowed to enforce it either. The court rejects this claim. What is best supported?",
         "o": [
-          "It has practical value despite missing information.",
-          "It shows that the promised deadline will be met.",
-          "It has little value until it gives firm repair dates.",
-          "It makes reports from remote paths less useful."
+          "The court checks an executive attempt to extend power over local councils.",
+          "Parliament alone must enforce every rail-safety rule across all regions.",
+          "The ministry has unlimited control over local councils and their rules.",
+          "Local councils may ignore national rail-safety laws whenever they choose to do so."
         ],
         "a": 0,
-        "answer_support": "That makes it worth keeping even if the county has to give up its one-month deadline.",
         "exp": {
-          "trans": "以往报修步道标志的人很少收到回复。郡政府开始公开登记各项报告和负责的维修小组，也承诺一个月内修好。偏远路段很难兑现时限，登记表也有很多日期没写，但人们已经能看到自己的报告是否到了负责的小组。即使放弃一个月的时限，公开登记仍值得保留。",
-          "structure": "While 从句承认许多修复日期没有说明。逗号后的主句交代登记表已经提供的价值，最后一句直接评价它值得保留。",
-          "other": "footpath（步道）、register（登记表）、pledge（承诺）、unspecified（未具体说明的）。",
-          "meaning": "作者对公开登记给予有限肯定，对维修时限有保留。affirmation 表示认可，skepticism 表示有所怀疑，判断前要看清题干问的是登记表还是时限。",
-          "rest": "文章质疑一月时限能否兑现。只看到日期不明确，会漏掉读者能追踪报告的价值。偏远给维修造成困难，文章没有贬低这些路段的报修记录。"
-        }
+          "trans": "法院正在制衡行政部门试图扩大自身对地方议会的权力。",
+          "structure": "because引出交通部不愿执行议会计划的原因；should not be allowed...either表示它还想阻止地方执行；The court rejects this claim给出司法回应。",
+          "other": "carry out 执行；executive 行政部门；council 地方议会；reject a claim 驳回一种主张。",
+          "meaning": "行政部门不愿执行议会的计划，不等于它可以阻止地方在法律允许范围内执行。法院驳回这种主张，体现对行政权的制衡。",
+          "rest": "原文没有说所有铁路安全规则只能由议会执行；交通部并没有无限控制权；法院驳回行政部门的主张也不意味着地方可以无视所有国家法律。"
+        },
+        "context_id": "context:text4-executive-overreach-a"
       }
     ],
-    "nested": [
+    "evidence-to-remedy": [],
+    "with": [
       {
-        "id": "refresh-nested-festival-programme",
-        "family": "nested",
+        "id": "refresh-with-unsigned-loans",
+        "family": "with",
         "introduced": null,
         "published_on": "2026-11-19",
         "budget": 60,
-        "target": "插入的让步小句与限定范围",
-        "skill": "识别承诺覆盖的条件及主句结果",
-        "q": "The festival, although it has lost its main sponsor, will fund whatever performances can take place outdoors using existing equipment.\n\nWhich performances will the festival fund?",
+        "target": "with 加名词和未完成的状态",
+        "skill": "分清主句动作与插入内容所示的状态",
+        "q": "The museum, with two loan agreements still unsigned, postponed publication of its exhibition catalogue.\n\nWhat was still outstanding when publication was postponed?",
         "o": [
-          "Outdoor shows that can use the equipment already available.",
-          "Indoor shows that can go ahead without the main sponsor.",
-          "Outdoor shows for which it can afford to buy new equipment.",
-          "Shows using equipment that the former sponsor promised to buy."
-        ],
-        "a": 0,
-        "exp": {
-          "trans": "尽管失去了主要赞助商，节庆仍会资助那些能用现有设备在室外演出的节目。",
-          "structure": "先跳过 although 小句接起 The festival → will fund whatever performances...。整个 whatever 结构是受资助的对象。结构内部 performances 是 can take place 的主语。",
-          "other": "festival（节庆）、sponsor（赞助商）、fund（资助）、existing（现有的）。",
-          "meaning": "受资助的演出要同时满足室外举行和用现有设备。although 交代让步背景，资助范围要到主句里找。",
-          "rest": "室内节目缺少一个条件，另买设备缺少另一个条件。赞助商承诺购置什么设备没有交代。"
-        },
-        "context_id": "refresh:outdoor-performances-equipment"
-      },
-      {
-        "id": "nested-inset-morning-traffic",
-        "family": "nested",
-        "introduced": "2026-11-19",
-        "published_on": "2026-11-19",
-        "budget": 60,
-        "target": "逗号间的转述与主句判断",
-        "skill": "插入式转述与句意理解",
-        "q": "The drop in morning traffic, transport planners caution, may reflect a shift towards working from home rather than a lasting preference for public transport.\n\nHow do the planners interpret the drop in traffic?",
-        "o": [
-          "Commuters may simply be travelling later in the day.",
-          "More commuters may be taking the bus instead of driving.",
-          "Fewer workers may need to make the usual trip to work.",
-          "The fall may be due to a general decline in employment."
-        ],
-        "a": 2,
-        "exp": {
-          "trans": "交通规划人员提醒，早晨车流减少，可能是因为越来越多人在家办公，而非人们开始长期偏爱公共交通。",
-          "structure": "先跳过两个逗号之间的 transport planners caution，接起 The drop in morning traffic → may reflect a shift towards working from home。逗号中间的小句说明是谁提出这个判断。展开可以读作 Transport planners caution that the drop in morning traffic may reflect a shift towards working from home.",
-          "other": "reflect（反映）、a shift towards（转向）、lasting preference（持久的偏好）。",
-          "meaning": "may reflect 表示一种可能的解释。在家办公的人增加，意味着一部分人可能无需像原来那样通勤。",
-          "rest": "原句没有提到推迟出发或就业人数下降。公共交通偏好是 rather than 引出的另一种解释，并非规划人员此处提出的原因。"
-        },
-        "context_id": "nested-inset:commuting-explanation"
-      },
-      {
-        "id": "nested-inset-riverbank-survey",
-        "family": "nested",
-        "introduced": "2026-11-19",
-        "published_on": "2026-11-19",
-        "budget": 60,
-        "target": "逗号间的补充说明与主句事实",
-        "skill": "补充性关系从句与句意理解",
-        "q": "The survey of the riverbank, which local officials had hoped would identify a site for new homes, showed only how far floodwater had reached in previous winters.\n\nWhich finding did the survey provide?",
-        "o": [
-          "The safest place to build new homes by the river.",
-          "The areas affected by flooding in previous winters.",
-          "The risk of flooding along the river in the coming winter.",
-          "The causes of repeated flooding along the river."
-        ],
-        "a": 1,
-        "exp": {
-          "trans": "当地官员原希望这项河岸调查能找出一处建造新住宅的地点，但调查只显示了往年冬季洪水曾漫到哪里。",
-          "structure": "主句沿着 The survey of the riverbank → showed only how far floodwater had reached in previous winters 往下读。which 指代 the survey，可把补充说明还原为 Local officials had hoped the survey would identify a site for new homes.",
-          "other": "riverbank（河岸）、identify a site（确定地点）、floodwater（洪水）。",
-          "meaning": "题干问调查实际查明了什么。showed 后面说的是洪水以往漫到的范围。had hoped 交代官员原先的期待。",
-          "rest": "住宅选址是预期目标。原句的调查结果关乎过去的洪水范围，没有预测下个冬季的洪水，也没有解释洪水成因。"
-        },
-        "context_id": "nested-inset:flood-survey"
-      },
-      {
-        "id": "nested-inset-museum-damp",
-        "family": "nested",
-        "introduced": "2026-11-19",
-        "published_on": "2026-11-19",
-        "budget": 60,
-        "target": "逗号间的让步小句与主句评价",
-        "skill": "让步小句与句意理解",
-        "q": "The extra funding, although it would enable the museum to reopen two galleries, would do little to stop damp from damaging the collection.\n\nWhat does the sentence suggest about the extra funding?",
-        "o": [
-          "Visitors could see more, but the collection would remain at risk.",
-          "Fewer visitors could enter, but the collection would be safer.",
-          "The galleries would stay closed until the building could be repaired.",
-          "The collection could be protected once the galleries had reopened."
-        ],
-        "a": 0,
-        "exp": {
-          "trans": "尽管额外经费能让博物馆重新开放两个展厅，但对于防止潮气损坏藏品，这笔钱起不了多大作用。",
-          "structure": "主句是 The extra funding → would do little to stop damp from damaging the collection。两个逗号之间 although 引导让步小句，it 指这笔额外经费。移到句首可读成 Although the funding would enable the museum to reopen two galleries, it would do little to protect the collection from damp.",
-          "other": "enable sb. to do（使某人能够做某事）、damp（潮气）、collection（藏品）、do little to（对……作用甚微）。",
-          "meaning": "展厅重新开放有助于观众参观。主句说这笔钱对防潮作用有限，藏品仍可能受损。",
-          "rest": "藏品更安全而参观受限把两层意思颠倒了。原句也没说必须修缮后才开门，或开门后就能保护藏品。"
-        },
-        "context_id": "nested-inset:gallery-access-versus-preservation"
-      },
-      {
-        "id": "nested-inset-newspaper-index",
-        "family": "nested",
-        "introduced": "2026-11-19",
-        "published_on": "2026-11-19",
-        "budget": 60,
-        "target": "逗号间的条件小句与主句推断",
-        "skill": "条件小句与句意理解",
-        "q": "An index of local newspapers, if it is compiled only from copies that happened to survive, can make a town's early press appear less varied than it actually was.\n\nWhat bias can such an index introduce?",
-        "o": [
-          "It may make early local newspapers seem more widely read.",
-          "It may give undue prominence to newspapers that ran only briefly.",
-          "It may exaggerate how long individual newspapers lasted.",
-          "It may understate the variety of newspapers once published."
+          "The catalogue needed photographs of two objects.",
+          "The museum had yet to arrange transport for the loans.",
+          "The date of the exhibition still had to be announced.",
+          "Two agreements still needed to be signed."
         ],
         "a": 3,
         "exp": {
-          "trans": "一份地方报纸索引，如果只根据碰巧留存下来的报纸编制，可能会让一个城镇早期的报刊显得没有实际那么多样。",
-          "structure": "主句为 An index of local newspapers → can make a town's early press appear less varied than it actually was。逗号中间的 if 小句说明这种偏差发生的条件，it 指索引。小句里的 that happened to survive 修饰 copies，可拆成 Some copies happened to survive.",
-          "other": "index（索引）、compile（编制）、press（报刊）、understate（把程度说低、低估）。",
-          "meaning": "只看留存的报纸，容易遗漏没能保存下来的刊物，所以索引呈现的报刊多样性可能低于当年的情况。",
-          "rest": "原句指出的是刊物种类的偏差。它没有说明读者数量，也没有说明短命刊物会被突出或单份刊物的存续时间会被夸大。"
+          "trans": "还有两份借展协议没签，馆方推迟出版展览图录。",
+          "structure": "主句是 The museum postponed publication。with 后的主项是 two loan agreements，still unsigned 描述它们当时尚未签署的状态。",
+          "other": "loan agreement（借展协议）、postpone（推迟）、catalogue（图录）、outstanding（尚未处理完的）。",
+          "meaning": "两份文件尚待签署。unsigned 陈述完成状态，句中没有指明是哪一方尚未签字。",
+          "rest": "书面协议和运输、照片、展览日期是不同事项。原文只点明尚未处理完的协议。"
         },
-        "context_id": "nested-inset:surviving-newspaper-copies"
-      },
-      {
-        "id": "r19t1-inset-garden-benches",
-        "family": "nested",
-        "introduced": null,
-        "published_on": "2026-11-20",
-        "origin_session": "2026-11-20-2019-text1",
-        "format": "english1_reading",
-        "budget": 60,
-        "reading_budget": 105,
-        "target": "who 插入定语从句与主句动作",
-        "skill": "跳过补充信息找到主句再还原句意",
-        "passage": "On estates with shared gardens, councils often replace worn benches before the start of summer. Last year one council asked gardeners what else the work might achieve. The gardeners, who already knew which seats received shade, asked that pairs of benches be turned to face each other. Several people said they wanted to sit together without turning at uncomfortable angles to talk. The council had already considered planting more trees, but that remained a separate proposal even after the gardeners gave their advice.",
-        "q": "What change did the gardeners request?",
-        "o": [
-          "Replacing every bench before the start of summer.",
-          "Moving benches away from sunny areas in the garden.",
-          "Turning seats towards one another to help people talk.",
-          "Planting more trees near the seats that visitors use most."
-        ],
-        "a": 2,
-        "answer_support": "asked that pairs of benches be turned to face each other",
-        "exp": {
-          "trans": "议会常在夏前换掉公共花园的旧长椅。园艺居民知道哪些位子有树荫，提出让长椅两两相对，好坐着聊天而不用费劲扭身。多种树则是另一项提案。",
-          "structure": "先将逗号两侧接起来读 The gardeners asked that pairs of benches be turned。who 从句补充他们知道哪些位置有荫，which seats received shade 是 knew 的内容。",
-          "other": "estate（住宅区）、worn（磨损的）、face each other（相对）、at an angle（成角度）。",
-          "meaning": "居民的请求由 asked 引出，重点是椅子朝向和方便交谈。",
-          "rest": "换旧椅是议会的常规做法。知道荫凉位置并没有变成要求搬走长椅。种树仍属另一提案。"
-        },
-        "context_id": "r19t1:bench-orientation-versus-shade"
-      },
-      {
-        "id": "r19t1-inset-harbour-staff",
-        "family": "nested",
-        "introduced": null,
-        "published_on": "2026-11-20",
-        "origin_session": "2026-11-20-2019-text1",
-        "format": "english1_reading",
-        "budget": 60,
-        "reading_budget": 105,
-        "target": "插入从句里的旧预期与主句发现",
-        "skill": "定位说话者当前真正报告的变化",
-        "passage": "A regional ferry company is testing a way to sell tickets at several shops instead of only at the harbour. The staff at the harbour, who had expected the shops to add to their work, report that the trial has reduced the number of telephone enquiries. Passengers who buy at the shops already have the timetable on their receipts, so harbour staff spend less time repeating it. The company still processes refunds at the harbour and has yet to decide whether to run the scheme through winter.",
-        "q": "What have harbour staff found during the trial?",
-        "o": [
-          "They receive fewer calls about ferry services.",
-          "They have more ticket enquiries to deal with.",
-          "The shops now deal with all requests for refunds.",
-          "Passengers want the harbour to change its timetable."
-        ],
-        "a": 0,
-        "answer_support": "report that the trial has reduced the number of telephone enquiries",
-        "exp": {
-          "trans": "渡轮公司试让几家店分售船票。港口员工原以为会增加工作，试行后却报告问询电话减少。商店小票上已有时刻表，员工不用一再重复。退款仍在港口办，冬季是否延续还未决定。",
-          "structure": "主句接成 The staff at the harbour report that ...。who 从句中的 had expected 说明以前的预期，report 后才是现在验证的结果。",
-          "other": "trial（试行）、enquiry（问询）、receipt（收据）、refund（退款）。",
-          "meaning": "他们现在发现电话咨询减少，原因是小票直接给了时刻表信息。",
-          "rest": "工作变多只是之前的预期。退款职能没有改，乘客要求改时刻表也未出现。"
-        },
-        "context_id": "r19t1:harbour-staff-expectation-and-observation"
+        "context_id": "refresh:unsigned-exhibition-agreements"
       }
     ],
-    "faint": [
+    "process-stage-role": [
       {
-        "id": "faint-map-line",
-        "family": "faint",
-        "introduced": "2026-09-29",
-        "target": "faint",
-        "skill": "faint / faint praise",
-        "q": "After years in the sunlight, only a faint line remained on the old map.\n这里 faint 最接近哪种意思？",
+        "id": "process-stage-shelter-approval-a",
+        "family": "process-stage-role",
+        "introduced": "2026-10-10",
+        "published_on": "2026-10-10",
+        "budget": 55,
+        "target": "个人估计 vs 集体验证",
+        "skill": "区分主张起点和取得认可所需条件",
+        "q": "An analyst estimates that the city has room for 4,000 people in emergency shelters. Officials will use this figure for evacuation plans only after independent teams verify the counts and agree on a common estimate. What makes the figure suitable for official planning?",
         "o": [
-          "神圣的",
-          "突然出现的",
-          "不清晰的",
-          "故意伪造的"
+          "The analyst's personal familiarity with the shelters.",
+          "Verification and agreement across independent teams.",
+          "The public release of a large numerical estimate.",
+          "The analyst's decision to avoid revising the original number."
+        ],
+        "a": 1,
+        "exp": {
+          "trans": "一位分析员估计城市应急避难所可容纳4000人；只有独立团队核查数据并就统一估计达成一致，政府才会在疏散计划中采用这一数字。",
+          "structure": "An analyst + estimates + that从句提出最初主张；Officials + will use + this figure ... only after ...，only after指出主张转化为官方依据所需的条件。",
+          "other": "emergency shelter 应急避难所；evacuation 疏散；estimate 估计；verify 核验。",
+          "meaning": "题干问的是让一项初步主张获得认可所需要的机制。个人估计是起点，独立团队核查与达成一致是条件；不能因为看到analyst就选个人经验。",
+          "rest": "个人熟悉情况只能解释估计如何产生；数字公开和规模大都不能自动证明可靠；拒绝修订反而与核查机制相冲突。"
+        },
+        "context_id": "process-initial-report-independent-verification"
+      },
+      {
+        "id": "process-stage-bridge-warning-b",
+        "family": "process-stage-role",
+        "introduced": "2026-10-10",
+        "published_on": "2026-10-10",
+        "budget": 55,
+        "target": "单次发现 vs 跨来源确认",
+        "skill": "过程终点与条件的角色识别",
+        "q": "A driver first reports cracks on a bridge, but the warning is not issued to the whole region until engineers compare photographs, inspect the structure, and confirm the hazard. What is required for the initial report to become an official warning?",
+        "o": [
+          "A more vivid description from the first driver.",
+          "Agreement that the first driver deserves public credit.",
+          "Public enthusiasm for an alarming photograph.",
+          "Independent assessment and confirmation of the reported danger."
+        ],
+        "a": 3,
+        "exp": {
+          "trans": "司机最先报告桥面裂缝，但直到工程师比对照片、检查结构并确认危险，地区警报才正式发布。",
+          "structure": "A driver + reports + cracks引入起点；the warning + is not issued ... until engineers compare, inspect, and confirm，用not...until表示形成正式警报的必要过程。",
+          "other": "crack 裂缝；structure 结构；hazard 危险；issue a warning 发布警报。",
+          "meaning": "个人首次报告不等于正式被认可；由多个步骤进行独立评估并确认，才使主张具有可推广的效力。注意题目问required而非who noticed it first。",
+          "rest": "报告更生动不能替代核验；给报告人荣誉不是警报成立条件；公众情绪不能替代工程检查。"
+        },
+        "context_id": "process-initial-report-independent-verification"
+      },
+      {
+        "id": "process-stage-hospital-routine-authority-c",
+        "family": "process-stage-role",
+        "introduced": "2026-10-10",
+        "published_on": "2026-10-15",
+        "budget": 55,
+        "target": "流程阶段与授权条件",
+        "skill": "区分结果核验、消息公开与实施授权",
+        "q": "A hospital trial finds that a scheduling tool reduces missed appointments. The methods panel accepts the results after checking the analysis, and a staff newsletter reports the trial. Routine use must nevertheless wait for the operations board to approve a staffing plan. Which event authorises the hospital to start using the tool routinely?",
+        "o": [
+          "Acceptance of the trial analysis by the methods panel.",
+          "Publication of the trial results in the staff newsletter.",
+          "The operations board's approval of the staffing plan.",
+          "The trial team's observation of fewer missed appointments."
         ],
         "a": 2,
         "exp": {
-          "trans": "经过多年日晒，旧地图上只剩下一条隐约可见的线。",
-          "structure": "After years in the sunlight是时间背景。only a faint line（主语）+ remained（不及物谓语）；on the old map是地点状语。",
-          "other": "sunlight 阳光；remain 留下、仍然存在；line 线条；after years 多年之后。",
-          "meaning": "faint在这里是微弱、不明显的；与faint praise中赞扬力度很弱具有相近的语义核心。",
-          "rest": "神圣的常用holy/sacred；圣人是saint，不是faint。突然出现的可说sudden，重点是发生速度，不是清晰度。伪造的可说forged/fake，描述真伪，原句没有这种信息。"
+          "trans": "一家医院的试验发现，一种预约安排工具减少了爽约。方法审核小组检查分析后认可了结果，员工通讯也报道了这项试验。不过，常规使用仍须等待运营委员会批准人员配置计划。哪个事件授权医院开始常规使用该工具？答案是人员配置计划获批。",
+          "structure": "A hospital trial + finds + that从句给出试验发现；The methods panel + accepts + the results说明核验阶段。Routine use + must wait + for the operations board to approve a staffing plan说明实施仍受另一项决定约束。nevertheless连接结果已获认可与尚不能常规实施的转折。",
+          "other": "scheduling tool 预约安排工具；miss an appointment 爽约；methods panel 方法审核小组；staffing plan 人员配置计划；authorise 授权。",
+          "meaning": "题目问开始常规实施的授权条件。独立核查在本文确实发生，却只让研究结果获得认可，不能替代运营委员会的实施批准。不能把所有过程题都机械答成独立验证。",
+          "rest": "审核小组认可的是试验分析，不是常规使用的授权；员工通讯负责传播消息，没有审批权；试验团队观察到效果是提出采用建议的证据起点，仍未满足文中保留的实施条件。"
         },
-        "context_id": "context:faint-map-line"
-      },
-      {
-        "id": "faint-praise-restoration",
-        "family": "faint",
-        "introduced": "2026-09-29",
-        "target": "faint praise",
-        "skill": "faint / faint praise",
-        "q": "Calling the volunteers' six-month restoration project “not entirely useless” struck the team as faint praise.\n哪句改写最准确？",
-        "o": [
-          "The team heard an enthusiastic celebration of the project.",
-          "The comment offered only a very weak form of approval.",
-          "The comment proved that the project had failed completely.",
-          "The team was told that the project had won an award."
-        ],
-        "a": 1,
-        "exp": {
-          "trans": "把志愿者历时六个月的修复项目说成“并非完全没有用”，让团队觉得这只是很勉强的赞扬。",
-          "structure": "Calling the volunteers' six-month restoration project ‘not entirely useless’是整个动名词短语主语；struck是谓语；the team是宾语；as faint praise表示给团队留下何种印象。短语内部call A B：称A为B。",
-          "other": "restoration 修复；entirely 完全；strike sb as sth 给某人以某种印象；approval 赞许。",
-          "meaning": "faint praise并非赞扬完全不存在，而是肯定得很有限，甚至暗含保留意见。",
-          "rest": "enthusiastic celebration表示热情赞颂，力度过强；had failed completely表示彻底失败，把微弱肯定改成全面否定；had won an award表示获奖，原文没有提供获奖事实。"
-        },
-        "context_id": "context:faint-praise-restoration"
+        "context_id": "context:process-stage-hospital-routine-authority-c"
       }
     ],
-    "logic": [
+    "point": [
       {
-        "id": "logic-unless-freezer",
-        "family": "logic",
-        "introduced": null,
-        "target": "because / unless 整句逻辑",
-        "skill": "because / unless 整句逻辑",
-        "q": "The medicine must stay below 8°C; it may lose effectiveness ___ it is kept in a refrigerator during transport.",
+        "id": "legacy-miss-point",
+        "source": "today",
+        "skill": "miss the point / point",
+        "target": "miss the point / point",
+        "q": "The committee spent twenty minutes arguing about the font on the warning sign, while the real issue was whether the bridge was safe. They were clearly ___.",
         "o": [
-          "because",
-          "unless",
-          "although",
-          "so that"
+          "missing the point",
+          "making a point",
+          "reaching the point",
+          "pointing out"
         ],
-        "a": 1,
-        "budget": 40,
-        "exp": {
-          "trans": "这种药必须保持在8摄氏度以下；运输途中如果不放在冰箱里，它可能会失去药效。",
-          "structure": "分号前：The medicine（主语）+ must stay（谓语）+ below 8°C（补足信息）。分号后主干：it（主语）+ may lose（谓语）+ effectiveness（宾语）。unless引导条件状语从句：it is kept in a refrigerator during transport，相当于 if it is not kept...。",
-          "other": "effectiveness 有效性；refrigerator 冰箱；during transport 在运输过程中；keep sth below... 使某物保持在……以下。",
-          "meaning": "unless = if...not，表示“除非/如果不”。这里逻辑是：不冷藏 → 可能失效。",
-          "rest": "because表示原因，会变成“因为被冷藏所以失效”，逻辑相反；although表示让步，不能表达必要条件；so that表示目的/结果，通常是“为了……”，与这里的风险条件不符。"
+        "a": 0,
+        "diag": {
+          "1": "make a point 常表示“提出观点/特意强调”，这里强调的是没抓住真正问题。",
+          "2": "reach the point 需要具体语境，如 reach the point where...，不能表达“没抓住重点”。",
+          "3": "point out 通常后接宾语，表示“指出”；这里既不合结构也不合语义。"
         },
-        "context_id": "context:logic-unless-freezer"
+        "exp": {
+          "trans": "委员会花了二十分钟争论警示牌的字体，而真正的问题是这座桥是否安全。他们显然没有抓住重点。",
+          "structure": "第一句：The committee（主语）+ spent（谓语）+ twenty minutes（宾语）；arguing...说明时间花在何事上。while连接对比；whether the bridge was safe作表语从句。第二句：They（主语）+ were missing（现在进行时谓语）+ the point（宾语）。",
+          "other": "committee 委员会；warning sign 警示牌；issue 问题/争议点；safe 安全的。",
+          "meaning": "miss the point = 没抓住重点、没理解关键。point 在这里是“要点/关键”，不是“节点”。",
+          "rest": "make a point = 提出/强调观点；reach the point = 达到某个阶段/程度；point out = 指出某事。只有 missing the point（没抓住重点）符合他们纠结字体却忽视桥梁安全的语境。"
+        },
+        "family": "point",
+        "introduced": "2026-09-29",
+        "budget": 35,
+        "context_id": "surface-detail-miss-point"
       },
       {
-        "id": "logic-sensor-trends-safety-limit",
-        "family": "logic",
-        "introduced": null,
-        "published_on": "2026-10-27",
-        "target": "前后命题的适用范围",
-        "skill": "前后命题的适用范围",
-        "budget": 40,
-        "q": "The sensor readings are useful for tracking daily changes. ___, they are too imprecise to determine whether a bridge meets the safety limit. Which connector best links the two assessments?",
+        "id": "point-waiting",
+        "family": "point",
+        "introduced": "2026-09-29",
+        "target": "point / there is no point in doing",
+        "skill": "point 熟词生义",
+        "q": "With the last bus already gone, there was no point in waiting at the stop.\npoint 在这里最接近：",
         "o": [
-          "For example",
-          "However",
-          "Similarly",
-          "Therefore"
+          "联合会",
+          "尖端",
+          "分数",
+          "用处"
         ],
-        "a": 1,
+        "a": 3,
         "exp": {
-          "trans": "这些传感器读数有助于追踪每日变化；然而，读数还不够精确，无法判断桥梁是否达到安全限值。",
-          "structure": "首句主语The sensor readings，系表结构are useful；第二句they回指读数，too imprecise to determine说明精度限制。",
-          "other": "reading 读数；imprecise 不精确的；meet a limit 达到界限要求。",
-          "meaning": "共同话题并不等于并列关系。第一句肯定一种用途，第二句限制另一种用途，因此用转折引出限定。",
-          "rest": "“例如”不能把不适用的用途当成前句有用的实例；“同样”忽略由肯定到限制的变化；“因此”错误地把精度不足说成有用的必然结果。"
+          "trans": "末班车已经开走了，继续在车站等也没有意义。",
+          "structure": "主干：there was no point in waiting at the stop，是there be存在句。With the last bus already gone补充原因背景。简单句The last bus was already gone → 去掉was，用with + 名词 + 状态补语压缩。",
+          "other": "last bus 末班车；already 已经；be gone 已经离开、不在了；bus stop 公交站。",
+          "meaning": "there is no point in doing sth：做某事没有意义；point不是物理位置上的点。",
+          "rest": "联合会常用federation/association，与句意无关。尖端可用the point of a needle，必须是具体物体的尖端。分数可说score three points，但这里不是计分语境。"
         },
-        "context_id": "context:logic-sensor-trends-safety-limit"
+        "context_id": "context:point-waiting"
       },
       {
-        "id": "cloze-up-to-generator-days-n",
-        "family": "logic",
-        "introduced": null,
-        "published_on": "2026-11-02",
-        "budget": 40,
-        "target": "up to / 最大范围",
-        "skill": "上限与必须达到的时长",
-        "q": "Residents may borrow a portable generator for up to ten days; they can return it earlier. What does up to ten days mean?",
+        "id": "point-timetable-argument",
+        "family": "point",
+        "introduced": "2026-09-29",
+        "published_on": "2026-10-05",
+        "budget": 35,
+        "target": "have a point",
+        "skill": "miss the point / point",
+        "q": "“Residents have a point: the evening bus reaches the station after the last train has left.” What does have a point convey?",
         "o": [
-          "Ten days is the maximum period, not a required stay.",
-          "Every borrower must keep it for exactly ten days.",
-          "Borrowers may keep it for more than ten days.",
-          "The generator can only be used on the tenth day."
+          "居民的意见有道理，时刻表提供了理由。",
+          "居民已经同意公交运营方的安排。",
+          "公交晚到导致火车晚点。",
+          "居民指出了一个新的候车地点。"
         ],
         "a": 0,
         "exp": {
-          "trans": "居民最多可以借用便携式发电机十天，也可以提前归还。up to ten days表示最长十天。",
-          "structure": "may borrow表达许可；for up to ten days限定允许借用的最长时长；they can return it earlier进一步说明不要求用满十天。",
-          "other": "portable便携式；generator发电机；maximum最大值；earlier更早地。",
-          "meaning": "up to + 数量/时长表示上限，不表示必须达到该数量或持续完整时段。",
-          "rest": "exactly ten days把上限改成固定时长；more than ten days超过了明示上限；only on the tenth day把持续时间误解成某一天的使用许可。"
+          "trans": "“居民说得有道理：晚班公交抵达车站时，末班火车已经离开了。”问题问have a point表达什么。",
+          "structure": "Residents是主语，have是谓语，a point是宾语。冒号后的the evening bus + reaches + the station给出理由；after从句的has left表示火车先已离开。",
+          "other": "resident 居民；station 车站；the last train 末班火车；timetable 时刻表。",
+          "meaning": "have a point表示某人的意见有道理或值得考虑。这里肯定的是意见所据的理由，不是找到一个地点；与miss the point不同，这次是抓到了有效理由。",
+          "rest": "“同意运营方”加入了原文没有的立场，且解释的是时刻衔接不便。“导致火车晚点”倒置了时间信息：火车已走，并未晚点。“新的候车地点”把抽象的意见或道理误当具体地点。"
         },
-        "context_id": "generator-loan-maximum-duration"
+        "context_id": "context:point-timetable-argument"
       }
     ]
   },
