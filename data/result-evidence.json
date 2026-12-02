@@ -5556,6 +5556,98 @@
       "qid": "text4-airspace-exclusive-d",
       "round_id": "mx482rs4-ngalsiky",
       "source_date": "2026-12-01"
+    },
+    {
+      "date": "2026-12-02",
+      "family": "amount-to-meaning",
+      "ok": true,
+      "ms": 255746,
+      "uncertain": false,
+      "origin": 66,
+      "qid": "r18t4-amount-formality",
+      "round_id": "mx5ni99n-qljewpy9",
+      "source_date": "2026-12-02",
+      "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-12-02",
+      "family": "alignment-counterbalance",
+      "ok": false,
+      "ms": 185902,
+      "uncertain": false,
+      "origin": 66,
+      "qid": "transfer-aligned-night-bus",
+      "round_id": "mx5ni99n-qljewpy9",
+      "source_date": "2026-12-02",
+      "slow_threshold_ms": 105000
+    },
+    {
+      "date": "2026-12-02",
+      "family": "attribution-stance",
+      "ok": false,
+      "ms": 150512,
+      "uncertain": false,
+      "origin": 66,
+      "qid": "r20t1-sceptics-backup",
+      "round_id": "mx5ni99n-qljewpy9",
+      "source_date": "2026-12-02",
+      "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-12-02",
+      "family": "phrasal-verb-illness",
+      "ok": true,
+      "ms": 31992,
+      "uncertain": false,
+      "origin": 66,
+      "qid": "cl17-illness-understudy",
+      "round_id": "mx5ni99n-qljewpy9",
+      "source_date": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "family": "author-stance",
+      "ok": true,
+      "ms": 115594,
+      "uncertain": false,
+      "origin": 66,
+      "qid": "e1r-tutoring-forecast",
+      "round_id": "mx5ni99n-qljewpy9",
+      "source_date": "2026-12-02",
+      "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-12-02",
+      "family": "nested",
+      "ok": false,
+      "ms": 68173,
+      "uncertain": false,
+      "origin": 66,
+      "qid": "refresh-nested-artists-sketches",
+      "round_id": "mx5ni99n-qljewpy9",
+      "source_date": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "family": "faint",
+      "ok": true,
+      "ms": 16573,
+      "uncertain": false,
+      "origin": 66,
+      "qid": "legacy-faint-praise",
+      "round_id": "mx5ni99n-qljewpy9",
+      "source_date": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "family": "logic",
+      "ok": false,
+      "ms": 27291,
+      "uncertain": false,
+      "origin": 66,
+      "qid": "cloze-until-whereas-archive-m",
+      "round_id": "mx5ni99n-qljewpy9",
+      "source_date": "2026-12-02"
     }
   ],
   "issues": [
@@ -5623,6 +5715,7 @@
     62,
     63,
     64,
-    65
+    65,
+    66
   ]
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "source_dates": {
-    "review_state": "2026-12-01",
-    "daily_quiz": "2026-12-01",
+    "review_state": "2026-12-02",
+    "daily_quiz": "2026-12-02",
     "latest_observation": "2026-11-28"
   },
   "project": {
@@ -14,24 +14,24 @@
     "history_url": "https://pkppkqbobs.github.io/kaoyan-english-trainer/article-reviews.html"
   },
   "web": {
-    "current_daily_date": "2026-12-01",
-    "current_daily_issue": 65,
+    "current_daily_date": "2026-12-02",
+    "current_daily_issue": 66,
     "current_daily_status": "verified",
     "latest_daily": {
       "status": "verified",
       "module": "daily",
-      "date": "2026-12-01",
-      "issue": 65,
-      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/65",
-      "round_id": "mx482rs4-ngalsiky",
-      "correct": 5,
+      "date": "2026-12-02",
+      "issue": 66,
+      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/66",
+      "round_id": "mx5ni99n-qljewpy9",
+      "correct": 4,
       "total": 8,
       "uncertain": 0,
       "answer_dates": [
-        "2026-12-01"
+        "2026-12-02"
       ],
       "answer_date_status": "verified",
-      "source": "data/days/2026-12-01.json",
+      "source": "data/days/2026-12-02.json",
       "evidence_source": "data/result-evidence.json"
     },
     "latest_article": {
@@ -1033,6 +1033,48 @@
       ]
     },
     {
+      "mechanism": "stance",
+      "label": "作者态度、评价对象与转折",
+      "families": [
+        {
+          "family": "attribution-stance",
+          "label": "定位批评者观点，区分认可局部与认可方案",
+          "focus": "用户看到 more opportunities，联想到 greatly broaden career options。such 回指董事会席位机会；提案的目的不等于作者对普遍效果的…",
+          "paper_kind": "user_reported_wrong",
+          "latest_observation": "2026-11-28",
+          "web_errors": 2,
+          "web_streak": 0,
+          "slow_or_uncertain": true,
+          "due": "2026-12-02",
+          "source": {
+            "path": "data/learning-notes.json",
+            "date": "2026-11-28",
+            "family": "attribution-stance",
+            "question": 31,
+            "note_fingerprint": "7ffc7bc7760d4789"
+          }
+        },
+        {
+          "family": "author-stance",
+          "label": "区分认可一项做法与相信其所有承诺",
+          "focus": "初选A正确。看到 vague，记得是“含糊的”，于是改B。让步从句承认声明含糊，主句仍肯定它是个起点。",
+          "paper_kind": "user_reported_wrong",
+          "latest_observation": "2026-11-22",
+          "web_errors": 2,
+          "web_streak": 0,
+          "slow_or_uncertain": false,
+          "due": "2026-12-02",
+          "source": {
+            "path": "data/learning-notes.json",
+            "date": "2026-11-22",
+            "family": "author-stance",
+            "question": 34,
+            "note_fingerprint": "228fb1e3a2c613d3"
+          }
+        }
+      ]
+    },
+    {
       "mechanism": "roles",
       "label": "主语—动作—对象与政策条件",
       "families": [
@@ -1075,48 +1117,6 @@
       ]
     },
     {
-      "mechanism": "stance",
-      "label": "作者态度、评价对象与转折",
-      "families": [
-        {
-          "family": "attribution-stance",
-          "label": "定位批评者观点，区分认可局部与认可方案",
-          "focus": "用户看到 more opportunities，联想到 greatly broaden career options。such 回指董事会席位机会；提案的目的不等于作者对普遍效果的…",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-28",
-          "web_errors": 1,
-          "web_streak": 0,
-          "slow_or_uncertain": true,
-          "due": "2026-11-30",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-28",
-            "family": "attribution-stance",
-            "question": 31,
-            "note_fingerprint": "7ffc7bc7760d4789"
-          }
-        },
-        {
-          "family": "author-stance",
-          "label": "区分认可一项做法与相信其所有承诺",
-          "focus": "初选A正确。看到 vague，记得是“含糊的”，于是改B。让步从句承认声明含糊，主句仍肯定它是个起点。",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-22",
-          "web_errors": 2,
-          "web_streak": 0,
-          "slow_or_uncertain": false,
-          "due": "2026-11-24",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-22",
-            "family": "author-stance",
-            "question": 34,
-            "note_fingerprint": "228fb1e3a2c613d3"
-          }
-        }
-      ]
-    },
-    {
       "mechanism": "language",
       "label": "修饰关系与熟词搭配",
       "families": [
@@ -1147,7 +1147,7 @@
           "web_errors": 2,
           "web_streak": 0,
           "slow_or_uncertain": true,
-          "due": "2026-12-01",
+          "due": "2026-12-02",
           "source": {
             "path": "data/learning-notes.json",
             "date": "2026-11-25",
@@ -1355,7 +1355,7 @@
     "data/article-sessions/2026-11-26-2020-text1.json": "53ee470643a4c77b1da7ed5cb241963edb120f1dca95e6259b82ee1b9ab106be",
     "data/article-sessions/2026-11-28-2020-text3.json": "ead2fb9646efb6d07d9cd251f9dbbaab7947e785588ccd06e90ed69f2bae238b",
     "data/base-bank.json": "d1ddc3bf598fae82c14b6396c239fa9bee9024aff719440ce3976b31058e9ad4",
-    "data/daily.json": "1c7263673b9679747f7bbf230742b5bd6642a9435db622b00de2436eeece8077",
+    "data/daily.json": "aa54f530c65e2178616716aabc430c8af258ed57926f32d310e401905ee82d9f",
     "data/days/2026-09-29.json": "65e3c9afd08c52dae4df933c4bdc131e5f324a6f2117f557e872edad02d0995c",
     "data/days/2026-09-30.json": "c9374a88895e37197a5e8b28f96c1b0e1ec98e8bd7c8ab5b1692c1ccae2d3ba5",
     "data/days/2026-10-01.json": "b62791edbdec96cb23f4c2c752677e6089fa0e2a4b123340e92ad7e5bf7f0ab8",
@@ -1420,6 +1420,7 @@
     "data/days/2026-11-29.json": "bad0855adce8b20bd8928b5f91123284c89b8437b7fb3396a1447b4ae2ec897e",
     "data/days/2026-11-30.json": "1c08558c4ed1c5d250c80453570a261c38385e5416d4998720c2fc54e2d12b1e",
     "data/days/2026-12-01.json": "1c7263673b9679747f7bbf230742b5bd6642a9435db622b00de2436eeece8077",
+    "data/days/2026-12-02.json": "aa54f530c65e2178616716aabc430c8af258ed57926f32d310e401905ee82d9f",
     "data/excluded-evidence.json": "e4729f077e8eee2b365ac44b99303176a31c4ce5375ed8167649b12d57b3df95",
     "data/learning-notes.json": "3962d604995cdd51ff0f3c8998bdc9790aad6726acbb6c47173e0e207d342e54",
     "data/quality-exclusions.json": "787903e0b1a81f40a5fbb411d4baf81ff6513ff848cc175249f8678ed318ecce",
@@ -1487,8 +1488,8 @@
     "data/questions/2026-11-30-vocabulary-transfer.json": "1a15122c30cd83b85444c28ddedbfb577ba9bbb55b50ba42a7368778defe3be6",
     "data/questions/2026-12-01-language-revisions.json": "96c1b75fb1153d7b48906f3ef244fcfae0db82f89af5e111309d043fd191192a",
     "data/rejected-results.json": null,
-    "data/result-evidence.json": "417d99d1d30bc62f77c681953cf4b2a6ca6fdb98d70fded0801036a799093b70",
-    "data/review-state.json": "28fea411afa254b9ed2d3682754bee41f83d93238e59f54999731362141ca946",
+    "data/result-evidence.json": "0d2738b1239c3f7e48d46aaccdd7beadc8302a824c7c7f2c659b9fe6921161ba",
+    "data/review-state.json": "328cfbf36630453614080a51fd188664c977289d9226f4d1d936a395eacd3428",
     "data/source-checks/2011-english1.json": "9246148328e7a5108586f92f39dbbfad1b22f39142810c7df546505a8d8e434d",
     "data/source-checks/2012-english1.json": "72448575ac72bccfb3de8969f4717fa4bf40563a0cb1a60d5c5455d46caebaf8",
     "data/source-checks/2013-english1.json": "4022e2dc58896cf0f20cc52c07475c04869ce547b24dbee5514a6adb3586fc50",
@@ -1499,7 +1500,7 @@
     "data/source-checks/2019-english1.json": "c25b7833b9882374aff929268d2ea3493c23109637c58f3df3394c02ed42c913",
     "data/source-checks/2020-english1.json": "2300bbf39149be82b3d7f581720dff1ebb61e4bdf9babd7931860f35e27565a6"
   },
-  "source_fingerprint": "121f137dc5be6c609e245e02727e4f4cfe6cdabcbc629bb649490bae1472d331",
+  "source_fingerprint": "23c641ea71310f98a20c247d82177534406a855c2f465b6261329d3d720da8eb",
   "scope": "Only synchronized repository evidence. Paper observations are not web attempts, errors or streak.",
   "handoff_is_not_scoring_evidence": true
 }
