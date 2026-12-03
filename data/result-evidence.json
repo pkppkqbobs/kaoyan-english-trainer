@@ -5648,6 +5648,94 @@
       "qid": "cloze-until-whereas-archive-m",
       "round_id": "mx5ni99n-qljewpy9",
       "source_date": "2026-12-02"
+    },
+    {
+      "date": "2026-12-03",
+      "family": "astronomy-word-family",
+      "ok": false,
+      "ms": 37837,
+      "uncertain": false,
+      "origin": 67,
+      "qid": "t17t2-astronomical-price",
+      "round_id": "mx74rcp9-ds6154e6",
+      "source_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "family": "dnt-actor-boundary",
+      "ok": true,
+      "ms": 39848,
+      "uncertain": false,
+      "origin": 67,
+      "qid": "dnt-consent-partners-a",
+      "round_id": "mx74rcp9-ds6154e6",
+      "source_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "family": "performance-score-collocation",
+      "ok": true,
+      "ms": 20086,
+      "uncertain": false,
+      "origin": 67,
+      "qid": "cloze-score-safety-certification",
+      "round_id": "mx74rcp9-ds6154e6",
+      "source_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "family": "text4-executive-overreach",
+      "ok": false,
+      "ms": 64909,
+      "uncertain": false,
+      "origin": 67,
+      "qid": "text4-executive-overreach-b",
+      "round_id": "mx74rcp9-ds6154e6",
+      "source_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "family": "evidence-to-remedy",
+      "ok": false,
+      "ms": 71140,
+      "uncertain": false,
+      "origin": 67,
+      "qid": "cloze-diagnostics-lift-repairs",
+      "round_id": "mx74rcp9-ds6154e6",
+      "source_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "family": "with",
+      "ok": true,
+      "ms": 23227,
+      "uncertain": false,
+      "origin": 67,
+      "qid": "refresh-with-conference-arrivals",
+      "round_id": "mx74rcp9-ds6154e6",
+      "source_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "family": "process-stage-role",
+      "ok": true,
+      "ms": 79472,
+      "uncertain": false,
+      "origin": 67,
+      "qid": "process-stage-shipment-hold-decision-d",
+      "round_id": "mx74rcp9-ds6154e6",
+      "source_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "family": "point",
+      "ok": true,
+      "ms": 5144,
+      "uncertain": false,
+      "origin": 67,
+      "qid": "point-joke",
+      "round_id": "mx74rcp9-ds6154e6",
+      "source_date": "2026-12-03"
     }
   ],
   "issues": [
@@ -5716,6 +5804,7 @@
     63,
     64,
     65,
-    66
+    66,
+    67
   ]
 }

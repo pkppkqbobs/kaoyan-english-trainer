@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "source_dates": {
-    "review_state": "2026-12-02",
-    "daily_quiz": "2026-12-02",
+    "review_state": "2026-12-03",
+    "daily_quiz": "2026-12-03",
     "latest_observation": "2026-11-28"
   },
   "project": {
@@ -14,24 +14,24 @@
     "history_url": "https://pkppkqbobs.github.io/kaoyan-english-trainer/article-reviews.html"
   },
   "web": {
-    "current_daily_date": "2026-12-02",
-    "current_daily_issue": 66,
+    "current_daily_date": "2026-12-03",
+    "current_daily_issue": 67,
     "current_daily_status": "verified",
     "latest_daily": {
       "status": "verified",
       "module": "daily",
-      "date": "2026-12-02",
-      "issue": 66,
-      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/66",
-      "round_id": "mx5ni99n-qljewpy9",
-      "correct": 4,
+      "date": "2026-12-03",
+      "issue": 67,
+      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/67",
+      "round_id": "mx74rcp9-ds6154e6",
+      "correct": 5,
       "total": 8,
       "uncertain": 0,
       "answer_dates": [
-        "2026-12-02"
+        "2026-12-03"
       ],
       "answer_date_status": "verified",
-      "source": "data/days/2026-12-02.json",
+      "source": "data/days/2026-12-03.json",
       "evidence_source": "data/result-evidence.json"
     },
     "latest_article": {
@@ -1045,7 +1045,7 @@
           "web_errors": 2,
           "web_streak": 0,
           "slow_or_uncertain": true,
-          "due": "2026-12-02",
+          "due": "2026-12-03",
           "source": {
             "path": "data/learning-notes.json",
             "date": "2026-11-28",
@@ -1063,7 +1063,7 @@
           "web_errors": 2,
           "web_streak": 0,
           "slow_or_uncertain": false,
-          "due": "2026-12-02",
+          "due": "2026-12-03",
           "source": {
             "path": "data/learning-notes.json",
             "date": "2026-11-22",
@@ -1163,6 +1163,20 @@
       "label": "Part B 标题匹配与篇章衔接",
       "families": [
         {
+          "family": "summary-location",
+          "label": "总结词定位",
+          "focus": "网页到期且仍有错误或慢答信号，需跨语境复查。",
+          "paper_kind": null,
+          "latest_observation": "2026-12-01",
+          "web_errors": 5,
+          "web_streak": 1,
+          "slow_or_uncertain": true,
+          "due": "2026-12-03",
+          "source": {
+            "path": "data/review-state.json"
+          }
+        },
+        {
           "family": "paragraph-order-cataphora",
           "label": "定位句首代词在同句后文的指代对象",
           "focus": "把D排在E前，因为认为E段his必须先有人名。E同句随后给出Dale Carnegie。纸质后五段F→G→B→C→A正确。",
@@ -1178,24 +1192,6 @@
             "family": "paragraph-order-cataphora",
             "question": 41,
             "note_fingerprint": "b4d84bb2216aed57"
-          }
-        },
-        {
-          "family": "heading-global-allocation",
-          "label": "跨段分配：确认条件与降低决策疲劳",
-          "focus": "用户看到第45段spend more time fussing over what to wear里的time就把B Decide if the time is right分配给第…",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-06",
-          "web_errors": 0,
-          "web_streak": 0,
-          "slow_or_uncertain": true,
-          "due": "2026-11-10",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-06",
-            "family": "heading-global-allocation",
-            "question": 45,
-            "note_fingerprint": "2f263821c134f219"
           }
         }
       ]
@@ -1355,7 +1351,7 @@
     "data/article-sessions/2026-11-26-2020-text1.json": "53ee470643a4c77b1da7ed5cb241963edb120f1dca95e6259b82ee1b9ab106be",
     "data/article-sessions/2026-11-28-2020-text3.json": "ead2fb9646efb6d07d9cd251f9dbbaab7947e785588ccd06e90ed69f2bae238b",
     "data/base-bank.json": "d1ddc3bf598fae82c14b6396c239fa9bee9024aff719440ce3976b31058e9ad4",
-    "data/daily.json": "aa54f530c65e2178616716aabc430c8af258ed57926f32d310e401905ee82d9f",
+    "data/daily.json": "02c13462b96a44aa9ce08ab98bb22a5f17699f75545ba4d3e13bb1fad06ae22a",
     "data/days/2026-09-29.json": "65e3c9afd08c52dae4df933c4bdc131e5f324a6f2117f557e872edad02d0995c",
     "data/days/2026-09-30.json": "c9374a88895e37197a5e8b28f96c1b0e1ec98e8bd7c8ab5b1692c1ccae2d3ba5",
     "data/days/2026-10-01.json": "b62791edbdec96cb23f4c2c752677e6089fa0e2a4b123340e92ad7e5bf7f0ab8",
@@ -1421,11 +1417,12 @@
     "data/days/2026-11-30.json": "1c08558c4ed1c5d250c80453570a261c38385e5416d4998720c2fc54e2d12b1e",
     "data/days/2026-12-01.json": "1c7263673b9679747f7bbf230742b5bd6642a9435db622b00de2436eeece8077",
     "data/days/2026-12-02.json": "aa54f530c65e2178616716aabc430c8af258ed57926f32d310e401905ee82d9f",
+    "data/days/2026-12-03.json": "02c13462b96a44aa9ce08ab98bb22a5f17699f75545ba4d3e13bb1fad06ae22a",
     "data/excluded-evidence.json": "e4729f077e8eee2b365ac44b99303176a31c4ce5375ed8167649b12d57b3df95",
     "data/learning-notes.json": "3962d604995cdd51ff0f3c8998bdc9790aad6726acbb6c47173e0e207d342e54",
     "data/quality-exclusions.json": "787903e0b1a81f40a5fbb411d4baf81ff6513ff848cc175249f8678ed318ecce",
-    "data/question-contexts.json": "cdac2108fd8482bfa61b0403bcaf62ec5b51c90a8042bd26ab50e5e32c4f7094",
-    "data/question-presentations.json": "1477e0924e2c3f947a5f269c9a7e3fd0acc0d845dbeb19c8e0ae9605932682ef",
+    "data/question-contexts.json": "bb3c3924e0f981031a0cdf165cf5fe1fd122bb351888b5af4bf1cec7fb455667",
+    "data/question-presentations.json": "338e672998976ad888772692dd3b8ec05ff50f95709b1b7df9e75104a0faf641",
     "data/questions/2026-09-29-reviewed.json": "fd64326c48a29d717d8738cd58368afba17f040aa803035635592e47ad9c4405",
     "data/questions/2026-09-30-fresh.json": "a9e65c85618c75a65044c26b055220274bd50537e3099b868de5ef71bb7aba64",
     "data/questions/2026-09-30-passage-review.json": "14f04121e63d903648054ffae4619d8500b69566127beceb146fcc5a3485fcfd",
@@ -1488,9 +1485,10 @@
     "data/questions/2026-11-30-vocabulary-transfer.json": "1a15122c30cd83b85444c28ddedbfb577ba9bbb55b50ba42a7368778defe3be6",
     "data/questions/2026-12-01-language-revisions.json": "96c1b75fb1153d7b48906f3ef244fcfae0db82f89af5e111309d043fd191192a",
     "data/questions/2026-12-02-cloze-transfer.json": "74bd918b580e7d3c6285d6dbd9bab545ce4e2ea689429786637eb2c2d9bb4b33",
+    "data/questions/2026-12-03-reading-transfer.json": "37138c141592ee4f347987f9be4e4a0d79c1b3ba41d9f703077d0b56f0bf5460",
     "data/rejected-results.json": null,
-    "data/result-evidence.json": "0d2738b1239c3f7e48d46aaccdd7beadc8302a824c7c7f2c659b9fe6921161ba",
-    "data/review-state.json": "38a58750aefef68b1d30dddacad7148db138329ef2763b2d58792fef40107034",
+    "data/result-evidence.json": "c185d82b69cacf2d0eba56668f1adcf920e333946b61ab9d7617c282bb30147d",
+    "data/review-state.json": "8f793decf47deac96f959c6a707577cf31af513888f2d627a9dc2a5d1d42301b",
     "data/source-checks/2011-english1.json": "9246148328e7a5108586f92f39dbbfad1b22f39142810c7df546505a8d8e434d",
     "data/source-checks/2012-english1.json": "72448575ac72bccfb3de8969f4717fa4bf40563a0cb1a60d5c5455d46caebaf8",
     "data/source-checks/2013-english1.json": "4022e2dc58896cf0f20cc52c07475c04869ce547b24dbee5514a6adb3586fc50",
@@ -1502,7 +1500,7 @@
     "data/source-checks/2020-english1.json": "2300bbf39149be82b3d7f581720dff1ebb61e4bdf9babd7931860f35e27565a6",
     "data/source-checks/2021-english1.json": "3af7f6b224e1b06e35c59c9f645af14bb0c1008b5b0aa38bd0e33365d4c16828"
   },
-  "source_fingerprint": "bed4304f7b38695393fe4d8b9f73f582f3e0d13bf04580ca907609d59d5e7d3f",
+  "source_fingerprint": "8d04a3c74aa0bf01a9cd27425406f869a97090e5f18daa920ae19d30a7e99566",
   "scope": "Only synchronized repository evidence. Paper observations are not web attempts, errors or streak.",
   "handoff_is_not_scoring_evidence": true
 }
