@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "source_dates": {
-    "review_state": "2026-12-03",
-    "daily_quiz": "2026-12-03",
+    "review_state": "2026-12-04",
+    "daily_quiz": "2026-12-04",
     "latest_observation": "2026-11-28"
   },
   "project": {
@@ -14,9 +14,9 @@
     "history_url": "https://pkppkqbobs.github.io/kaoyan-english-trainer/article-reviews.html"
   },
   "web": {
-    "current_daily_date": "2026-12-03",
-    "current_daily_issue": 67,
-    "current_daily_status": "verified",
+    "current_daily_date": "2026-12-04",
+    "current_daily_issue": null,
+    "current_daily_status": "unverified",
     "latest_daily": {
       "status": "verified",
       "module": "daily",
@@ -1139,21 +1139,17 @@
           }
         },
         {
-          "family": "past-participle-modifier",
-          "label": "分清过去分词修饰对象与相邻名词",
-          "focus": "用户确认最终填 compelled，未提供更具体的选择过程。",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-25",
-          "web_errors": 2,
+          "family": "evidence-to-remedy",
+          "label": "语境与搭配辨析",
+          "focus": "网页到期且仍有错误或慢答信号，需跨语境复查。",
+          "paper_kind": null,
+          "latest_observation": "2026-12-03",
+          "web_errors": 1,
           "web_streak": 0,
           "slow_or_uncertain": true,
-          "due": "2026-12-02",
+          "due": "2026-12-04",
           "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-25",
-            "family": "past-participle-modifier",
-            "question": 4,
-            "note_fingerprint": "251cb8e62cb4e692"
+            "path": "data/review-state.json"
           }
         }
       ]
@@ -1351,7 +1347,7 @@
     "data/article-sessions/2026-11-26-2020-text1.json": "53ee470643a4c77b1da7ed5cb241963edb120f1dca95e6259b82ee1b9ab106be",
     "data/article-sessions/2026-11-28-2020-text3.json": "ead2fb9646efb6d07d9cd251f9dbbaab7947e785588ccd06e90ed69f2bae238b",
     "data/base-bank.json": "d1ddc3bf598fae82c14b6396c239fa9bee9024aff719440ce3976b31058e9ad4",
-    "data/daily.json": "02c13462b96a44aa9ce08ab98bb22a5f17699f75545ba4d3e13bb1fad06ae22a",
+    "data/daily.json": "f1fa4cf0f401b52f5666087de54e2c3386ac756bb9b31c8af5da995fcd1a10ff",
     "data/days/2026-09-29.json": "65e3c9afd08c52dae4df933c4bdc131e5f324a6f2117f557e872edad02d0995c",
     "data/days/2026-09-30.json": "c9374a88895e37197a5e8b28f96c1b0e1ec98e8bd7c8ab5b1692c1ccae2d3ba5",
     "data/days/2026-10-01.json": "b62791edbdec96cb23f4c2c752677e6089fa0e2a4b123340e92ad7e5bf7f0ab8",
@@ -1418,6 +1414,7 @@
     "data/days/2026-12-01.json": "1c7263673b9679747f7bbf230742b5bd6642a9435db622b00de2436eeece8077",
     "data/days/2026-12-02.json": "aa54f530c65e2178616716aabc430c8af258ed57926f32d310e401905ee82d9f",
     "data/days/2026-12-03.json": "02c13462b96a44aa9ce08ab98bb22a5f17699f75545ba4d3e13bb1fad06ae22a",
+    "data/days/2026-12-04.json": "f1fa4cf0f401b52f5666087de54e2c3386ac756bb9b31c8af5da995fcd1a10ff",
     "data/excluded-evidence.json": "e4729f077e8eee2b365ac44b99303176a31c4ce5375ed8167649b12d57b3df95",
     "data/learning-notes.json": "3962d604995cdd51ff0f3c8998bdc9790aad6726acbb6c47173e0e207d342e54",
     "data/quality-exclusions.json": "787903e0b1a81f40a5fbb411d4baf81ff6513ff848cc175249f8678ed318ecce",
@@ -1488,7 +1485,7 @@
     "data/questions/2026-12-03-reading-transfer.json": "37138c141592ee4f347987f9be4e4a0d79c1b3ba41d9f703077d0b56f0bf5460",
     "data/rejected-results.json": null,
     "data/result-evidence.json": "c185d82b69cacf2d0eba56668f1adcf920e333946b61ab9d7617c282bb30147d",
-    "data/review-state.json": "8f793decf47deac96f959c6a707577cf31af513888f2d627a9dc2a5d1d42301b",
+    "data/review-state.json": "1836ba512c67adfe6f9c8f83e4e81730d5a8b392a19f73f1de8d93b4790f2170",
     "data/source-checks/2011-english1.json": "9246148328e7a5108586f92f39dbbfad1b22f39142810c7df546505a8d8e434d",
     "data/source-checks/2012-english1.json": "72448575ac72bccfb3de8969f4717fa4bf40563a0cb1a60d5c5455d46caebaf8",
     "data/source-checks/2013-english1.json": "4022e2dc58896cf0f20cc52c07475c04869ce547b24dbee5514a6adb3586fc50",
@@ -1500,7 +1497,7 @@
     "data/source-checks/2020-english1.json": "2300bbf39149be82b3d7f581720dff1ebb61e4bdf9babd7931860f35e27565a6",
     "data/source-checks/2021-english1.json": "3af7f6b224e1b06e35c59c9f645af14bb0c1008b5b0aa38bd0e33365d4c16828"
   },
-  "source_fingerprint": "8d04a3c74aa0bf01a9cd27425406f869a97090e5f18daa920ae19d30a7e99566",
+  "source_fingerprint": "c36e8ba104a8faa645d512ee2edd41496cc96f9492ba24eb8e0453d0e1dbd712",
   "scope": "Only synchronized repository evidence. Paper observations are not web attempts, errors or streak.",
   "handoff_is_not_scoring_evidence": true
 }
