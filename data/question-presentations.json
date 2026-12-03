@@ -316,6 +316,12 @@
       "prompt": "What does “measure” mean in the second sentence?",
       "passage": "The museum could count how many school groups booked visits, but those figures left out schools unable to afford the bus fare. In its next report, the museum used the share of local schools that had visited at least once as a measure of access. The new figure barely changed even though bookings rose. Staff found that several nearby schools had begun bringing two classes a year instead of one, while schools farther away continued to stay away.",
       "text": "measure"
+    },
+    "vocab-indefinitely-community-studio": {
+      "family": "indefinite-duration",
+      "prompt": "What does “indefinitely” mean in the second sentence?",
+      "passage": "A community studio used to issue three-month passes to its volunteer tutors. Under a policy introduced in April, tutors can use the studio indefinitely, provided they still teach at least one class a month. If a tutor stops teaching, the manager can cancel the pass. Active tutors no longer have to apply for a new pass at the end of each term. The studio changed the policy after several tutors reported having to cancel classes while their renewal applications were being processed.",
+      "text": "indefinitely"
     }
   }
 }

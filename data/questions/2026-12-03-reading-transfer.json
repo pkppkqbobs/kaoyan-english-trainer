@@ -1,0 +1,60 @@
+[
+  {
+    "id": "vocab-indefinitely-community-studio",
+    "family": "indefinite-duration",
+    "context_id": "community-studio-access-no-expiration",
+    "introduced": "2026-12-03",
+    "published_on": "2026-12-03",
+    "budget": 45,
+    "target": "indefinitely 表示未设终止时间，并非不确定是否会发生",
+    "skill": "时间副词的语义范围",
+    "format": "english1_reading",
+    "reading_budget": 65,
+    "passage": "A community studio used to issue three-month passes to its volunteer tutors. Under a policy introduced in April, tutors can use the studio indefinitely, provided they still teach at least one class a month. If a tutor stops teaching, the manager can cancel the pass. Active tutors no longer have to apply for a new pass at the end of each term. The studio changed the policy after several tutors reported having to cancel classes while their renewal applications were being processed.",
+    "q": "What does “indefinitely” mean in the second sentence?",
+    "answer_support": "tutors can use the studio indefinitely, provided they still teach at least one class a month",
+    "o": [
+      "For a period with no fixed end date.",
+      "Until a review date agreed in April.",
+      "Only until the end of each term.",
+      "For life, even if they stop teaching."
+    ],
+    "a": 0,
+    "exp": {
+      "trans": "社区工作室原先给志愿教师发三个月有效的通行证。新政策不设使用期限，但教师必须每月至少上一节课；停止授课时，管理员可以取消通行证。",
+      "structure": "indefinitely 修饰 use，说明时间没有预设终点；provided 引出继续使用的条件。",
+      "meaning": "没有预设截止日不等于永远，也不是不确定能否使用。",
+      "other": "provided：条件是；apply for：申请。",
+      "rest": "四月是政策生效时间，不是审核日期；学期结束不用续签；停止授课后通行证可以被取消。"
+    }
+  },
+  {
+    "id": "reading-conditional-grant-reopened",
+    "family": "conditions",
+    "context_id": "arts-grant-audit-open-competition",
+    "introduced": "2026-12-03",
+    "published_on": "2026-12-03",
+    "budget": 55,
+    "target": "区分眼前已解决的问题与未满足条件时的后果",
+    "skill": "追踪转折后条件句的后果",
+    "format": "english1_reading",
+    "reading_budget": 75,
+    "passage": "A local arts centre has held the same city grant for six years. After an audit found gaps in its accounts, the city delayed a payment. The centre has since hired a bookkeeper, and the city has released the money already owed. That has eased the centre’s immediate cash shortage, but it has not settled what will happen next year.\n\nCity officials say the centre may keep the grant without reapplying if it supplies the missing records before the end of June. Should the records still be incomplete at that point, however, the city will reopen the grant to applications from other arts organisations.",
+    "q": "What will happen if the centre fails to supply the missing records on time?",
+    "answer_support": "the city will reopen the grant to applications from other arts organisations",
+    "o": [
+      "The city will recover the payment it released.",
+      "The centre will need to replace its bookkeeper.",
+      "Other organisations will be able to apply.",
+      "The next audit will be moved to an earlier date."
+    ],
+    "a": 2,
+    "exp": {
+      "trans": "市政府已补发拖欠的款项，但来年的拨款尚未确定。如果到六月底账目仍不完整，市政府会重新开放申请，让其他艺术机构也能申请。",
+      "structure": "Should the records still be incomplete 是 if the records are still incomplete 的倒装形式；后面的主句给出这一条件下的后果。",
+      "meaning": "题目问的是来年拨款在条件不满足时会怎样，不是前一段拖欠款项如何解决。",
+      "other": "audit：审计；bookkeeper：记账员；grant：拨款。",
+      "rest": "文中没说会追回已补发款项、换记账员或提前审计。重新开放申请不等于原机构一定失去拨款。"
+    }
+  }
+]
