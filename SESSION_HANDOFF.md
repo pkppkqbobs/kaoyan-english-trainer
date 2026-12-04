@@ -12,8 +12,8 @@
 
 ## 已核验网页进度
 
-最近已接受的完整daily：题单日期2026-12-03，[Issue #67](https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/67)，5/8，犹豫标记0题；来自已接受成绩与唯一已发布题单。
-当前题单日期：2026-12-04；完成状态：未验证。即使本轮全对，也不能替代其他机制的后续跨日验证。
+最近已接受的完整daily：题单日期2026-12-04，[Issue #68](https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/68)，5/8，犹豫标记0题；来自已接受成绩与唯一已发布题单。
+当前题单日期：2026-12-04；完成状态：已核验。即使本轮全对，也不能替代其他机制的后续跨日验证。
 网页errors/streak只使用有效主测口径；不把纸质记录加入，也不把同日重做当成跨日掌握。
 旧汇总的已接受成绩仍保留；不能从缺失题号的旧报告补造完整8题或具体选择。
 可选文章专项发布日期为2026-11-28，对应学习日期2026-11-28。
@@ -36,10 +36,10 @@
 ## 当前优先机制
 
 以下顺序由现有观察、到期弱项和跨日表现生成；新证据会改变排序，不能把一次答对视为已掌握。
-- 选项范围与额外限定（title-coverage、scope-role-match）：用户认为 A 符合全文大意。女性就业是相关话题，不是文章推论；合法性、必要性、人才供给和受益范围共同支持重视政策可行性。 网页错误数/streak单列于JSON。
 - 作者态度、评价对象与转折（attribution-stance、author-stance）：用户看到 more opportunities，联想到 greatly broaden career options。such 回指董事会席位机会；提案的目的不等于作者对普遍效果的… 网页错误数/streak单列于JSON。
 - 主语—动作—对象与政策条件（semantic-action-roles、transient-investor-roles）：用户因看到 the same elite women 选 A。后段说少数人兼任席位，不是作用被低估；题干对应挪威例证前 That 回指的董事会经验不足。C 用 unqualifie… 网页错误数/streak单列于JSON。
 - 修饰关系与熟词搭配（short-term-lasting-benefits、evidence-to-remedy）：用户最终选 B，曾认为 D 更好，但觉得 B 更贴原文。原文说改变抱负，不是满足已有抱负；作者把短暂的知名度与持久的社区收益对照，较支持 D。天津新东方列 C，未找到研招网本题答案… 网页错误数/streak单列于JSON。
+- 选项范围与额外限定（scope-role-match、adverb-degree-scope）：原文的引资和创造就业支持城镇经济实力增强；D 将文化活动写成集中分配有限资源的对象，并非提议预期的效果。用户没有具体报告本题选择理由。 网页错误数/streak单列于JSON。
 - Part B 标题匹配与篇章衔接（summary-location、paragraph-order-cataphora）：网页到期且仍有错误或慢答信号，需跨语境复查。 网页错误数/streak单列于JSON。
 
 ## 待确认

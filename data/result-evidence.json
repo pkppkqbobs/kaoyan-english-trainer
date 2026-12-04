@@ -5736,6 +5736,99 @@
       "qid": "point-joke",
       "round_id": "mx74rcp9-ds6154e6",
       "source_date": "2026-12-03"
+    },
+    {
+      "date": "2026-12-04",
+      "family": "go-by-time-context",
+      "ok": false,
+      "ms": 5068,
+      "uncertain": false,
+      "origin": 68,
+      "qid": "cloze-go-by-contract-timing",
+      "round_id": "mx8kkm5k-jucjwzt8",
+      "source_date": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "family": "costs-effort-intensity",
+      "ok": true,
+      "ms": 24186,
+      "uncertain": false,
+      "origin": 68,
+      "qid": "e1r-flood-planning",
+      "round_id": "mx8kkm5k-jucjwzt8",
+      "source_date": "2026-12-04",
+      "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-12-04",
+      "family": "backfire-context",
+      "ok": false,
+      "ms": 59472,
+      "uncertain": false,
+      "origin": 68,
+      "qid": "vocab-backfire-library-return-slot",
+      "round_id": "mx8kkm5k-jucjwzt8",
+      "source_date": "2026-12-04",
+      "slow_threshold_ms": 100000
+    },
+    {
+      "date": "2026-12-04",
+      "family": "text4-historical-inference",
+      "ok": true,
+      "ms": 32660,
+      "uncertain": false,
+      "origin": 68,
+      "qid": "text4-federal-precedent-d",
+      "round_id": "mx8kkm5k-jucjwzt8",
+      "source_date": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "family": "title-coverage",
+      "ok": true,
+      "ms": 98938,
+      "uncertain": false,
+      "origin": 68,
+      "qid": "e1r-empty-shops",
+      "round_id": "mx8kkm5k-jucjwzt8",
+      "source_date": "2026-12-04",
+      "slow_threshold_ms": 120000
+    },
+    {
+      "date": "2026-12-04",
+      "family": "paragraph-order-cataphora",
+      "ok": true,
+      "ms": 67082,
+      "uncertain": false,
+      "origin": 68,
+      "qid": "transfer-cataphora-mill-records",
+      "round_id": "mx8kkm5k-jucjwzt8",
+      "source_date": "2026-12-04",
+      "slow_threshold_ms": 105000
+    },
+    {
+      "date": "2026-12-04",
+      "family": "indefinite-duration",
+      "ok": true,
+      "ms": 52719,
+      "uncertain": false,
+      "origin": 68,
+      "qid": "vocab-indefinitely-community-studio",
+      "round_id": "mx8kkm5k-jucjwzt8",
+      "source_date": "2026-12-04",
+      "slow_threshold_ms": 65000
+    },
+    {
+      "date": "2026-12-04",
+      "family": "action-collocation",
+      "ok": false,
+      "ms": 44249,
+      "uncertain": false,
+      "origin": 68,
+      "qid": "cloze-tie-pass-calibration-cord-j",
+      "round_id": "mx8kkm5k-jucjwzt8",
+      "source_date": "2026-12-04"
     }
   ],
   "issues": [
@@ -5805,6 +5898,7 @@
     64,
     65,
     66,
-    67
+    67,
+    68
   ]
 }

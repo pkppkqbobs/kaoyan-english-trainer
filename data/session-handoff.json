@@ -15,23 +15,23 @@
   },
   "web": {
     "current_daily_date": "2026-12-04",
-    "current_daily_issue": null,
-    "current_daily_status": "unverified",
+    "current_daily_issue": 68,
+    "current_daily_status": "verified",
     "latest_daily": {
       "status": "verified",
       "module": "daily",
-      "date": "2026-12-03",
-      "issue": 67,
-      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/67",
-      "round_id": "mx74rcp9-ds6154e6",
+      "date": "2026-12-04",
+      "issue": 68,
+      "issue_url": "https://github.com/pkppkqbobs/kaoyan-english-trainer/issues/68",
+      "round_id": "mx8kkm5k-jucjwzt8",
       "correct": 5,
       "total": 8,
       "uncertain": 0,
       "answer_dates": [
-        "2026-12-03"
+        "2026-12-04"
       ],
       "answer_date_status": "verified",
-      "source": "data/days/2026-12-03.json",
+      "source": "data/days/2026-12-04.json",
       "evidence_source": "data/result-evidence.json"
     },
     "latest_article": {
@@ -991,48 +991,6 @@
   },
   "priorities": [
     {
-      "mechanism": "scope",
-      "label": "选项范围与额外限定",
-      "families": [
-        {
-          "family": "title-coverage",
-          "label": "从整篇主线概括复兴途径，而非选择背景细节作标题",
-          "focus": "用户认为 A 符合全文大意。女性就业是相关话题，不是文章推论；合法性、必要性、人才供给和受益范围共同支持重视政策可行性。",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-28",
-          "web_errors": 2,
-          "web_streak": 0,
-          "slow_or_uncertain": true,
-          "due": "2026-12-01",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-28",
-            "family": "title-coverage",
-            "question": 35,
-            "note_fingerprint": "a2263e16d0e9a1a7"
-          }
-        },
-        {
-          "family": "scope-role-match",
-          "label": "辨认限制的类别和建议放开的范围",
-          "focus": "原文的引资和创造就业支持城镇经济实力增强；D 将文化活动写成集中分配有限资源的对象，并非提议预期的效果。用户没有具体报告本题选择理由。",
-          "paper_kind": "user_reported_wrong",
-          "latest_observation": "2026-11-26",
-          "web_errors": 0,
-          "web_streak": 0,
-          "slow_or_uncertain": true,
-          "due": "2026-11-30",
-          "source": {
-            "path": "data/learning-notes.json",
-            "date": "2026-11-26",
-            "family": "scope-role-match",
-            "question": 21,
-            "note_fingerprint": "2ac419bbe53e4f2e"
-          }
-        }
-      ]
-    },
-    {
       "mechanism": "stance",
       "label": "作者态度、评价对象与转折",
       "families": [
@@ -1155,6 +1113,48 @@
       ]
     },
     {
+      "mechanism": "scope",
+      "label": "选项范围与额外限定",
+      "families": [
+        {
+          "family": "scope-role-match",
+          "label": "辨认限制的类别和建议放开的范围",
+          "focus": "原文的引资和创造就业支持城镇经济实力增强；D 将文化活动写成集中分配有限资源的对象，并非提议预期的效果。用户没有具体报告本题选择理由。",
+          "paper_kind": "user_reported_wrong",
+          "latest_observation": "2026-11-26",
+          "web_errors": 0,
+          "web_streak": 0,
+          "slow_or_uncertain": true,
+          "due": "2026-11-30",
+          "source": {
+            "path": "data/learning-notes.json",
+            "date": "2026-11-26",
+            "family": "scope-role-match",
+            "question": 21,
+            "note_fingerprint": "2ac419bbe53e4f2e"
+          }
+        },
+        {
+          "family": "adverb-degree-scope",
+          "label": "partially 修饰动作程度而非宾语数量或频率",
+          "focus": "想到每天只能吃烤面包，选 regularly。又把 partially toast 当成只烤部分面包，因而排除 partially。",
+          "paper_kind": "user_reported_wrong",
+          "latest_observation": "2026-11-25",
+          "web_errors": 0,
+          "web_streak": 0,
+          "slow_or_uncertain": false,
+          "due": "2026-11-27",
+          "source": {
+            "path": "data/learning-notes.json",
+            "date": "2026-11-25",
+            "family": "adverb-degree-scope",
+            "question": 8,
+            "note_fingerprint": "a3d7a41b18db8ef0"
+          }
+        }
+      ]
+    },
+    {
       "mechanism": "paragraph",
       "label": "Part B 标题匹配与篇章衔接",
       "families": [
@@ -1181,7 +1181,7 @@
           "web_errors": 2,
           "web_streak": 0,
           "slow_or_uncertain": true,
-          "due": "2026-11-29",
+          "due": "2026-12-04",
           "source": {
             "path": "data/learning-notes.json",
             "date": "2026-11-24",
@@ -1347,7 +1347,7 @@
     "data/article-sessions/2026-11-26-2020-text1.json": "53ee470643a4c77b1da7ed5cb241963edb120f1dca95e6259b82ee1b9ab106be",
     "data/article-sessions/2026-11-28-2020-text3.json": "ead2fb9646efb6d07d9cd251f9dbbaab7947e785588ccd06e90ed69f2bae238b",
     "data/base-bank.json": "d1ddc3bf598fae82c14b6396c239fa9bee9024aff719440ce3976b31058e9ad4",
-    "data/daily.json": "f1fa4cf0f401b52f5666087de54e2c3386ac756bb9b31c8af5da995fcd1a10ff",
+    "data/daily.json": "bf71a42f2317249aa0fed1da6771517286db50b9771d9972fbb0b5d062405f64",
     "data/days/2026-09-29.json": "65e3c9afd08c52dae4df933c4bdc131e5f324a6f2117f557e872edad02d0995c",
     "data/days/2026-09-30.json": "c9374a88895e37197a5e8b28f96c1b0e1ec98e8bd7c8ab5b1692c1ccae2d3ba5",
     "data/days/2026-10-01.json": "b62791edbdec96cb23f4c2c752677e6089fa0e2a4b123340e92ad7e5bf7f0ab8",
@@ -1414,7 +1414,7 @@
     "data/days/2026-12-01.json": "1c7263673b9679747f7bbf230742b5bd6642a9435db622b00de2436eeece8077",
     "data/days/2026-12-02.json": "aa54f530c65e2178616716aabc430c8af258ed57926f32d310e401905ee82d9f",
     "data/days/2026-12-03.json": "02c13462b96a44aa9ce08ab98bb22a5f17699f75545ba4d3e13bb1fad06ae22a",
-    "data/days/2026-12-04.json": "f1fa4cf0f401b52f5666087de54e2c3386ac756bb9b31c8af5da995fcd1a10ff",
+    "data/days/2026-12-04.json": "bf71a42f2317249aa0fed1da6771517286db50b9771d9972fbb0b5d062405f64",
     "data/excluded-evidence.json": "e4729f077e8eee2b365ac44b99303176a31c4ce5375ed8167649b12d57b3df95",
     "data/learning-notes.json": "3962d604995cdd51ff0f3c8998bdc9790aad6726acbb6c47173e0e207d342e54",
     "data/quality-exclusions.json": "787903e0b1a81f40a5fbb411d4baf81ff6513ff848cc175249f8678ed318ecce",
@@ -1484,8 +1484,8 @@
     "data/questions/2026-12-02-cloze-transfer.json": "74bd918b580e7d3c6285d6dbd9bab545ce4e2ea689429786637eb2c2d9bb4b33",
     "data/questions/2026-12-03-reading-transfer.json": "37138c141592ee4f347987f9be4e4a0d79c1b3ba41d9f703077d0b56f0bf5460",
     "data/rejected-results.json": null,
-    "data/result-evidence.json": "c185d82b69cacf2d0eba56668f1adcf920e333946b61ab9d7617c282bb30147d",
-    "data/review-state.json": "1836ba512c67adfe6f9c8f83e4e81730d5a8b392a19f73f1de8d93b4790f2170",
+    "data/result-evidence.json": "0515cde73e4d69128b132ac4a6e731e68c3b697cd70e97f5a00597a64558b18c",
+    "data/review-state.json": "94d12935937ebd2c5a2cf8a39c53ae3ce79902a65d24846d9b440f35e99840fe",
     "data/source-checks/2011-english1.json": "9246148328e7a5108586f92f39dbbfad1b22f39142810c7df546505a8d8e434d",
     "data/source-checks/2012-english1.json": "72448575ac72bccfb3de8969f4717fa4bf40563a0cb1a60d5c5455d46caebaf8",
     "data/source-checks/2013-english1.json": "4022e2dc58896cf0f20cc52c07475c04869ce547b24dbee5514a6adb3586fc50",
@@ -1497,7 +1497,7 @@
     "data/source-checks/2020-english1.json": "2300bbf39149be82b3d7f581720dff1ebb61e4bdf9babd7931860f35e27565a6",
     "data/source-checks/2021-english1.json": "3af7f6b224e1b06e35c59c9f645af14bb0c1008b5b0aa38bd0e33365d4c16828"
   },
-  "source_fingerprint": "c36e8ba104a8faa645d512ee2edd41496cc96f9492ba24eb8e0453d0e1dbd712",
+  "source_fingerprint": "1618e3a1bc9582d718a62edfc1d01b797954386b66e795eb9574786335722e0b",
   "scope": "Only synchronized repository evidence. Paper observations are not web attempts, errors or streak.",
   "handoff_is_not_scoring_evidence": true
 }
