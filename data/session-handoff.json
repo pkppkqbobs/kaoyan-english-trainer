@@ -1418,8 +1418,8 @@
     "data/excluded-evidence.json": "e4729f077e8eee2b365ac44b99303176a31c4ce5375ed8167649b12d57b3df95",
     "data/learning-notes.json": "3962d604995cdd51ff0f3c8998bdc9790aad6726acbb6c47173e0e207d342e54",
     "data/quality-exclusions.json": "787903e0b1a81f40a5fbb411d4baf81ff6513ff848cc175249f8678ed318ecce",
-    "data/question-contexts.json": "bb3c3924e0f981031a0cdf165cf5fe1fd122bb351888b5af4bf1cec7fb455667",
-    "data/question-presentations.json": "338e672998976ad888772692dd3b8ec05ff50f95709b1b7df9e75104a0faf641",
+    "data/question-contexts.json": "87f7692983e11442a95233085fa02e4e3e03f7a365cd70cc3563fee029b72007",
+    "data/question-presentations.json": "31498fd22025f92ff0fb68f8ed0e63208194b73621a5692e9c1d459f584fd4d9",
     "data/questions/2026-09-29-reviewed.json": "fd64326c48a29d717d8738cd58368afba17f040aa803035635592e47ad9c4405",
     "data/questions/2026-09-30-fresh.json": "a9e65c85618c75a65044c26b055220274bd50537e3099b868de5ef71bb7aba64",
     "data/questions/2026-09-30-passage-review.json": "14f04121e63d903648054ffae4619d8500b69566127beceb146fcc5a3485fcfd",
@@ -1483,6 +1483,7 @@
     "data/questions/2026-12-01-language-revisions.json": "96c1b75fb1153d7b48906f3ef244fcfae0db82f89af5e111309d043fd191192a",
     "data/questions/2026-12-02-cloze-transfer.json": "74bd918b580e7d3c6285d6dbd9bab545ce4e2ea689429786637eb2c2d9bb4b33",
     "data/questions/2026-12-03-reading-transfer.json": "37138c141592ee4f347987f9be4e4a0d79c1b3ba41d9f703077d0b56f0bf5460",
+    "data/questions/2026-12-04-vocabulary-transfer.json": "e5edfdaa865e77eb30ab1d6114926957dcc35346ea74bb37b9b5b5b69ef1cdac",
     "data/rejected-results.json": null,
     "data/result-evidence.json": "0515cde73e4d69128b132ac4a6e731e68c3b697cd70e97f5a00597a64558b18c",
     "data/review-state.json": "94d12935937ebd2c5a2cf8a39c53ae3ce79902a65d24846d9b440f35e99840fe",
@@ -1497,7 +1498,7 @@
     "data/source-checks/2020-english1.json": "2300bbf39149be82b3d7f581720dff1ebb61e4bdf9babd7931860f35e27565a6",
     "data/source-checks/2021-english1.json": "3af7f6b224e1b06e35c59c9f645af14bb0c1008b5b0aa38bd0e33365d4c16828"
   },
-  "source_fingerprint": "1618e3a1bc9582d718a62edfc1d01b797954386b66e795eb9574786335722e0b",
+  "source_fingerprint": "0b41c6191b079924ded470d46fe5a007ddf850b2655d1c45de4d7aa745e7d8d3",
   "scope": "Only synchronized repository evidence. Paper observations are not web attempts, errors or streak.",
   "handoff_is_not_scoring_evidence": true
 }
