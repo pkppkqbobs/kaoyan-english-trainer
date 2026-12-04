@@ -293,6 +293,12 @@
       "passage": "The old mill's logbooks contained no noise readings for Sundays. Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah decided to study the original logbooks. Site manager Nina Beck sent the books to Shah from the mill's archive. On opening them, Shah discovered that a separate sheet recorded maintenance work on Sundays, when the regular measuring equipment was disconnected.\n\nThe council had intended to use the logs to decide when nearby residents could open their windows without being disturbed. Shah advised it to collect fresh readings before drawing any conclusions.",
       "text": "her"
     },
+    "vocab-backfire-clinic-reminders": {
+      "family": "backfire-context",
+      "prompt": "What does “backfired” mean in the second paragraph?",
+      "passage": "A clinic replaced paper appointment cards with text reminders to reduce missed visits. The new software treated appointments booked for the same patient on the same day as duplicates and sent a reminder only for the last one. Patients with two bookings sometimes arrived after the first visit should have ended.\n\nThe change had backfired. The clinic recorded more missed appointments in the first month than it had under the old system.",
+      "text": "backfired"
+    },
     "vocab-backfire-library-return-slot": {
       "family": "backfire-context",
       "prompt": "What does “backfired” mean in the second paragraph?",

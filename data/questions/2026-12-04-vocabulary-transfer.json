@@ -1,0 +1,37 @@
+[
+  {
+    "id": "vocab-backfire-clinic-reminders",
+    "family": "backfire-context",
+    "context_id": "clinic-duplicate-reminders-missed-visits",
+    "introduced": "2026-12-04",
+    "published_on": "2026-12-04",
+    "format": "english1_reading",
+    "budget": 45,
+    "reading_budget": 100,
+    "target": "backfire 在语境中表示产生与预期相反的效果",
+    "skill": "词义推断",
+    "passage": "A clinic replaced paper appointment cards with text reminders to reduce missed visits. The new software treated appointments booked for the same patient on the same day as duplicates and sent a reminder only for the last one. Patients with two bookings sometimes arrived after the first visit should have ended.\n\nThe change had backfired. The clinic recorded more missed appointments in the first month than it had under the old system.",
+    "q": "What does “backfired” mean in the second paragraph?",
+    "o": [
+      "It had little effect on the original problem.",
+      "It made the original problem worse.",
+      "It solved one problem but caused another.",
+      "It solved the problem after a short delay."
+    ],
+    "a": 1,
+    "answer_support": "The clinic recorded more missed appointments in the first month than it had under the old system.",
+    "exp": {
+      "trans": "诊所为了减少患者错过预约的情况，用短信提醒代替纸质预约卡。软件把同一名患者同一天的多次预约当成重复记录，只发送最后一次预约的提醒。一些有两次预约的患者到诊所时，第一次预约本该已经结束。这个改动适得其反：实施后第一个月，诊所记录的爽约次数比以前更多。",
+      "structure": "第一段说明目标及漏发提醒的原因，第二段用实施前后的结果对比，说明改动起了反作用。",
+      "other": "treat A as B 把 A 当成 B；duplicate 重复项；miss an appointment 错过预约。",
+      "meaning": "本来想减少爽约，实际却出现了更多爽约。backfire 指行动造成与预期相反的不良结果。",
+      "rest": "爽约次数增加，不是没什么变化。文中没有说原问题得到解决，所以另外两个选项也不成立。"
+    },
+    "prompt_marks": [
+      {
+        "type": "underline",
+        "text": "backfired"
+      }
+    ]
+  }
+]
