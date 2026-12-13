@@ -1,399 +1,496 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "pkppkqbobs/kaoyan-english-trainer",
   "questions": [
     {
-      "id": "reading-return-slot-example-role",
-      "family": "example-claim-scope",
-      "context_id": "library-after-hours-return-slot",
-      "introduced": "2026-12-13",
-      "published_on": "2026-12-13",
-      "format": "english1_reading",
-      "budget": 55,
-      "reading_budget": 120,
-      "target": "从事例和结论判断选项中的核心动词",
-      "skill": "区分事例体现的观点与材料未作出的判断",
-      "passage": "Public libraries often extend their opening hours to accommodate readers who work late. In a review of other ways to make services easier to use, a county librarian describes one branch that added a return slot next to its front door. Readers could drop off books even when the building was closed, and staff emptied the slot when they arrived the next morning. The branch did not need to pay for an evening shift.\n\nThe librarian includes the branch's experience in a section on changes that work within existing staff schedules.",
-      "q": "What is the point of mentioning the return slot?",
-      "o": [
-        "It exemplifies how a branch can improve access within existing staff hours.",
-        "It calls into question whether readers benefit from more flexible services.",
-        "It suggests a way for branches to recover the cost of an evening shift.",
-        "It illustrates why readers need staff assistance when returning books."
-      ],
-      "a": 0,
-      "answer_support": "The librarian includes the branch's experience in a section on changes that work within existing staff schedules.",
-      "exp": {
-        "trans": "郡图书馆员举例说明，有分馆在门旁加装还书口，让读者闭馆后也能还书，员工第二天再收，不用安排晚班。",
-        "structure": "首句是常见方案，随后举分馆改法，末句明确这个例子服务的论点。",
-        "other": "accommodate 满足……的需要；return slot 还书投递口；exemplify 体现、是……的例子。",
-        "meaning": "这个分馆是不用延长员工工时也能让服务更方便的实例。Exemplify 对应 example，不是 exaggerate（夸大）。",
-        "rest": "材料没质疑灵活服务的价值，也没收回晚班成本，读者闭馆后可自行还书。"
-      }
-    },
-    {
-      "id": "transfer-participle-wetland-method",
-      "family": "past-participle-modifier",
-      "context_id": "wetland-counting-method-field-guide-provenance",
-      "introduced": "2026-11-29",
-      "published_on": "2026-11-29",
-      "format": "english1_reading",
-      "budget": 45,
-      "reading_budget": 105,
-      "target": "分清过去分词修饰对象与相邻名词",
-      "skill": "分清过去分词修饰对象与相邻名词",
-      "passage": "When a wetland reopened to visitors, local rangers asked volunteers to count the birds from fixed points along a trail. The volunteers followed a method described in a field guide edited by a retired teacher. A university ecologist had devised the method years earlier, but it was the teacher who adapted the text for readers with no experience of fieldwork.\n\nThe rangers kept the method the following spring. They moved two observation points away from the car park, where the sound of engines made some calls difficult to hear.",
-      "q": "What does “edited by a retired teacher” describe?",
-      "o": [
-        "The route taken by the volunteers.",
-        "The field guide consulted by the volunteers.",
-        "The method devised by the ecologist.",
-        "The observation points chosen by the rangers."
-      ],
-      "a": 1,
-      "answer_support": "a field guide edited by a retired teacher",
-      "exp": {
-        "trans": "湿地重新开放后，护林员请志愿者在固定地点数鸟。志愿者按照实地指南里的方法操作。方法由生态学家设计，退休教师编辑指南，让缺乏实地经验的读者也能看懂。次年继续沿用该方法，只调整了两个观测点。",
-        "structure": "主干是 The volunteers followed a method。described in a field guide 修饰 method；edited by a retired teacher 嵌在前一个分词短语里，修饰 guide。",
-        "other": "field guide 实地指南；devise 设计；observation point 观测点。",
-        "meaning": "把两层还原：a method that was described in a field guide that was edited by a retired teacher。退休教师编辑的是指南。",
-        "rest": "教师没有修改路线或选择观测点。生态学家设计方法，教师是指南的编辑，两者不是同一动作。"
-      },
-      "prompt_marks": [
-        {
-          "type": "underline",
-          "text": "edited by a retired teacher"
-        }
-      ]
-    },
-    {
-      "id": "reading-lab-handbook-induction-role",
-      "family": "inference-boundary",
-      "context_id": "lab-handbook-induction-role",
-      "format": "english1_reading",
-      "budget": 55,
-      "reading_budget": 120,
-      "target": "用两处证据区分功能变化与使用情况",
-      "skill": "核对原文改变与保留的两个方面",
-      "passage": "Until last year, the materials laboratory introduced new technicians to its testing procedures by assigning chapters from its handbook. New recruits now learn those procedures in supervised sessions at the bench. A check of the loan records found that copies were borrowed just as often as before. The records also showed a shift in who signed them out: most were experienced staff looking up specifications for jobs already under way.\n\nThe laboratory manager has asked the publisher to keep the tables in the next edition so staff can continue to check the details they need while working.",
-      "q": "What can be inferred about the laboratory handbook?",
-      "o": [
-        "It is borrowed less often now that recruits learn the procedures at the bench.",
-        "It is borrowed just as often but no longer serves as the basis for training.",
-        "It is still borrowed mostly by recruits preparing for their supervised sessions.",
-        "It is due to be replaced by a separate reference manual for experienced staff."
-      ],
-      "a": 1,
-      "answer_support": "New recruits now learn those procedures in supervised sessions at the bench. A check of the loan records found that copies were borrowed just as often as before.",
-      "exp": {
-        "trans": "以前实验室让新技术员读手册来熟悉测试流程，如今靠带教实操。手册借阅频率未变，但现在多数借阅者是查当前工作技术规格的老员工。",
-        "structure": "前两句比较培训方式；借阅记录比较使用频率及人群；最后一句说明仍要保留工作中常用的表格。",
-        "other": "at the bench 在实验台旁；sign out 登记借出；specifications 技术规格；under way 正在进行。",
-        "meaning": "手册借阅频率没下降，变的是它在新人培训中的角色。",
-        "rest": "借阅记录反驳频率下降，借阅者多数是老员工；下一版保留表格，并没有说要另出一本替代。"
-      },
-      "introduced": "2026-12-13",
-      "published_on": "2026-12-13"
-    },
-    {
-      "id": "refresh-amount-journal-fee",
-      "family": "amount-to-meaning",
-      "introduced": "2026-11-17",
-      "published_on": "2026-11-19",
-      "format": "english1_reading",
-      "budget": 45,
-      "reading_budget": 105,
-      "target": "amount to 表示实际造成的效果",
-      "skill": "区分实际后果、正式规定与原因",
-      "passage": "A journal invited researchers to make their data public alongside their papers. Yet it charged a fee for each file, which made the service expensive for teams with large collections of data. For groups whose grants had ended, the fee amounted to a ban on sharing their full records. They could afford to post a few examples, and some did, but readers could not examine the complete material. Formally, every author had the same opportunity. In practice, the fee limited who could make use of it.",
-      "q": "What does \"amounted to a ban\" imply about the fee?",
-      "o": [
-        "It was introduced after the journal formally banned files.",
-        "It allowed full access only to readers who had already paid.",
-        "It effectively kept some teams from sharing all their data.",
-        "It was charged mainly on the files from successful studies."
-      ],
-      "a": 2,
-      "answer_support": "For groups whose grants had ended, the fee amounted to a ban on sharing their full records.",
-      "exp": {
-        "trans": "期刊邀请研究人员随文章公开数据，却逐文件收费。经费已用完的团队只发得起少量样例。制度上所有作者都可以发，费用在实际中使部分团队无法分享完整记录。",
-        "structure": "首句交代准入规则，中间解释费用如何限制不同团队。最后两句对照书面机会与实际结果。",
-        "other": "alongside（与……一起）、grant（科研经费）、make use of（利用）。",
-        "meaning": "amounted to a ban 指收费对部分团队产生了与禁令相似的效果。这些团队仍在书面规则允许公开数据的范围内。",
-        "rest": "题中收费对象是上传者，限制发生在分享之前。读者付费、按研究成败收费和正式禁令都没有文本依据。"
-      },
-      "context_id": "refresh:journal-file-fee"
-    },
-    {
-      "id": "refresh-with-conference-arrivals",
-      "family": "with",
-      "introduced": null,
+      "id": "nested-inset-morning-traffic",
+      "family": "nested",
+      "introduced": "2026-11-19",
       "published_on": "2026-11-19",
       "budget": 60,
-      "target": "with 结构表示与主句同时发生的情形",
-      "skill": "从插入内容判断动作发生时的状态",
-      "q": "The conference, with late arrivals still streaming through the doors, began at the announced hour.\n\nWhat was happening when the conference began?",
+      "target": "逗号间的转述与主句判断",
+      "skill": "插入式转述与句意理解",
+      "q": "The drop in morning traffic, transport planners caution, may reflect a shift towards working from home rather than a lasting preference for public transport.\n\nHow do the planners interpret the drop in traffic?",
       "o": [
-        "The organisers were announcing a new starting time.",
-        "Some people were still coming into the hall.",
-        "The main group was leaving for a different hall.",
-        "Everyone in the audience had already found a seat."
+        "Commuters may simply be travelling later in the day.",
+        "More commuters may be taking the bus instead of driving.",
+        "Fewer workers may need to make the usual trip to work.",
+        "The fall may be due to a general decline in employment."
       ],
-      "a": 1,
+      "a": 2,
       "exp": {
-        "trans": "还有迟到者陆续进门时，会议已在公布的时间开始。",
-        "structure": "主句是 The conference began at the announced hour。逗号间的 with late arrivals still streaming through the doors 写的是当时仍在发生的事。",
-        "other": "late arrivals（迟到者）、stream（不断涌入）、announced（已公布的）。",
-        "meaning": "会议开始时还有人在往里走。streaming 的动作主体是 late arrivals。",
-        "rest": "公布时间已经确定，原句没有更改时间。进门的动作也与离开会场或所有人已就座不同。"
+        "trans": "交通规划人员提醒，早晨车流减少，可能是因为越来越多人在家办公，而非人们开始长期偏爱公共交通。",
+        "structure": "先跳过两个逗号之间的 transport planners caution，接起 The drop in morning traffic → may reflect a shift towards working from home。逗号中间的小句说明是谁提出这个判断。展开可以读作 Transport planners caution that the drop in morning traffic may reflect a shift towards working from home.",
+        "other": "reflect（反映）、a shift towards（转向）、lasting preference（持久的偏好）。",
+        "meaning": "may reflect 表示一种可能的解释。在家办公的人增加，意味着一部分人可能无需像原来那样通勤。",
+        "rest": "原句没有提到推迟出发或就业人数下降。公共交通偏好是 rather than 引出的另一种解释，并非规划人员此处提出的原因。"
       },
-      "context_id": "refresh:arrivals-during-opening"
+      "context_id": "nested-inset:commuting-explanation"
     },
     {
-      "id": "pb19-orchard-reference",
-      "family": "paragraph-order-cataphora",
-      "context_id": "orchard-machine-costs-shared-need-versus-payment",
-      "introduced": "2026-11-24",
-      "published_on": "2026-11-25",
-      "budget": 45,
-      "reading_budget": 120,
+      "id": "cl19-reference-tutoring-slots",
+      "family": "synonym-reference",
+      "introduced": "2026-11-19",
+      "published_on": "2026-11-19",
+      "origin_session": "2026-11-19-2019-cloze",
       "format": "english1_reading",
-      "passage": "Whatever their differences over how to divide the cost, orchard owners Rosa Méndez and Daniel Hart agreed that the village needed a way to share equipment. Méndez wanted each farm to make a fixed payment for access. Hart proposed charging by the hour, arguing that a small grower could otherwise pay as much as a neighbour with three times as much land.\n\nThe village adopted Hart's plan after a vote. That choice settled how the cost would be shared, but it left a question open. Who would get a machine when several orchards needed it on the same day? The answer required a booking rule of its own.",
-      "q": "The word “their” in the opening sentence refers to",
-      "o": [
-        "the growers waiting to borrow the machines.",
-        "the two growers who differed over payment.",
-        "the villagers who voted on the payment plan.",
-        "the neighbours with much larger orchards."
-      ],
-      "a": 1,
-      "target": "句首 their 的同句前指",
-      "skill": "句首 their 的同句前指",
-      "origin_session": "2026-11-24-2019-partb",
-      "answer_support": "Whatever their differences over how to divide the cost, orchard owners Rosa Méndez and Daniel Hart",
-      "exp": {
-        "trans": "两位果园主都认为村里需要共享设备，对分摊费用各有看法。村里投票采纳按时计费的提案，预约优先顺序仍待解决。",
-        "structure": "先读主句 orchard owners Rosa Méndez and Daniel Hart agreed ...，确认这句话在说哪两个人。再回到句首 Whatever their differences ...，their 指后面出现的这两位果园主。第二段的 That choice 回指村里采纳 Hart 的按时计费方案。",
-        "other": "orchard 果园，fixed payment 固定缴费，by the hour 按小时，leave a question open 使问题悬而未决。",
-        "meaning": "their differences 是这两位果园主在如何分摊费用上的分歧。接下来分别介绍了 Méndez 的固定缴费建议和 Hart 的按时收费建议。",
-        "rest": "借机器的农户是后面预约问题涉及的人，参与投票的村民在第二段才出现。大果园只出现在 Hart 用来说明费用问题的假设例子里。"
-      }
-    },
-    {
-      "id": "e1r-flood-planning",
-      "family": "costs-effort-intensity",
-      "introduced": "2026-11-16",
-      "published_on": "2026-11-17",
       "budget": 50,
-      "reading_budget": 120,
-      "format": "english1_reading",
-      "passage": "After severe flooding, a council promised to spare no effort in protecting local homes. The promise was popular, but deciding what it meant proved harder. A concrete wall would protect the town centre while pushing water towards farms downstream. Restoring wetlands would take longer, although it could reduce the pressure on both areas.\n\nOfficials eventually proposed a mixture of smaller barriers and wetland restoration. Some residents called this a retreat from the original promise. That criticism confuses determination with a willingness to accept any consequence. A serious effort to protect one community must still take account of the people who live beyond its boundary.",
-      "q": "In this passage, \"spare no effort\" is closest in meaning to",
+      "reading_budget": 100,
+      "target": "用同义词承接已出现的时段",
+      "skill": "核对回指对象及其在后续动作中的作用",
+      "passage": "Needing space for study groups, a college considered opening another room. The bookings office discovered that three rooms were already vacant for short periods after regular classes ended. The empty slots were too brief for a full lecture, but long enough for a tutoring session. Advisers began reserving these openings for students who wanted help between classes. As the rooms could still be used for teaching at other times, the college was able to run the study groups without adding classrooms.",
+      "q": "What did the advisers reserve for the students?",
       "o": [
-        "complete the work without consulting others.",
-        "make every effort to achieve the stated goal.",
-        "accept whatever damage the project may cause.",
-        "give the most expensive proposal preference."
+        "Spare places in the regular college classes.",
+        "Short intervals in the existing room schedules.",
+        "New rooms set aside for meetings and lectures.",
+        "Breaks taken by students during their lectures."
       ],
       "a": 1,
-      "target": "spare no effort强调尽力，不自动等于接受任何后果",
-      "skill": "spare no effort强调尽力，不自动等于接受任何后果",
-      "origin_session": "2026-11-17-reading-style",
-      "answer_support": "That criticism confuses determination with a willingness to accept any consequence.",
+      "answer_support": "The empty slots were too brief for a full lecture, but long enough for a tutoring session.",
       "exp": {
-        "trans": "市政承诺全力防洪，随后选择兼顾上下游的组合方案。作者认为顾及其他社区不等于没有尽力。",
-        "structure": "先给出承诺，接着展示不同方案的利弊，再反驳“考虑后果就是退缩”的批评。",
-        "other": "determination：决心；downstream：下游；take account of：考虑。",
-        "meaning": "make every effort对应尽全力的承诺。文中明确区分这种努力和接受任何后果的态度。",
-        "rest": "不咨询别人、偏好最贵方案都不是短语含义；接受项目造成的任何损害，恰好混淆了努力与不惜代价。"
+        "trans": "学院原想增开教室，但管理人员发现现有的三间教室在正常课程结束后会短暂空着。空档不够上一整节课，却够安排一次辅导。导师预订这些时段，学院因此可以不增设教室。",
+        "structure": "short periods、empty slots 和 these openings 三处连起来，指向教室课表上同一批空档。最后一句交代利用空档后的结果。",
+        "other": "vacant（空着的）、slot（时段）、tutoring session（辅导课）、reserve（预订）。",
+        "meaning": "导师预订的是正常课后现有教室可用的时段。",
+        "rest": "常规课堂的座位、增设的教室和听课中的休息时间都不是这几段可预订的空档。between classes 写的是学生何时来接受辅导。"
       },
-      "context_id": "english1-reading:flood-planning"
+      "context_id": "cl19:unused-classroom-time"
     },
     {
-      "id": "r20t1-sceptics-backup",
+      "id": "reading-park-permits-neighborhood-comparison",
       "family": "attribution-stance",
-      "context_id": "warehouse-coloured-label-assurance-versus-loss",
-      "introduced": "2026-11-26",
-      "published_on": "2026-11-26",
+      "context_id": "park-courts-access-permits-two-districts",
+      "introduced": null,
       "format": "english1_reading",
       "budget": 45,
-      "reading_budget": 120,
-      "passage": "Following a series of missing orders, a warehouse introduced coloured labels so staff could spot delayed parcels. Management called the change a first step and promised to review the routing software later in the year.\n\nSome drivers were less impressed. In their view, the brighter labels would allow managers to take credit for a visible change while the software continued to send parcels to the wrong depot. They agreed that the labels were easy to read; they doubted that the new system would get parcels to customers any sooner.",
-      "q": "How do some drivers view the new labels?",
+      "reading_budget": 105,
+      "target": "核对政策及结果所属的地区",
+      "skill": "区分两个地区的政策、适用对象和实施结果",
+      "passage": "In Hartwell, sports clubs used to reserve the same public courts for weeks at a time. The parks service now limits advance bookings by each club, but leaves the price and opening hours as they were. The next booking survey found that more people who were not members of a club had been able to find a court. Brookdale, where the busiest courts are near schools, proposed giving local pupils priority instead. Its council dropped that proposal after staff said they had no reliable way to check which school a player attended.",
+      "q": "What can be inferred about Hartwell's booking change?",
       "o": [
-        "They create an appearance of progress.",
-        "They make it harder to spot delayed parcels.",
-        "They will help identify faulty routing software.",
-        "They are a useful first step towards faster delivery."
+        "It gave school pupils preference when courts were busy.",
+        "It made it easier for players outside clubs to book courts.",
+        "It was abandoned because staff could not verify eligibility.",
+        "It drew more players by making court bookings cheaper."
       ],
-      "a": 0,
-      "answer_support": "allow managers to take credit for a visible change while the software continued to send parcels to the wrong depot",
-      "target": "定位批评者观点，区分认可局部与认可方案",
-      "skill": "定位批评者观点，区分认可局部与认可方案",
-      "origin_session": "2026-11-26-2020-text1",
+      "a": 1,
+      "answer_support": "The parks service now limits advance bookings by each club, but leaves the price and opening hours as they were. The next booking survey found that more people who were not members of a club had been able to find a court.",
       "exp": {
-        "trans": "管理层引入彩签作为第一步。司机承认标签易读，但认为管理层可借显眼改动邀功，软件错送的问题仍在。",
-        "structure": "In their view 将后文归于司机；while 把看得见的改动与仍未处理的原因并列对照。",
-        "other": "take credit for 因某事邀功；depot 配送站；routing software 路由软件。",
-        "meaning": "司机认为它看似有进展，却未解决延误的原因。",
-        "rest": "标签难读与原文相反；能发现延误不等于能定位软件故障；第一步是管理层的说法，司机质疑能否提高配送速度。"
+        "trans": "哈特韦尔的俱乐部以前可以连续数周提前预订同一批公共球场。公园管理部门现在限制各俱乐部的提前预订量，但价格和营业时间不变。随后调查显示，更多非俱乐部成员能订到场。另一地区布鲁克代尔提出优先照顾本地学生，但由于无法可靠核实就读学校，该提议被撤回。",
+        "structure": "前半段说明 Hartwell 已实施的限制及调查结果；Brookdale 开启对另一政策的描述，its council 指布鲁克代尔议会。",
+        "other": "advance bookings 提前预订；give someone priority 优先安排某人；drop a proposal 撤回提案。",
+        "meaning": "Hartwell 的调查显示，非俱乐部成员订场更容易；不能把 Brookdale 的提案或撤回原因归给 Hartwell。",
+        "rest": "学生优先是 Brookdale 的提议；因资格难核实而放弃也发生在 Brookdale；Hartwell 保持价格不变，不能把结果归因于降价。"
+      },
+      "published_on": "2026-12-14"
+    },
+    {
+      "id": "social-message-inference-parenting-b",
+      "family": "social-message-inference",
+      "introduced": "2026-10-03",
+      "target": "社会评价 / 信息影响",
+      "skill": "隐含批评与证据范围",
+      "budget": 50,
+      "q": "At a school, the wall of honour lists only perfect test scores. A pupil who has improved greatly still asks, “Does my progress count if I never appear on that wall?” Which inference is best supported?",
+      "o": [
+        "Teachers have individually criticised the pupil's test results.",
+        "The display may make the pupil undervalue personal progress.",
+        "The wall celebrates progress rather than perfect final marks.",
+        "Perfect scorers have improved more than the pupil has."
+      ],
+      "a": 1,
+      "exp": {
+        "trans": "一所学校的荣誉墙只列满分成绩。一名进步很大的学生仍问：“如果我从未登上那面墙，我的进步还算数吗？”最稳妥的推断是：这种展示可能让他怀疑没有满分的进步是否有价值。",
+        "structure": "第一句：the wall of honour + lists + only perfect test scores。第二句：A pupil + asks + 引语；who has improved greatly修饰pupil。引语里if从句给出没有上榜这一条件。学生的问题体现了对进步价值的怀疑。",
+        "other": "wall of honour 荣誉墙；perfect score 满分；progress 进步；count 有价值/算数。",
+        "meaning": "持续传递带否定意味的价值标准可以构成广义批评，不必出现直接人身侮辱。本题的具体线索支持自我评价可能受到影响，但不支持正式惩罚或跨群体满意度比较。",
+        "rest": "没有教师逐一批评的证据；墙上列的是满分而非进步幅度；满分也不能证明进步更多。学生的疑问直接支持进步价值可能被这种评价展示削弱。"
+      },
+      "source_exam": "2011-english1",
+      "source_question": 38,
+      "context_id": "social-norm-self-doubt"
+    },
+    {
+      "id": "workweek-lab-pilot-caution",
+      "family": "inference-boundary",
+      "context_id": "workweek-lab-pilot-caution",
+      "introduced": "2026-12-01",
+      "published_on": "2026-12-01",
+      "format": "english1_reading",
+      "budget": 55,
+      "reading_budget": 120,
+      "target": "局部结果可以支持谨慎推进，不能替代普遍适用性的证据",
+      "skill": "局部结果可以支持谨慎推进，不能替代普遍适用性的证据",
+      "passage": "Two private laboratories tried a four-day working week for three months. In both, staff reported fewer interruptions and managers saw no fall in the number of samples processed. The trials suggest that a shorter week need not reduce output when teams can rearrange routine tasks.\n\nNeither laboratory, however, handled samples that required round-the-clock monitoring. A hospital laboratory might have to add shifts to maintain the same service. Before recommending a shorter week across the sector, the authors of the report want to test it in workplaces with different staffing needs.",
+      "q": "How do the authors view the results of the trials?",
+      "o": [
+        "As evidence that most laboratories have too many shifts.",
+        "As proof that hospitals can shorten their working week.",
+        "As encouraging findings that need testing in other settings.",
+        "As a sign that staff will resist changes to their schedules."
+      ],
+      "a": 2,
+      "answer_support": "the authors of the report want to test it in workplaces with different staffing needs",
+      "exp": {
+        "trans": "两家实验室试行四天工作制后产出没有下降，但不必全天监测样本。研究者希望在不同用工情形下再验证。",
+        "structure": "第一段肯定试验结果，however 后限定适用范围，末句提出进一步验证。",
+        "other": "round-the-clock 全天候的；shift 班次；staffing 用工安排。",
+        "meaning": "作者认为结果有希望，但不能直接推广到不同类型的实验室。",
+        "rest": "没有断定多数实验室班次过多，也没有证明医院能直接缩短工作周；员工抵制并未出现。"
       }
+    },
+    {
+      "id": "summary-overall-midsection",
+      "family": "summary-location",
+      "introduced": null,
+      "target": "Overall / 总结词定位",
+      "skill": "总结词定位",
+      "q": "A paragraph begins: “Overall, the first phase cut waiting times but raised operating costs.” The article then spends two more paragraphs discussing why costs rose. What does Overall most likely do here?",
+      "o": [
+        "It announces the final conclusion of the entire article.",
+        "It sums up the first phase before further cost analysis.",
+        "It introduces an example unrelated to the first phase.",
+        "It signals doubt about the first phase's reported results."
+      ],
+      "a": 1,
+      "budget": 45,
+      "exp": {
+        "trans": "段落开头说：“总体来看，第一阶段缩短了等待时间，但提高了运营成本。”随后文章又用两段分析成本为何上升。这里 Overall 最可能是在进一步分析之前概括第一阶段的总体结果。",
+        "structure": "引号内主干：the first phase（主语）+ cut / raised（并列谓语）+ waiting times / operating costs（宾语）。Overall修饰整句判断，表示概括性评价；后文仍可继续展开。",
+        "other": "phase 阶段；waiting time 等待时间；operating cost 运营成本；further analysis 进一步分析。",
+        "meaning": "Overall是句子/段落层面的总结副词，表示“总体而言”；它不等于“全文到此结束”。",
+        "rest": "后文还要分析成本，不能判为全文终结；这句话概括第一阶段而非引入无关例子；Overall本身不表示对结果存疑。"
+      },
+      "context_id": "context:summary-overall-midsection"
+    },
+    {
+      "id": "faint-map-line",
+      "family": "faint",
+      "introduced": "2026-09-29",
+      "target": "faint",
+      "skill": "faint / faint praise",
+      "q": "After years in the sunlight, only a faint line remained on the old map.\n这里 faint 最接近哪种意思？",
+      "o": [
+        "神圣的",
+        "突然出现的",
+        "不清晰的",
+        "故意伪造的"
+      ],
+      "a": 2,
+      "exp": {
+        "trans": "经过多年日晒，旧地图上只剩下一条隐约可见的线。",
+        "structure": "After years in the sunlight是时间背景。only a faint line（主语）+ remained（不及物谓语）；on the old map是地点状语。",
+        "other": "sunlight 阳光；remain 留下、仍然存在；line 线条；after years 多年之后。",
+        "meaning": "faint在这里是微弱、不明显的；与faint praise中赞扬力度很弱具有相近的语义核心。",
+        "rest": "神圣的常用holy/sacred；圣人是saint，不是faint。突然出现的可说sudden，重点是发生速度，不是清晰度。伪造的可说forged/fake，描述真伪，原句没有这种信息。"
+      },
+      "context_id": "context:faint-map-line"
+    },
+    {
+      "id": "reading-tenant-language-practical-ban",
+      "family": "amount-to-meaning",
+      "context_id": "rental-hearing-portal-language",
+      "format": "english1_reading",
+      "passage": "A housing board allowed any tenant to request a hearing online. The opening screen offered several languages, but the form itself was available only in English. Applications with unanswered questions were returned without a hearing date. For many tenants who could not read English, the design amounted to a ban on filing online, though the board had not changed who was eligible.",
+      "q": "What is the author saying about the design?",
+      "o": [
+        "It removed some tenants' formal right to apply.",
+        "It blocked some eligible tenants from applying online.",
+        "It let tenants complete the form in several languages.",
+        "It mainly affected tenants who selected English at first."
+      ],
+      "a": 1,
+      "answer_support": "Applications with unanswered questions were returned without a hearing date. For many tenants who could not read English, the design amounted to a ban on filing online, though the board had not changed who was eligible.",
+      "exp": {
+        "trans": "住房委员会允许所有租户在线申请听证。首页提供多种语言，但表格只有英文。漏答的申请会被退回，无法拿到听证日期。对不少不懂英语的租户，这种设计实际上等于阻断了网上申请渠道，尽管正式资格并未改变。",
+        "structure": "先交代规则，再说明表格与退回机制，末句用 though 对照实际障碍和未变的正式资格。",
+        "other": "request a hearing 申请听证；eligible 符合资格的；unanswered 未作答的。",
+        "meaning": "amounted to a ban 指实际效果近似于禁止网上申请；不是正式取消听证资格，也没有说明线下申请是否可行。",
+        "rest": "取消权利把实际门槛写成正式规则；多语言填写把首页和表格混为一谈；最受影响的是看不懂英语的租户，不是首页选择英语的人。"
+      },
+      "introduced": null,
+      "budget": 45,
+      "reading_budget": 105,
+      "target": "理解实际限制与正式规则的区别",
+      "skill": "根据上下文辨别实际效果和书面规定",
+      "published_on": "2026-12-14"
     }
   ],
   "retry": {
-    "example-claim-scope": [
+    "nested": [
       {
-        "id": "example-council-reform-opposition-a",
-        "family": "example-claim-scope",
-        "introduced": "2026-10-11",
-        "published_on": "2026-10-11",
+        "id": "refresh-nested-artists-sketches",
+        "family": "nested",
+        "introduced": null,
+        "published_on": "2026-11-19",
         "budget": 60,
-        "target": "具体反对行动支持哪条主旨",
-        "skill": "例子→论点 / 不能多推态度变化",
-        "q": "A city report says proposals to digitize building permits have repeatedly stalled because established interests resist change. It cites a builders' association that organized petitions and delayed the new system for six months. What does the example mainly illustrate?",
+        "target": "插入小句与 whatever 结构中的对象",
+        "skill": "找出主句实际涉及的事物",
+        "q": "The publisher, which has lost several of the original illustrations, will reproduce whatever sketches the artist's family has kept.\n\nWhich sketches will the publisher reproduce?",
         "o": [
-          "Organized groups can impede administrative reforms.",
-          "The association persuaded every resident to change political allegiance.",
-          "Most builders oppose the current political system in all circumstances.",
-          "Digital permits always cost more than paper applications."
-        ],
-        "a": 0,
-        "exp": {
-          "trans": "城市报告说，建筑许可数字化改革屡次被既有利益团体阻挠，并举建筑协会组织请愿、使新系统推迟六个月的例子。例子说明利益团体可能阻碍行政改革。",
-          "structure": "主句proposals ... have stalled because...提出上层论点；It cites an association ...是作为证据的例子；organized petitions / delayed是例子中的行为与结果。",
-          "other": "digitize 数字化；permit 许可证；established interests 既有利益集团；administrative reform 行政改革。",
-          "meaning": "例证题先找例子附近作者要证明的论点：改革遭遇阻力。组织请愿不等于改变公众政治立场；反对一项改革也不等于反对整个政治制度。",
-          "rest": "政治归属改变需要前后态度证据；所有情况下反对现行政治制度扩大对象与频率；数字许可成本并未涉及。"
-        },
-        "context_id": "context:example-council-reform-opposition-a"
-      },
-      {
-        "id": "example-farmers-support-trial-b",
-        "family": "example-claim-scope",
-        "introduced": "2026-10-11",
-        "published_on": "2026-10-11",
-        "budget": 60,
-        "target": "例子与论点的对应范围",
-        "skill": "不能靠团体行动推固定结论",
-        "q": "An article argues that locally organized groups can sometimes help an unpopular policy get started. It describes a farmers' cooperative that trained volunteers and persuaded members to test a water-saving system, helping the trial begin on schedule. What is the role of this example?",
-        "o": [
-          "It measures a shift in members' views on conservation.",
-          "It shows why government funds were needed for the trial.",
-          "It explains how the new system reduced water consumption.",
-          "It illustrates how local groups can help launch a policy."
-        ],
-        "a": 3,
-        "exp": {
-          "trans": "文章认为地方组织有时能帮助不受欢迎的政策启动，随后举农民合作社培训志愿者、推动成员试用节水系统，使试验按时开展的例子。这个例子是在支持‘团体也能帮助政策落实’。",
-          "structure": "An article argues + that从句是主张；It describes...引出实例；helping the trial begin是实例中的实际结果。",
-          "other": "cooperative 合作社；facilitate 促进；implementation 落实；trial 试行。",
-          "meaning": "例子支持的结论可以是促进改革，也可以是阻碍改革，取决于前后文。不要机械地把‘团体动员’与‘妨碍改革’绑定。",
-          "rest": "没有成员前后态度的测量，不能证明观点转变；材料没有交代政府资金；也没有比较节水系统的技术效果。合作社组织志愿者和动员试用，支持的是政策启动机制。"
-        },
-        "context_id": "context:example-farmers-support-trial-b"
-      },
-      {
-        "id": "example-museum-hours-transport-c",
-        "family": "example-claim-scope",
-        "introduced": "2026-10-11",
-        "published_on": "2026-10-15",
-        "budget": 60,
-        "target": "例子在论证中的作用",
-        "skill": "识别反例对充分条件的限制而非扩大成全面否定",
-        "q": "A consultant argues that longer opening hours are enough to widen access to museums. A writer responds with a neighbourhood museum that stayed open until 10 p.m., yet attracted few additional night-shift workers. Interviews revealed that the last bus serving their workplaces left at 8 p.m. Why does the writer include this case?",
-        "o": [
-          "To show that transport constraints can limit what extended hours achieve.",
-          "To identify reduced bus services as a consequence of the later museum hours.",
-          "To compare tourists' reasons for visiting with those of local residents.",
-          "To present later opening as a substitute for improving transport links."
-        ],
-        "a": 0,
-        "exp": {
-          "trans": "顾问认为，只要延长开放时间，就足以让更多人有机会参观博物馆。作者回应说，一家社区博物馆开放到晚上十点，却几乎没有多吸引夜班工人。访谈发现，途经他们工作地点的末班公交在晚上八点就开走了。作者为何举这个例子？为了说明交通限制会影响延长开放时间的实际效果。",
-          "structure": "A consultant + argues + that从句提出待检验的充分条件；A writer + responds with + a museum引出反例。that stayed open...为修饰museum的定语从句；yet转向预期未实现的结果；Interviews + revealed + that从句提供限制条件。",
-          "other": "widen access 扩大参与机会；neighbourhood 社区；night-shift worker 夜班工人；extended hours 延长的开放时间；transport link 交通连接。",
-          "meaning": "例子针对的是延长开放时间是否单独就足够。公交仍是障碍，说明措施的效果受另一条件限制；没有证明延时开放普遍无效，也没有比较不同群体的喜好。",
-          "rest": "末班车时间是已有约束，文中没有说公交服务因博物馆延时而削减；游客与本地居民的参观动机没有被比较；例子指出仅延时仍不足，不能反说延时可以替代交通改善。"
-        },
-        "context_id": "context:example-museum-hours-transport-c"
-      },
-      {
-        "id": "example-factory-reporting-measure-d",
-        "family": "example-claim-scope",
-        "introduced": "2026-10-11",
-        "published_on": "2026-10-15",
-        "budget": 60,
-        "target": "观测数字与论证作用",
-        "skill": "把实例放回可见记录与实际行为的区分",
-        "q": "An essay distinguishes a visible change in records from a change in underlying behaviour. It describes a factory where reported near-misses increased after a safety bonus was introduced. An anonymous survey found no change in how often hazards occurred; workers said they had previously kept quiet about them. What does the case illustrate?",
-        "o": [
-          "The bonus increased hazards along with reports of near-misses.",
-          "Official incident totals are more reliable than the survey.",
-          "Anonymity motivated workers more than the safety bonus did.",
-          "Reporting changes can raise counts without raising hazards."
-        ],
-        "a": 3,
-        "exp": {
-          "trans": "文章区分记录上的可见变化与实际行为的变化。文中举例，一家工厂引入安全奖励后，上报的险情增多。匿名调查发现，危险出现的频率并没有变化；工人说自己以前对这些情况保持沉默。这个例子说明，记录数量上升可能源自上报方式改变，而不意味着危险同步增加。",
-          "structure": "An essay + distinguishes + A from B提出上层区分；It + describes + a factory引出例子，where从句补充上报数量变化。was introduced是被动谓语。An anonymous survey + found + no change；how often hazards occurred补充频率。had previously kept quiet指出早期漏报背景。",
-          "other": "near-miss 险些发生的事故、险情；underlying 实际的、深层的；anonymous 匿名的；hazard 危险因素；incident total 事件总数。",
-          "meaning": "实例在支持记录变化不等于实际事件变化这一论点。新增上报与此前沉默形成对照，不能把记录增多直接推成工作更危险；也不应把例证题改答成未讨论的奖励与匿名措施孰强。",
-          "rest": "调查显示危险发生频率未变，不能断言奖励增加危险；材料没有给两种数据排可靠性名次；匿名是调查方式，不能据此比较匿名与奖金的激励强度。"
-        },
-        "context_id": "context:example-factory-reporting-measure-d"
-      },
-      {
-        "id": "example-factory-reporting-measure-e",
-        "family": "example-claim-scope",
-        "introduced": "2026-10-18",
-        "published_on": "2026-10-18",
-        "budget": 50,
-        "target": "recorded events / actual hazard rate",
-        "skill": "区分记录数量变化与真实风险变化",
-        "q": "After a factory introduced anonymous reporting, recorded safety events rose. Independent inspections found no increase in hazards. Which conclusion is best supported?",
-        "o": [
-          "The factory became more dangerous after anonymous reporting was introduced.",
-          "The rise in reports proves workers deliberately exaggerated safety incidents.",
-          "The higher event count may reflect reporting changes rather than more hazards.",
-          "Independent inspections confirmed that hazards increased throughout the factory."
+          "Those that the publisher kept from the first edition.",
+          "Those that another artist has redrawn for the publisher.",
+          "Those that have remained in the artist's family.",
+          "Those that were lost after the first edition appeared."
         ],
         "a": 2,
         "exp": {
-          "trans": "工厂引入匿名报告后，记录到的安全事件增加了，但独立检查没有发现危险因素增加。最有根据的结论是：记录数量的上升可能来自报告方式的变化，而非真实危险增加。",
-          "structure": "After引导时间背景；recorded safety events rose描述记录数；Independent inspections found no increase in hazards提供独立证据，限制了对真实风险的推断。",
-          "other": "anonymous reporting 匿名报告；recorded event 记录到的事件；independent inspection 独立检查；hazard 危险因素。",
-          "meaning": "报告数量是观测到的数据，可能受报告机制影响；不能直接把记录数增加等同于真实危险增加。",
-          "rest": "直接断言工厂更危险，与独立检查结果不符；把报告增加归因于故意夸大，原文没有动机证据；把检查结果说反了。"
+          "trans": "出版商丢失了几幅原插图，将把艺术家家里保留下来的草图复制出来。",
+          "structure": "先接起 The publisher → will reproduce whatever sketches the artist's family has kept。两个逗号间说明出版商的情况。whatever... 是 reproduce 的宾语，has kept 的主语是 the artist's family。",
+          "other": "illustration（插图）、reproduce（复制）、sketch（草图）、keep（保留）。",
+          "meaning": "所选范围是艺术家家里仍保存的任何草图。起作用的限定是家人保存过它们。",
+          "rest": "出版商缺失原插图属于背景。原句没有安排他人重画，也没有说它会复制丢失的插图或出版商自己收藏的画稿。"
         },
-        "context_id": "context:example-factory-reporting-measure-e"
+        "context_id": "refresh:family-retained-sketches"
       },
       {
-        "id": "example-factory-reporting-measure-f",
-        "family": "example-claim-scope",
-        "introduced": "2026-10-18",
-        "published_on": "2026-10-18",
-        "budget": 50,
-        "target": "recorded incidents / underlying fault rate",
-        "skill": "区分报告数量变化与真实问题变化",
-        "q": "A clinic switched to an online incident form, after which recorded reports rose. External audits found no increase in underlying faults. Which conclusion is best supported?",
+        "id": "refresh-nested-festival-programme",
+        "family": "nested",
+        "introduced": null,
+        "published_on": "2026-11-19",
+        "budget": 60,
+        "target": "插入的让步小句与限定范围",
+        "skill": "识别承诺覆盖的条件及主句结果",
+        "q": "The festival, although it has lost its main sponsor, will fund whatever performances can take place outdoors using existing equipment.\n\nWhich performances will the festival fund?",
         "o": [
-          "The underlying fault rate rose because the clinic changed its form.",
-          "More recorded incidents may reflect easier reporting, not more faults.",
-          "External audits proved the old reporting system had been accurate.",
-          "The clinic changed the form after a separate review found fewer faults."
+          "Outdoor shows that can use the equipment already available.",
+          "Indoor shows that can go ahead without the main sponsor.",
+          "Outdoor shows for which it can afford to buy new equipment.",
+          "Shows using equipment that the former sponsor promised to buy."
+        ],
+        "a": 0,
+        "exp": {
+          "trans": "尽管失去了主要赞助商，节庆仍会资助那些能用现有设备在室外演出的节目。",
+          "structure": "先跳过 although 小句接起 The festival → will fund whatever performances...。整个 whatever 结构是受资助的对象。结构内部 performances 是 can take place 的主语。",
+          "other": "festival（节庆）、sponsor（赞助商）、fund（资助）、existing（现有的）。",
+          "meaning": "受资助的演出要同时满足室外举行和用现有设备。although 交代让步背景，资助范围要到主句里找。",
+          "rest": "室内节目缺少一个条件，另买设备缺少另一个条件。赞助商承诺购置什么设备没有交代。"
+        },
+        "context_id": "refresh:outdoor-performances-equipment"
+      },
+      {
+        "id": "nested-inset-riverbank-survey",
+        "family": "nested",
+        "introduced": "2026-11-19",
+        "published_on": "2026-11-19",
+        "budget": 60,
+        "target": "逗号间的补充说明与主句事实",
+        "skill": "补充性关系从句与句意理解",
+        "q": "The survey of the riverbank, which local officials had hoped would identify a site for new homes, showed only how far floodwater had reached in previous winters.\n\nWhich finding did the survey provide?",
+        "o": [
+          "The safest place to build new homes by the river.",
+          "The areas affected by flooding in previous winters.",
+          "The risk of flooding along the river in the coming winter.",
+          "The causes of repeated flooding along the river."
         ],
         "a": 1,
         "exp": {
-          "trans": "诊所改用在线事件表单后，记录的报告增加了，但外部审计没有发现实际故障增加。记录数量的上升可能来自报告更容易，而不是故障变多。",
-          "structure": "A clinic switched...描述制度变化；after which引出其后的记录变化；External audits found...提供独立证据，限制对真实故障率的推断。",
-          "other": "incident form 事件报告表；recorded report 记录的报告；external audit 外部审计；underlying fault 实际故障。",
-          "meaning": "观测到的报告数会受到报告渠道影响。记录数增加不能单独证明实际问题变多。",
-          "rest": "表单变化本身不能证明故障率上升；审计没有证明旧系统完全准确；文中没有说改表单之前另一次审查发现故障减少。"
+          "trans": "当地官员原希望这项河岸调查能找出一处建造新住宅的地点，但调查只显示了往年冬季洪水曾漫到哪里。",
+          "structure": "主句沿着 The survey of the riverbank → showed only how far floodwater had reached in previous winters 往下读。which 指代 the survey，可把补充说明还原为 Local officials had hoped the survey would identify a site for new homes.",
+          "other": "riverbank（河岸）、identify a site（确定地点）、floodwater（洪水）。",
+          "meaning": "题干问调查实际查明了什么。showed 后面说的是洪水以往漫到的范围。had hoped 交代官员原先的期待。",
+          "rest": "住宅选址是预期目标。原句的调查结果关乎过去的洪水范围，没有预测下个冬季的洪水，也没有解释洪水成因。"
         },
-        "context_id": "context:example-factory-reporting-measure-f"
+        "context_id": "nested-inset:flood-survey"
+      },
+      {
+        "id": "nested-inset-museum-damp",
+        "family": "nested",
+        "introduced": "2026-11-19",
+        "published_on": "2026-11-19",
+        "budget": 60,
+        "target": "逗号间的让步小句与主句评价",
+        "skill": "让步小句与句意理解",
+        "q": "The extra funding, although it would enable the museum to reopen two galleries, would do little to stop damp from damaging the collection.\n\nWhat does the sentence suggest about the extra funding?",
+        "o": [
+          "Visitors could see more, but the collection would remain at risk.",
+          "Fewer visitors could enter, but the collection would be safer.",
+          "The galleries would stay closed until the building could be repaired.",
+          "The collection could be protected once the galleries had reopened."
+        ],
+        "a": 0,
+        "exp": {
+          "trans": "尽管额外经费能让博物馆重新开放两个展厅，但对于防止潮气损坏藏品，这笔钱起不了多大作用。",
+          "structure": "主句是 The extra funding → would do little to stop damp from damaging the collection。两个逗号之间 although 引导让步小句，it 指这笔额外经费。移到句首可读成 Although the funding would enable the museum to reopen two galleries, it would do little to protect the collection from damp.",
+          "other": "enable sb. to do（使某人能够做某事）、damp（潮气）、collection（藏品）、do little to（对……作用甚微）。",
+          "meaning": "展厅重新开放有助于观众参观。主句说这笔钱对防潮作用有限，藏品仍可能受损。",
+          "rest": "藏品更安全而参观受限把两层意思颠倒了。原句也没说必须修缮后才开门，或开门后就能保护藏品。"
+        },
+        "context_id": "nested-inset:gallery-access-versus-preservation"
+      },
+      {
+        "id": "nested-inset-newspaper-index",
+        "family": "nested",
+        "introduced": "2026-11-19",
+        "published_on": "2026-11-19",
+        "budget": 60,
+        "target": "逗号间的条件小句与主句推断",
+        "skill": "条件小句与句意理解",
+        "q": "An index of local newspapers, if it is compiled only from copies that happened to survive, can make a town's early press appear less varied than it actually was.\n\nWhat bias can such an index introduce?",
+        "o": [
+          "It may make early local newspapers seem more widely read.",
+          "It may give undue prominence to newspapers that ran only briefly.",
+          "It may exaggerate how long individual newspapers lasted.",
+          "It may understate the variety of newspapers once published."
+        ],
+        "a": 3,
+        "exp": {
+          "trans": "一份地方报纸索引，如果只根据碰巧留存下来的报纸编制，可能会让一个城镇早期的报刊显得没有实际那么多样。",
+          "structure": "主句为 An index of local newspapers → can make a town's early press appear less varied than it actually was。逗号中间的 if 小句说明这种偏差发生的条件，it 指索引。小句里的 that happened to survive 修饰 copies，可拆成 Some copies happened to survive.",
+          "other": "index（索引）、compile（编制）、press（报刊）、understate（把程度说低、低估）。",
+          "meaning": "只看留存的报纸，容易遗漏没能保存下来的刊物，所以索引呈现的报刊多样性可能低于当年的情况。",
+          "rest": "原句指出的是刊物种类的偏差。它没有说明读者数量，也没有说明短命刊物会被突出或单份刊物的存续时间会被夸大。"
+        },
+        "context_id": "nested-inset:surviving-newspaper-copies"
+      },
+      {
+        "id": "r19t1-inset-garden-benches",
+        "family": "nested",
+        "introduced": null,
+        "published_on": "2026-11-20",
+        "origin_session": "2026-11-20-2019-text1",
+        "format": "english1_reading",
+        "budget": 60,
+        "reading_budget": 105,
+        "target": "who 插入定语从句与主句动作",
+        "skill": "跳过补充信息找到主句再还原句意",
+        "passage": "On estates with shared gardens, councils often replace worn benches before the start of summer. Last year one council asked gardeners what else the work might achieve. The gardeners, who already knew which seats received shade, asked that pairs of benches be turned to face each other. Several people said they wanted to sit together without turning at uncomfortable angles to talk. The council had already considered planting more trees, but that remained a separate proposal even after the gardeners gave their advice.",
+        "q": "What change did the gardeners request?",
+        "o": [
+          "Replacing every bench before the start of summer.",
+          "Moving benches away from sunny areas in the garden.",
+          "Turning seats towards one another to help people talk.",
+          "Planting more trees near the seats that visitors use most."
+        ],
+        "a": 2,
+        "answer_support": "asked that pairs of benches be turned to face each other",
+        "exp": {
+          "trans": "议会常在夏前换掉公共花园的旧长椅。园艺居民知道哪些位子有树荫，提出让长椅两两相对，好坐着聊天而不用费劲扭身。多种树则是另一项提案。",
+          "structure": "先将逗号两侧接起来读 The gardeners asked that pairs of benches be turned。who 从句补充他们知道哪些位置有荫，which seats received shade 是 knew 的内容。",
+          "other": "estate（住宅区）、worn（磨损的）、face each other（相对）、at an angle（成角度）。",
+          "meaning": "居民的请求由 asked 引出，重点是椅子朝向和方便交谈。",
+          "rest": "换旧椅是议会的常规做法。知道荫凉位置并没有变成要求搬走长椅。种树仍属另一提案。"
+        },
+        "context_id": "r19t1:bench-orientation-versus-shade"
+      },
+      {
+        "id": "r19t1-inset-harbour-staff",
+        "family": "nested",
+        "introduced": null,
+        "published_on": "2026-11-20",
+        "origin_session": "2026-11-20-2019-text1",
+        "format": "english1_reading",
+        "budget": 60,
+        "reading_budget": 105,
+        "target": "插入从句里的旧预期与主句发现",
+        "skill": "定位说话者当前真正报告的变化",
+        "passage": "A regional ferry company is testing a way to sell tickets at several shops instead of only at the harbour. The staff at the harbour, who had expected the shops to add to their work, report that the trial has reduced the number of telephone enquiries. Passengers who buy at the shops already have the timetable on their receipts, so harbour staff spend less time repeating it. The company still processes refunds at the harbour and has yet to decide whether to run the scheme through winter.",
+        "q": "What have harbour staff found during the trial?",
+        "o": [
+          "They receive fewer calls about ferry services.",
+          "They have more ticket enquiries to deal with.",
+          "The shops now deal with all requests for refunds.",
+          "Passengers want the harbour to change its timetable."
+        ],
+        "a": 0,
+        "answer_support": "report that the trial has reduced the number of telephone enquiries",
+        "exp": {
+          "trans": "渡轮公司试让几家店分售船票。港口员工原以为会增加工作，试行后却报告问询电话减少。商店小票上已有时刻表，员工不用一再重复。退款仍在港口办，冬季是否延续还未决定。",
+          "structure": "主句接成 The staff at the harbour report that ...。who 从句中的 had expected 说明以前的预期，report 后才是现在验证的结果。",
+          "other": "trial（试行）、enquiry（问询）、receipt（收据）、refund（退款）。",
+          "meaning": "他们现在发现电话咨询减少，原因是小票直接给了时刻表信息。",
+          "rest": "工作变多只是之前的预期。退款职能没有改，乘客要求改时刻表也未出现。"
+        },
+        "context_id": "r19t1:harbour-staff-expectation-and-observation"
       }
     ],
-    "past-participle-modifier": [],
+    "synonym-reference": [
+      {
+        "id": "cl19-reference-wage-chart",
+        "family": "synonym-reference",
+        "introduced": "2026-11-19",
+        "published_on": "2026-11-19",
+        "origin_session": "2026-11-19-2019-cloze",
+        "format": "english1_reading",
+        "budget": 50,
+        "reading_budget": 100,
+        "target": "these breaks 及图表中的缺口",
+        "skill": "用相邻句寻找同义回指",
+        "passage": "The figures in a local wage survey were collected each summer from 1970 until 1990. Four years are missing because the survey forms were lost before the results could be recorded. Early charts drew a single line across the missing years, creating the impression of steady changes for which no evidence existed. When the figures were republished, the editors left gaps in the line at the relevant dates. These breaks warn readers against treating the line as a continuous record.",
+        "q": "What do \"these breaks\" refer to?",
+        "o": [
+          "Changes in the wages reported by employers.",
+          "Intervals between the dates of publication.",
+          "Periods when employment fell in the area.",
+          "Spaces in the chart where data are missing."
+        ],
+        "a": 3,
+        "answer_support": "the editors left gaps in the line at the relevant dates",
+        "exp": {
+          "trans": "当地工资调查有四年的表格丢失。早先的图表跨过这些年份直接连线，营造了变化连续的印象。重发数据时，编辑在对应位置把线断开，提醒读者这些年份缺少记录。",
+          "structure": "数据遗失导致年份缺失。编辑用断开的线表示缺失，下一句用 These breaks 重提图上这些缺口，并说明它们的作用。",
+          "other": "wage（工资）、figure（数字）、republish（重新发布）、continuous（连续的）。",
+          "meaning": "breaks 在这里指连续线条的断开处。these 指向前一句已经明确出现的 gaps。",
+          "rest": "工资变化、两次出版的间隔和就业下滑都是不同事件。图表断线标明没有记录，这些空白本身不足以推出任何工资或就业变化。"
+        },
+        "context_id": "cl19:missing-years-in-wage-data"
+      }
+    ],
+    "social-message-inference": [
+      {
+        "id": "social-message-criticism-membership-c",
+        "family": "social-message-inference",
+        "introduced": "2026-10-04",
+        "source_exam": "2011-english1",
+        "source_question": 38,
+        "budget": 50,
+        "target": "反复信息 / 评价与比较",
+        "skill": "隐含批评与推断范围",
+        "q": "The town newsletter repeatedly portrays residents who do not volunteer as “taking from the town without giving back.” Non-volunteers hear this judgment week after week. Which conclusion is best supported?",
+        "o": [
+          "Every resident wants the newsletter to close.",
+          "Non-volunteers face disapproving social judgments.",
+          "The newsletter never mentions non-volunteers.",
+          "Non-volunteers are generally less happy than volunteers."
+        ],
+        "a": 1,
+        "exp": {
+          "trans": "镇上的简报反复把不做志愿服务的居民描述成“只索取而不回馈”。他们周复一周听到这种评价。可以确认：他们持续接收到带否定意味的社会评价。",
+          "structure": "The town newsletter + portrays + residents + as引语。who do not volunteer修饰residents；第二句Non-volunteers + hear + this judgment，this judgment回指前文负面描述，week after week强调反复。",
+          "other": "newsletter 简报；volunteer 做志愿服务；give back 回馈；disapproving 不赞同的；judgment 评价。",
+          "meaning": "带否定意味的评价即使没有直接辱骂，也可以构成criticism。题文直接支持这种评价持续存在，不提供两个群体幸福水平的比较。",
+          "rest": "Every resident扩大到全部居民并猜测态度；never mentions与反复描述无志愿服务者矛盾；generally less happy把受评价的处境扩大成群体幸福比较，没有比较数据或明确陈述。"
+        },
+        "context_id": "context:social-message-criticism-membership-c"
+      },
+      {
+        "id": "social-message-repair-framing",
+        "family": "social-message-inference",
+        "introduced": "2026-10-03",
+        "published_on": "2026-10-05",
+        "budget": 50,
+        "target": "社会信息 / 推断边界",
+        "skill": "隐含批评与证据范围",
+        "q": "A shop’s guide calls replacing a worn battery “settling for yesterday’s technology.” It says nothing about whether a repaired phone would meet its owner’s needs. Which inference is best supported?",
+        "o": [
+          "The guide judges repairs from owners' reported dissatisfaction.",
+          "The guide compares replacements by how long they last.",
+          "The guide criticizes repair without showing it fails users.",
+          "The guide identifies a technical barrier to battery replacement."
+        ],
+        "a": 2,
+        "exp": {
+          "trans": "一家商店的指南把更换磨损的电池称为“将就使用过时技术”。它没有讨论修好的手机能否满足机主的需要。最有依据的推断是：它对维修附加了负面评价，却没有证明维修无法满足需要。",
+          "structure": "主句A shop’s guide + calls + replacing a worn battery + 引语，call把维修描述成某种选择。It指guide；whether从句是about的补足内容，a repaired phone是该从句主语，would meet是谓语。",
+          "other": "worn 磨损的；settle for 将就接受；battery 电池；meet someone’s needs 满足某人的需要。",
+          "meaning": "区分价值标签与功能证据。“过时”是指南附加的评价标签，不能直接升级为对实际需要是否得到满足的证据，也不必出现人身侮辱才有否定性信息。",
+          "rest": "reported dissatisfaction补出未报告的用户调查；how long they last偷换成使用寿命比较；technical obstacle把负面描述变成无法换电池的技术原因，三者都没有文本依据。"
+        },
+        "context_id": "context:social-message-repair-framing"
+      }
+    ],
     "inference-boundary": [
       {
         "id": "e1r-evening-buses",
@@ -424,37 +521,116 @@
           "rest": "现有时刻表未被取代；雇主实际支持方案；雇主提出请求也不等于市政已经批准资金。"
         },
         "context_id": "english1-reading:evening-buses"
-      },
-      {
-        "id": "workweek-lab-pilot-caution",
-        "family": "inference-boundary",
-        "context_id": "workweek-lab-pilot-caution",
-        "introduced": "2026-12-01",
-        "published_on": "2026-12-01",
-        "format": "english1_reading",
-        "budget": 55,
-        "reading_budget": 120,
-        "target": "局部结果可以支持谨慎推进，不能替代普遍适用性的证据",
-        "skill": "局部结果可以支持谨慎推进，不能替代普遍适用性的证据",
-        "passage": "Two private laboratories tried a four-day working week for three months. In both, staff reported fewer interruptions and managers saw no fall in the number of samples processed. The trials suggest that a shorter week need not reduce output when teams can rearrange routine tasks.\n\nNeither laboratory, however, handled samples that required round-the-clock monitoring. A hospital laboratory might have to add shifts to maintain the same service. Before recommending a shorter week across the sector, the authors of the report want to test it in workplaces with different staffing needs.",
-        "q": "How do the authors view the results of the trials?",
-        "o": [
-          "As evidence that most laboratories have too many shifts.",
-          "As proof that hospitals can shorten their working week.",
-          "As encouraging findings that need testing in other settings.",
-          "As a sign that staff will resist changes to their schedules."
-        ],
-        "a": 2,
-        "answer_support": "the authors of the report want to test it in workplaces with different staffing needs",
-        "exp": {
-          "trans": "两家实验室试行四天工作制后产出没有下降，但不必全天监测样本。研究者希望在不同用工情形下再验证。",
-          "structure": "第一段肯定试验结果，however 后限定适用范围，末句提出进一步验证。",
-          "other": "round-the-clock 全天候的；shift 班次；staffing 用工安排。",
-          "meaning": "作者认为结果有希望，但不能直接推广到不同类型的实验室。",
-          "rest": "没有断定多数实验室班次过多，也没有证明医院能直接缩短工作周；员工抵制并未出现。"
-        }
       }
     ],
+    "summary-location": [
+      {
+        "id": "summary-trials-next-question",
+        "family": "summary-location",
+        "introduced": null,
+        "published_on": "2026-10-05",
+        "budget": 45,
+        "target": "局部总结 / 段尾钩子",
+        "skill": "总结词定位",
+        "q": "A paragraph says: “Taken together, the short trials show that the sensor detects small leaks. That finding raises a further question: can it operate for weeks without a battery change?” Which next paragraph would best develop the hook?",
+        "o": [
+          "A report of a month-long run and its power use.",
+          "A repetition of the first trial’s one-hour detection rate.",
+          "A history of the material used in the first sensor.",
+          "A claim that accurate detection already proves long battery life."
+        ],
+        "a": 0,
+        "exp": {
+          "trans": "一段写道：“短期试验合起来表明传感器能检测到小泄漏。这个发现引出进一步的问题：不换电池，它能否运行数周？”最能展开段尾钩子的是长达一个月的运行和耗电报告。",
+          "structure": "Taken together概括short trials；the sensor + detects + small leaks是that宾语从句。That finding回指检测结果。can it operate...?的问题将检测能力推进到长期供电能力。",
+          "other": "trial 试验；leak 泄漏；operate 运转；power use 耗电量。",
+          "meaning": "局部总结不是全文封口。选下一段要回应新的运行时长问题，而非机械重复已总结的检测准确性。",
+          "rest": "one-hour detection rate只重复旧测试，未回答数周运行；material history转去材料背景，未接耗电问题；accurate detection proves long battery life把检测能力当成续航证据，两项指标不能自动互证。"
+        },
+        "context_id": "context:summary-trials-next-question"
+      },
+      {
+        "id": "summary-current-and-follow-up",
+        "family": "summary-location",
+        "introduced": null,
+        "published_on": "2026-10-05",
+        "budget": 45,
+        "target": "总结范围 / 后续核验",
+        "skill": "总结词定位",
+        "q": "After presenting a commuter survey, a paragraph says: “To sum up, the new schedule suits many commuters. The council will review it after winter, when school travel patterns change.” What do these lines support?",
+        "o": [
+          "The winter review has already overturned the survey findings.",
+          "The council has changed the discussion to the cost of new buses.",
+          "The paragraph summarises current findings and identifies a later check.",
+          "The survey has measured how school journeys changed during the coming winter."
+        ],
+        "a": 2,
+        "exp": {
+          "trans": "在呈现通勤调查后，一段写道：“总的说来，新时刻表适合许多通勤者。委员会将在冬季之后重新评估它，届时学生出行规律会变化。”这些句子总结当前发现，并提出之后的核验。",
+          "structure": "To sum up引入对已给调查的概括。The new schedule + suits + many commuters。The council + will review + it表达将来的评估；when从句补充冬后出行规律变化。",
+          "other": "commuter 通勤者；schedule 时刻表；review 重新评估；travel pattern 出行规律。",
+          "meaning": "总结当前部分与计划未来检查可以同段共存；未来检查还未发生。单靠总结词或后续计划，不能保证这一段必为全文末段或必有下一段。",
+          "rest": "already overturned把未来复核改成已完成的推翻；cost of new buses凭空替换主题；has measured ... coming winter把尚未来到的时期说成已取得观测结果。"
+        },
+        "context_id": "context:summary-current-and-follow-up"
+      }
+    ],
+    "faint": [
+      {
+        "id": "legacy-faint-praise",
+        "source": "today",
+        "skill": "faint / faint praise",
+        "target": "faint / faint praise",
+        "q": "After a two-hour presentation, Maya said, “Well, at least the slides were readable.” Her remark is best described as:",
+        "o": [
+          "faint praise",
+          "earnest approval",
+          "open hostility",
+          "sufficient evidence"
+        ],
+        "a": 0,
+        "diag": {
+          "1": "earnest approval 是真诚而明确的赞许；“at least...”只给了很弱的一点肯定。",
+          "2": "这句话并非直接敌意攻击，而是非常有限、勉强的表扬。",
+          "3": "evidence 是“证据”，不是评价语气。"
+        },
+        "exp": {
+          "trans": "听完一场两小时的演讲后，Maya 说：“嗯，至少幻灯片还看得清。”这句话最适合形容为“勉强的赞扬”。",
+          "structure": "Maya（主语）+ said（谓语）+ 引语（内容）。问句 Her remark is best described as... 中 is described是被动谓语，不是is加形容词表语。引语主干为the slides were readable；at least限制了肯定的力度。",
+          "other": "presentation 演讲/展示；readable 易读的；remark 评论；at least 至少。",
+          "meaning": "faint praise = 勉强的、力度很弱的赞扬。这里 faint 的核心是“微弱的、不强的”。",
+          "rest": "earnest approval = 真诚、明确的赞成，语气过强；open hostility = 公开敌意，不符合；sufficient evidence = 充分证据，词义类别都不对。只有 faint praise（力度很弱的赞扬）符合 at least 的保留语气。"
+        },
+        "family": "faint",
+        "introduced": "2026-09-29",
+        "budget": 35,
+        "context_id": "at-least-faint-praise"
+      },
+      {
+        "id": "faint-praise-restoration",
+        "family": "faint",
+        "introduced": "2026-09-29",
+        "target": "faint praise",
+        "skill": "faint / faint praise",
+        "q": "Calling the volunteers' six-month restoration project “not entirely useless” struck the team as faint praise.\n哪句改写最准确？",
+        "o": [
+          "The team heard an enthusiastic celebration of the project.",
+          "The comment offered only a very weak form of approval.",
+          "The comment proved that the project had failed completely.",
+          "The team was told that the project had won an award."
+        ],
+        "a": 1,
+        "exp": {
+          "trans": "把志愿者历时六个月的修复项目说成“并非完全没有用”，让团队觉得这只是很勉强的赞扬。",
+          "structure": "Calling the volunteers' six-month restoration project ‘not entirely useless’是整个动名词短语主语；struck是谓语；the team是宾语；as faint praise表示给团队留下何种印象。短语内部call A B：称A为B。",
+          "other": "restoration 修复；entirely 完全；strike sb as sth 给某人以某种印象；approval 赞许。",
+          "meaning": "faint praise并非赞扬完全不存在，而是肯定得很有限，甚至暗含保留意见。",
+          "rest": "enthusiastic celebration表示热情赞颂，力度过强；had failed completely表示彻底失败，把微弱肯定改成全面否定；had won an award表示获奖，原文没有提供获奖事实。"
+        },
+        "context_id": "context:faint-praise-restoration"
+      }
+    ],
+    "attribution-stance": [],
     "amount-to-meaning": [
       {
         "id": "r18t4-amount-formality",
@@ -487,36 +663,6 @@
         "context_id": "r18t4-reading:amount-formality"
       },
       {
-        "id": "r18t4-amount-total",
-        "family": "amount-to-meaning",
-        "introduced": "2026-11-17",
-        "published_on": "2026-11-17",
-        "budget": 45,
-        "reading_budget": 120,
-        "format": "english1_reading",
-        "passage": "A local newspaper wants subscribers to understand what their payments support. Its annual accounts separate printing, delivery and reporting costs. Payments to freelance reporters amount to a substantial share of the total, although each individual assignment may appear inexpensive when considered on its own.\n\nThe distinction between a single payment and the combined cost matters to the newspaper's plans. Reducing one small fee would do little if the same work then had to be purchased elsewhere. The accounts are intended to show where spending accumulates across a year, rather than suggest that the most visible invoice must be the most important one.",
-        "q": "The phrase \"amount to\" in Paragraph 1 is closest in meaning to",
-        "o": [
-          "make room for.",
-          "fall short of.",
-          "depend upon.",
-          "add up to."
-        ],
-        "a": 3,
-        "target": "amount to也可表示总计达到，不固定只记一种义",
-        "skill": "amount to也可表示总计达到，不固定只记一种义",
-        "origin_session": "2026-11-17-2018-text4",
-        "answer_support": "Payments to freelance reporters amount to a substantial share of the total",
-        "exp": {
-          "trans": "报社说明零散稿费合计占全年开支的重要部分，单项小不代表合计不重要。",
-          "structure": "第一段呈现单项与总量差别，第二段解释核算全年支出的意义。",
-          "other": "freelance：自由职业的；invoice：账单；accumulate：累积。",
-          "meaning": "add up to对应总计达到。本题与“相当于形式”语境不同，要按宾语和上下文判断义项。",
-          "rest": "留出空间、低于和依赖都没有表达累计占比的关系。"
-        },
-        "context_id": "r18t4-reading:amount-total"
-      },
-      {
         "id": "refresh-amount-crew-meetings",
         "family": "amount-to-meaning",
         "introduced": "2026-11-17",
@@ -544,193 +690,6 @@
           "rest": "二十分钟是单场会议较少超过的时长。会议分散在制作期间，也没有被说成由搭景时间决定。"
         },
         "context_id": "refresh:cumulative-production-meetings"
-      }
-    ],
-    "with": [
-      {
-        "id": "refresh-with-unsigned-loans",
-        "family": "with",
-        "introduced": null,
-        "published_on": "2026-11-19",
-        "budget": 60,
-        "target": "with 加名词和未完成的状态",
-        "skill": "分清主句动作与插入内容所示的状态",
-        "q": "The museum, with two loan agreements still unsigned, postponed publication of its exhibition catalogue.\n\nWhat was still outstanding when publication was postponed?",
-        "o": [
-          "The catalogue needed photographs of two objects.",
-          "The museum had yet to arrange transport for the loans.",
-          "The date of the exhibition still had to be announced.",
-          "Two agreements still needed to be signed."
-        ],
-        "a": 3,
-        "exp": {
-          "trans": "还有两份借展协议没签，馆方推迟出版展览图录。",
-          "structure": "主句是 The museum postponed publication。with 后的主项是 two loan agreements，still unsigned 描述它们当时尚未签署的状态。",
-          "other": "loan agreement（借展协议）、postpone（推迟）、catalogue（图录）、outstanding（尚未处理完的）。",
-          "meaning": "两份文件尚待签署。unsigned 陈述完成状态，句中没有指明是哪一方尚未签字。",
-          "rest": "书面协议和运输、照片、展览日期是不同事项。原文只点明尚未处理完的协议。"
-        },
-        "context_id": "refresh:unsigned-exhibition-agreements"
-      }
-    ],
-    "paragraph-order-cataphora": [
-      {
-        "id": "transfer-cataphora-mill-records",
-        "family": "paragraph-order-cataphora",
-        "context_id": "mill-noise-records-discarded-original-inference",
-        "introduced": "2026-11-29",
-        "published_on": "2026-11-29",
-        "format": "english1_reading",
-        "budget": 45,
-        "reading_budget": 105,
-        "target": "定位句首代词在同句后文的指代对象",
-        "skill": "定位句首代词在同句后文的指代对象",
-        "passage": "The old mill's logbooks contained no noise readings for Sundays. Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah decided to study the original logbooks. Site manager Nina Beck sent the books to Shah from the mill's archive. On opening them, Shah discovered that a separate sheet recorded maintenance work on Sundays, when the regular measuring equipment was disconnected.\n\nThe council had intended to use the logs to decide when nearby residents could open their windows without being disturbed. Shah advised it to collect fresh readings before drawing any conclusions.",
-        "q": "Who does “her” in “her first inspection” refer to?",
-        "o": [
-          "The manager who provided access to the logbooks.",
-          "A resident affected by the noise from the mill.",
-          "A council official responsible for the decision.",
-          "The acoustician who studied the logbooks."
-        ],
-        "a": 3,
-        "answer_support": "Although her first inspection, on a Sunday, had found the mill unusually quiet, acoustician Maya Shah decided to study the original logbooks.",
-        "exp": {
-          "trans": "旧日志里没有周日噪声读数。声学专家沙阿第一次到场恰逢周日，发现磨坊异常安静，但她还是决定研究原始日志。场地经理贝克把日志从档案室寄给她。她发现周日有维修记录，常规测量设备当时没有连接。她建议市议会先补测，再得出结论。",
-          "structure": "Although her first inspection ... 是前置让步从句。先出现 her，再出现这句唯一引入的人 Shah。下一句才出现场地经理 Beck，交代她寄出了日志。",
-          "other": "acoustician 声学专家；logbook 日志；disconnect 断开。",
-          "meaning": "her 指声学专家 Maya Shah。第一次检查时她觉得磨坊安静，但还是决定查看原始日志。",
-          "rest": "Beck 在下一句才作为寄送日志的人出现。住户是受影响方，市议会后来才出现，两者都未被描述为检查者。"
-        },
-        "prompt_marks": [
-          {
-            "type": "underline",
-            "text": "her first inspection"
-          }
-        ]
-      }
-    ],
-    "costs-effort-intensity": [
-      {
-        "id": "e1r-historic-library",
-        "family": "costs-effort-intensity",
-        "introduced": "2026-11-16",
-        "published_on": "2026-11-17",
-        "budget": 50,
-        "reading_budget": 120,
-        "format": "english1_reading",
-        "passage": "When a town announced that its old library might close, campaigners demanded that the building be saved at all costs. Their anger was understandable. Generations had studied there, and a public building carries memories that cannot be priced like office space. But the phrase concealed a difficult question: what other services would have to be reduced to pay for it?\n\nA smaller library in a shared building would lose something valuable. It could nevertheless preserve the service while releasing money for home visits to elderly readers. Recognising that possibility does not mean treating history as worthless. It means accepting that a worthy cause still has to be considered alongside other public needs.",
-        "q": "The author suggests that the town should",
-        "o": [
-          "preserve the building whatever other services suffer.",
-          "judge the library mainly by the value of its site.",
-          "delay any decision until its historical value is priced.",
-          "weigh preservation against its other public duties."
-        ],
-        "a": 3,
-        "target": "识别at all costs的强度，避免把支持某目标读成不计代价",
-        "skill": "识别at all costs的强度，避免把支持某目标读成不计代价",
-        "origin_session": "2026-11-17-reading-style",
-        "answer_support": "a worthy cause still has to be considered alongside other public needs",
-        "exp": {
-          "trans": "作者理解居民保护老图书馆的愿望，但指出无论代价地保存建筑会挤占其他服务；替代方案可兼顾借阅与上门服务。",
-          "structure": "先承认保护历史的价值，再追问代价，最后说明考虑其他需求并不等于否定历史。",
-          "other": "at all costs：不惜一切代价；alongside：与……一并考虑；worthy：值得支持的。",
-          "meaning": "作者支持把保存建筑与其他公共职责一起衡量。这里要读出at all costs的强度，不能把它只当成努力程度高。",
-          "rest": "不顾其他服务的损失延续了作者正在质疑的绝对立场；按地价评价建筑是作者反对的简化；原文没有要求先给历史标价。"
-        },
-        "context_id": "english1-reading:historic-library"
-      },
-      {
-        "id": "refresh-costs-port-rates",
-        "family": "costs-effort-intensity",
-        "introduced": "2026-11-16",
-        "published_on": "2026-11-19",
-        "format": "english1_reading",
-        "budget": 50,
-        "reading_budget": 105,
-        "target": "at all costs 在上下文中得到支持的强度",
-        "skill": "识别说话者对牺牲和条件的态度",
-        "passage": "For years a port operator kept its handling rates below those of neighbouring ports. The strategy at first attracted new business. As costs rose, managers postponed repairs and cut staff rather than reconsider the prices. One manager later recalled that the company had become determined to protect its market share at all costs. By the time the board changed course, some equipment could no longer be used. In his account, the biggest mistake was refusing to reconsider the policy once its effects became clear.",
-        "q": "By saying \"at all costs\", the manager suggests that the company",
-        "o": [
-          "kept the policy even when it meant serious sacrifices.",
-          "priced its services mainly to bring in money for repairs.",
-          "made every effort within the limits of its maintenance budget.",
-          "planned to adjust rates if demand for its services weakened."
-        ],
-        "a": 0,
-        "answer_support": "managers postponed repairs and cut staff rather than reconsider the prices",
-        "exp": {
-          "trans": "码头公司靠低费率吸引业务，随后运营成本上涨，管理层推迟维修、裁员来维持旧价格。一位经理事后认为，为了保住市场份额，公司连明显的损失也接受，直到部分设备无法使用才改弦更张。",
-          "structure": "先交代策略的合理起点，再描述实际牺牲。at all costs 出现在经理的回顾里，随后给出设备损坏的后果。",
-          "other": "handling rates（装卸费率）、postpone（推迟）、market share（市场份额）、change course（转变方针）。",
-          "meaning": "经理批评的是公司愿意承担很大损失来守住一个目标。spare no effort 侧重尽力，不能单靠这个短语推出其他代价也可以接受。",
-          "rest": "公司推迟维修，费率也没以支付维修为首要目的。管理层不愿根据已出现的问题重新考虑策略，这与有限度的努力及及时调价都不一致。"
-        },
-        "context_id": "refresh:accepting-costs-of-low-port-rates"
-      }
-    ],
-    "attribution-stance": [
-      {
-        "id": "e1r-housing-permission",
-        "family": "attribution-stance",
-        "introduced": null,
-        "published_on": "2026-11-17",
-        "budget": 55,
-        "reading_budget": 120,
-        "format": "english1_reading",
-        "passage": "A developer has received permission to turn a disused office block into flats. The planning officer says the proposal meets the rules on floor space and access. On those grounds, she regards the assessment as complete. A local columnist is less satisfied. The small flats may be legal, he notes, yet many have windows facing a busy delivery yard.\n\nThe officer is right to apply the existing rules. But compliance is a starting point for judging a home, not a complete account of its quality. A system that records the width of a doorway but scarcely asks what living behind it would be like risks mistaking an approved building for a good place to live.",
-        "q": "The author argues that the planning assessment",
-        "o": [
-          "should focus on the developer's ability to make a profit.",
-          "has prevented residents from moving into suitable homes.",
-          "gives too little attention to the quality of daily life.",
-          "has applied stricter standards than the existing rules require."
-        ],
-        "a": 2,
-        "target": "区分监管人员的合规判断与作者进一步提出的评价",
-        "skill": "区分监管人员的合规判断与作者进一步提出的评价",
-        "origin_session": "2026-11-17-reading-style",
-        "answer_support": "compliance is a starting point for judging a home, not a complete account of its quality",
-        "exp": {
-          "trans": "规划人员依据面积和出入规定批准住宅改造，作者承认依法评估的必要性，但认为居住体验没有得到充分考虑。",
-          "structure": "先呈现官员的判断及专栏作者的疑问，末段提出“合规不等于宜居”的进一步论点。",
-          "other": "compliance：遵守规定；delivery yard：装卸院；assessment：评估。",
-          "meaning": "正确项属于作者的批评：评估遗漏实际生活质量。不能把官员认为审查已完成的结论当作作者也认可。",
-          "rest": "盈利不是作者提出的评估重点；文中没有阻止居民入住的事实；官员按现行规则评估，并没有采用更严格的标准。"
-        },
-        "context_id": "english1-reading:housing-permission"
-      },
-      {
-        "id": "e1r-archive-labour",
-        "family": "attribution-stance",
-        "introduced": null,
-        "published_on": "2026-11-17",
-        "budget": 55,
-        "reading_budget": 120,
-        "format": "english1_reading",
-        "passage": "A country house has donated several boxes of letters to a public archive. The announcement gives most of the credit to the family that owned them. Its willingness to make the letters available certainly deserves thanks. Without access, historians could have learned little from the collection.\n\nBut access alone does not explain why the letters are now attracting scholarly interest. Archivists spent months identifying the writers, putting undated pages in order and connecting scattered references. Their work turned a collection of private papers into a source through which a wider social history can be studied. Celebrating a generous gift should not make the labour that gives it public value disappear from view.",
-        "q": "The author mentions the archivists' work to show that",
-        "o": [
-          "professional work helped make the collection useful to others.",
-          "private ownership had made historical research unnecessary.",
-          "the family donated the letters mainly to receive public praise.",
-          "historians were mistaken about who originally owned the letters."
-        ],
-        "a": 0,
-        "target": "区分提供资源与通过整理分析创造用途，保留作者的论点",
-        "skill": "区分提供资源与通过整理分析创造用途，保留作者的论点",
-        "origin_session": "2026-11-17-reading-style",
-        "answer_support": "Their work turned a collection of private papers into a source through which a wider social history can be studied.",
-        "exp": {
-          "trans": "家族捐信值得感谢，但档案工作者识别作者、排列材料和关联信息的工作，才让这些材料产生更广泛的研究用途。",
-          "structure": "第一段认可开放材料的贡献，第二段补充加工整理的贡献，作者没有简单否定捐赠者。",
-          "other": "archivist：档案工作者；scattered references：分散的相关线索；credit：功劳。",
-          "meaning": "整理和关联资料使私人信件可用于更广泛的历史研究。这支持专业工作创造公共用途的概括，而非单纯持有材料就完成全部贡献。",
-          "rest": "私人持有不意味着研究多余；作者没有推断家族动机只是求表扬；也没有讨论历史学家认错所有者。"
-        },
-        "context_id": "english1-reading:archive-labour"
       }
     ]
   },
